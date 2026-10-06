@@ -1,0 +1,6 @@
+game,fab_cube_id,name,fab_cube_tcgplayer_product,correct_tcgplayer_product,evidence
+fleshandblood,SUP272,Tiara of Suspense,654090,654089,CardTrader maps 654089 to Tiara of Suspense; 654090 is Virtuoso Bodice
+fleshandblood,SUP273,Virtuoso Bodice,654091,654090,CardTrader maps 654090 to Virtuoso Bodice; 654091 is Attention Grabbers
+fleshandblood,SUP274,Attention Grabbers,654092,654091,CardTrader maps 654091 to Attention Grabbers; 654092 is Boots to the Boards (also given to SUP275)
+fleshandblood,HER111,"Prism, Awakener of Sol",543027,,"TCGplayer, CardTrader and Star City Games all name HER111 Prism, Advent of Thrones"
+fleshandblood,HER112,"Vynnset, Iron Maiden",543033,,"TCGplayer, CardTrader and Star City Games all name HER112 Vynnset"
