@@ -16,3 +16,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Card Trader Magic: which id names the printing|Cardtrader-magic-ids]] (mtgban/go-mtgban#1144)
 - [[Strike Zone sweep, 2026-10-05|Strikezone-sweep]] (mtgban/go-mtgban#1141)
 - [[Unknown Event playtest cards (set UNK)|Unknown-event]] (mtgban/go-mtgban#1155)
+- [[Game Nerdz sweep, 2026-10-05|Gamenerdz-sweep]] (mtgban/go-mtgban#1153)
