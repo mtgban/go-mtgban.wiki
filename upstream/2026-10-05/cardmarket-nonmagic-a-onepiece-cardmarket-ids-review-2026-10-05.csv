@@ -1,0 +1,12 @@
+tcgplayer_id,cardmarket_id,row,cardmarket_name,cm_dateAdded,corroboration,confidence
+584365,794716,op03-116_584365_foil,Shirahoshi (OP03-116) (V.1),2024-10-24 06:06,CM 794716-8 added same minute = TCG 583773/584365/584366 = CT 315215-7 Oct Championship 2024 trio (CT carries tcg ids no cm),high
+583773,794717,op05-086_583773_foil,Nefeltari Vivi (OP05-086) (V.1),2024-10-24 06:07,same trio; 866418 (Unnumbered Promos 2026-01-15 trend 191) is outside the cluster,high
+584366,794718,op05-091_584366_foil,Rebecca (OP05-091) (V.1),2024-10-24 06:07,same trio,high
+646747,837872,op11-119_646747_foil,Koby (OP11-119),2025-07-23 23:16,CT 340698 Treasure Cup tcg 646747; JP twin 837871 on shelf 5598 one second earlier,high
+646743,840738,op09-004_646743_foil,Shanks (OP09-004) (V.1),2025-08-04 10:11,CM 840738/41/43 trio = TCG 646741-3 trio = CT 345022-4 trio (cm links no tcg),high
+646742,840741,op09-009_646742_foil,Benn.Beckman (OP09-009) (V.1),2025-08-04 10:12,same trio,high
+646741,840743,op09-013_646741_foil,Yasopp (OP09-013) (V.1),2025-08-04 10:12,same trio BUT CT 340699 "Yasopp Treasure Cup" carries tcg 646741,medium
+675742,882469,eb04-061_675742_foil,Monkey.D.Luffy (EB04-061) (V.1),2026-04-08 15:29,added with Mihawk/Croc; CT 375671 CS 26-27 Limited Serial Numbered (no ids); only serial row,high
+684110,882471,op14-119_684110_foil,Dracule Mihawk (OP14-119) (V.1),2026-04-08 15:31,CT 377901 Regionals S1 tcg 684110; JP 901273 on 5598 linked by CT 399656,high
+683981,882472,op14-120_683981_foil,Crocodile (OP14-120) (V.1),2026-04-08 15:32,CT 377900 Regionals S1 tcg 683981,high
+710741,901283,op15-109_710741_foil,Nico Robin (OP15-109) (V.1),2026-08-06 02:26,CT 403151 Regionals Season 2 links cm; TCG label adds Top 16; only regionals-S2 row; trend 0,medium

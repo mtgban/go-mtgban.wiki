@@ -1,0 +1,5 @@
+game,cardtrader_blueprint,blueprint_name,blueprint_version,blueprint_tcgplayer,listed_cardmarket_id,cardmarket_name,cardmarket_low_eur,should_list_cardmarket_id,effect_today
+gundam,341288,Char's Zaku II,,616640 (GD01-B rare),905979,Char's Zaku II (GD01-026) (V.1 - Rare +),1500,905980,MKMLow prices the plain Beta rare at ~$1689 (TCG $4.87)
+gundam,341289,Char's Zaku II,R+,616641 (GD01-B R+),905980,Char's Zaku II (GD01-026) (V.2 - Rare),24.99,905979,MKMLow prices the R+ at ~$28 (CT $2815)
+gundam,379280,Impulse Gundam,LR+,684026 (ST09-001 LR+),906571,Force Impulse Gundam (ST09-002) (V.1 - Legendary Rare),3,906570,"none: offCode sends both to the name route, which lands them right"
+gundam,375691,Force Impulse Gundam,,684001 (ST09-002 LR),906570,Impulse Gundam (ST09-001) (V.2 - Legendary Rare +),43.5,906571,none: offCode catches it

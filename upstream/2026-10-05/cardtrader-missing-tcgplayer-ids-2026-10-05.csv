@@ -1,0 +1,55 @@
+game,cardtrader_blueprint_id,name,version,expansion,cardtrader_tcg_player_id,tcgplayer_product_id,evidence
+pokemon,287980,Pecharunt,Blister Exclusives | 149,Theme Deck & Blisters Exclusives,0,562025,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,337180,Wellspring Mask Ogerpon ex,Premium Collection | TWM 040,SV Black Star Promos,0,645415,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,337178,Hearthflame Mask Ogerpon ex,Premium Collection | TWM 040,SV Black Star Promos,0,645458,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,374802,Bulbasaur,Pokémon Day Promo | 001/132,Miscellaneous Promos,0,678169,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,131770,Rapidash,Pokemon Center Stamped | 51,Wizards Black Star Promos,0,244347,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,111628,Tepig,Pokémon League | 15/114,League Promos,0,164284,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,128302,Gyarados,Holo Promo | 19/100,Stormfront Promos,0,123196,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,114420,Latias,Stamp Holo Promo | 009/020,Dragon Vault,0,145864,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,323068,Duraludon,Gamestop Promo | 028,Retail Exclusive Promos,0,247362,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,341065,Magneton,Pokemon Center Stamped | 159,Pokémon Center,0,594468,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,124918,Blastoise,Cosmos Holo | ©2013 Promo 16/101,Theme Deck & Blisters Exclusives,0,165634,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,351718,Yveltal,EB Games Promo | 088/132,Retail Exclusive Promos,0,658354,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,397591,Nidorina,MEP 101 | Pokemon Center Stamp,Pokémon Center,0,713261,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,118520,Electabuzz,Toys R Us Promo | 41/108,Retail Exclusive Promos,0,153288,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,354634,Suicune,GameStop Promo | 026/132,Retail Exclusive Promos,0,666533,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,358323,Flygon,Non-Holo | 053/167,Theme Deck & Blisters Exclusives,0,664006,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,312388,Toxtricity,Non-Holo Prerelase Kit,Theme Deck & Blisters Exclusives,0,515290,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,399831,Ho-Oh,Pokemon Center Stamped | 52,Wizards Black Star Promos,0,244348,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,128303,Tyranitar,Holo Promo | 30/100,Stormfront Promos,0,125079,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,399560,Zarude,MEP 088 | Pokemon Center Stamp,Pokémon Center,0,706199,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,391487,Ho-Oh,EB Games Promo | 010/086,Retail Exclusive Promos,0,694626,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,392243,Ho-Oh,GameStop Promo | 010/086,Retail Exclusive Promos,0,694625,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,364566,Eevee,GYM Stamped | 143/191,Southeast Asia Gym Promos,0,680957,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+pokemon,357871,Reshiram ex,WHT 020,League Promos,0,680953,promo with no id sent; target checked in the TCGplayer catalog and the loaded datastore
+onepiece,358719,Gol.D.Roger,,One Piece Promos,0,668182,no id sent; id follows the sibling blueprints Card Trader already links
+onepiece,400812,DON!!,Flame-Flame Fruit Coliseum,Championships Promo,0,719661,no id sent; id follows the sibling blueprints Card Trader already links
+onepiece,337323,Kid & Killer,Offline Regional 25-26 | Finalist,Store Tournaments Promos,0,646721,no id sent; id follows the sibling blueprints Card Trader already links
+onepiece,337325,Trafalgar Law,Offline Regional 25-26 | Finalist,Store Tournaments Promos,0,646726,no id sent; id follows the sibling blueprints Card Trader already links
+onepiece,345022,Shanks,25-26 Offline Regionals | Top 8,Store Tournaments Promos,0,646743,no id sent; id follows the sibling blueprints Card Trader already links
+onepiece,345023,Benn.Beckman,25-26 Regionals | Top 16,Store Tournaments Promos,0,646742,no id sent; id follows the sibling blueprints Card Trader already links
+onepiece,345024,Yasopp,25-26 Regionals | Top 16,Store Tournaments Promos,0,646741,no id sent; id follows the sibling blueprints Card Trader already links
+riftbound,367443,Mech,,Spiritforged,0,678186,token sheet sibling ids already linked
+riftbound,408192,Tentacle // Shadow Clone,Promo,Vendetta,0,713239,token sheet sibling ids already linked
+yugioh,81844,Blue-Eyes White Dragon,Common,Legendary Decks II,0,123620,artwork compared with the TCGplayer product image
+yugioh,81905,Blue-Eyes White Dragon,Common,Legendary Decks II,0,123525,artwork compared with the TCGplayer product image
+yugioh,81937,Blue-Eyes White Dragon,Common,Legendary Decks II,0,123621,artwork compared with the TCGplayer product image
+yugioh,81519,Cyber Dragon,Common,Structure Deck: Cyber Dragon Revolution,0,79484,artwork compared with the TCGplayer product image
+yugioh,81520,Cyber Dragon,Common | Alternate Art,Structure Deck: Cyber Dragon Revolution,0,79485,artwork compared with the TCGplayer product image
+yugioh,69769,Riryoku,Secret Rare,The Sacred Cards,0,22817,"shelf names no set; Match lands SOI-ENSE2, the TSC-002 video game print is 22817"
+yugioh,75164,Riryoku,Secret Rare,Reshef of Destruction Promos,0,22817,"shelf names no set; Match lands SOI-ENSE2, the TSC-002 video game print is 22817"
+yugioh,81033,Dark Magician,Secret Rare,Dark Duel Stories,0,22941,"shelf names no set; Match lands FL1-EN002, the DDS-002 print is 22941"
+yugioh,72219,Meteor Black Dragon,Super Rare,Arena of Lost Souls,0,186749,catalog keeps the old name Meteor B. Dragon; Match lands LDS1-EN013
+yugioh,63798,After Genocide,Rare,Legacy of Darkness,137437,21725,sent id 137437 is LOD-EN086 After the Struggle (2025 Worldwide English reprint); the blueprint is the original LOD-086
+yugioh,353822,Blue-Eyes White Dragon,Ultra Rare | ©2020,Legendary Collection Kaiba Mega Pack (2025 Reprint),0,658908,LCKC Version labels assumed to follow LC06 (TCGplayer serves no LCKC images yet)
+yugioh,353823,Blue-Eyes White Dragon,Ultra Rare | ©2020,Legendary Collection Kaiba Mega Pack (2025 Reprint),0,658907,same as 353822
+yugioh,353824,Blue-Eyes White Dragon,Ultra Rare | ©2020,Legendary Collection Kaiba Mega Pack (2025 Reprint),0,658909,same as 353822
+yugioh,353893,Blue-Eyes White Dragon,Ultra Rare | ©2020,Legendary Collection Kaiba Mega Pack (2025 Reprint),0,658910,same as 353822
+yugioh,353939,Crush Card Virus,Ultra Rare | ©2020,Legendary Collection Kaiba Mega Pack (2025 Reprint),0,658920,same as 353822
+yugioh,353940,Crush Card Virus,Alternate Art | Ultra Rare | ©2020,Legendary Collection Kaiba Mega Pack (2025 Reprint),0,658921,same as 353822
+fleshandblood,289168,Spectral Shield,,Part the Mistveil,0,552843,sibling blueprint 289594 carries 552844; 552843 is Spectral Shield (158-A)
+gundam,412578,Acguy,GD06 Release Event,Release Event Promos,0,717612,GCG-PR rows tagged st11st14releaseevent; other Release Event Promos blueprints carry GCG-PR ids
+gundam,412579,Char Aznable,GD06 Release Event,Release Event Promos,0,717613,GCG-PR rows tagged st11st14releaseevent; other Release Event Promos blueprints carry GCG-PR ids
+gundam,412580,Unicorn Gundam 02 Banshee (Unicorn Mode),GD06 Release Event,Release Event Promos,0,717615,GCG-PR rows tagged st11st14releaseevent; other Release Event Promos blueprints carry GCG-PR ids
+gundam,412581,Ple-Twelve,GD06 Release Event,Release Event Promos,0,717617,GCG-PR rows tagged st11st14releaseevent; other Release Event Promos blueprints carry GCG-PR ids

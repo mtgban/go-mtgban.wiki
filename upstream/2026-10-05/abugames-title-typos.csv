@@ -1,0 +1,5 @@
+product_id,current_title,correct_title,evidence
+8100899,Chancla relampagos | Lightning Greaves (Secret Lair),Chancla relámpago | Lightning Greaves (Secret Lair),SLD 2062 flavor name is Chancla relámpago; scryfall 5bd49dc7-bce8-44da-bdae-788ece7206d8
+8100901,Chancla relampagos | Lightning Greaves (Secret Lair) - FOIL,Chancla relámpago | Lightning Greaves (Secret Lair) - FOIL,"same card, foil; tcgplayer 636344"
+8035587,"Inigo, Avenging  - FOILSwordsman | Samut, Voice of Dissent (Secret Lair) - FOIL","Inigo, Avenging Swordsman | Samut, Voice of Dissent (Secret Lair) - FOIL",SLD 1451 flavor name; the FOIL flag is spliced into the name; scryfall 2c7ea1c6-30b2-4612-8911-03fde5ecbb2a
+8158697,Test Animate Dead,"(remove: ABU test product, title field Test English)",listed under 5th Edition 140 with a test title

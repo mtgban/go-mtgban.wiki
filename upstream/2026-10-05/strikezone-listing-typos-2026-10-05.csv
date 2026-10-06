@@ -1,0 +1,24 @@
+shelf,listing,field,current,correct,evidence
+Scarlet and Violet Paldean Fates,Luxray,number,136,137,136 is Luxray's neighbour Luxio; the datastore holds Luxray at PAF 137
+Sword and Shield Silver Tempest,Energy Switch (Secret),number,213,212,"datastore SWSH12 212; the secret rares around it (209-211, 215) carry correct numbers"
+Sword and Shield Silver Tempest,Gapejaw Bog,number,214,213,datastore SWSH12 213
+Scarlet and Violet Paldean Fates,Iono 237,name,Iono 237,Iono,number already in the Number column (237); no other row writes its number into the name without a dash
+Promos: Buy-A-Box,Flusterstorm (196 Retro Frame),number,196,496,MH3 Flusterstorm buy-a-box retro frame is number 496
+Promos: Prerelease Cards,Vivien Reid (m19),name,m19,M19 Prerelease,PM19 208s is the prerelease Vivien Reid; a lowercase set code names no printing
+Secret Lair,Birds of Paradise 176 Poole,name,Birds of Paradise 176 Poole,Birds of Paradise (176),artist name fused into the product name; SLD 176
+Magic Premiere Shop,Plains - Orzhov Syndicate,name,Plains - Orzhov Syndicate,Plains (The Orzhov Syndicate),PMPS 287; Swamp is PMPS 297 under the same pattern
+Edge of Eternities: Stellar Sights,Dust Bowl (0057) (Borderless) (Galaxy Foil),number,0057,0147,galaxy foil of the 57 art is EOS 147 (EOS 57 has no galaxy printing)
+Secret Lair,Sol Ring (2315) (Confetti Foil),number,2315,2330,confetti foil Sol Ring is SLD 2330; 2315 is the plain printing priced beside it
+Secret Lair,Serum Visions (2323) (Confetti Foil),number,2323,2338,SLD 2338 is the confetti foil
+Secret Lair,Distant Melody (2311) (Confetti Foil),number,2311,2326,SLD 2326 is the confetti foil
+Secret Lair,Sphere of Safety (2316) (Confetti Foil),number,2316,2331,SLD 2331 is the confetti foil
+Secret Lair,Chromatic Lantern (2314) (Confetti Foil),number,2314,2329,SLD 2329 is the confetti foil
+Secret Lair,Explore (2312) (Confetti Foil),number,2312,2327,SLD 2327 is the confetti foil
+Secret Lair,"Boseiju, Who Shelters All (2657) (Neon Yellow)",number,2657,426,neon yellow Boseiju is SLD 426
+Secret Lair,"Kiora, Behemoth Beckoner (Rainbow Foil)",number,(none),1700,priced at the Stained Glass SLD 532 without a number; the rainbow foil is SLD 1700
+Secret Lair,Mindcrank (Rainbow Foil),number,(none),2186,SLD 2186 foil; the unnumbered row reaches 2456
+Secret Lair,"Narset, Parter of Veils (Borderless)",number,(none),1141,SLD 1141 holds both finishes; the unnumbered foil reaches 2397
+The Hobbit,The Arkenstone (Borderless),treatment,Borderless,Borderless Poster (247),"HOB 247 is the poster printing, 234 the borderless showcase"
+Universes Beyond: Assassins Creed,The Capitoline Triad (Showcase),treatment,Showcase,Borderless (117),ACR 117 is the borderless; ACR 1 is the plain printing
+Duskmourn: House of Horror,The Mindskinner (Showcase),treatment,Showcase,Double Exposure (357),DSK 351-358 and 367 are the borderless double exposures; the store writes Showcase for them and Showcase Textured for 406-410
+Duskmourn: House of Horror,"Marvin, Murderous Mimic (Showcase)",treatment,Showcase,Double Exposure (367),DSK 367

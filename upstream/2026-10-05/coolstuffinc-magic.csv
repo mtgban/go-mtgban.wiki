@@ -1,0 +1,11 @@
+kind,set,uuid_or_number,card,observed,expected_or_question,evidence,consequence_for_go-mtgban
+vendor-typo-name,SLD,PID 439652,"Rin and Seri, Inseparable (Garfield and Odie, Best Buds)","Rin and Seri, Inseperable","Rin and Seri, Inseparable",buylist and retail refuse; SLD 2668 holds the correctly spelled name,nameTable row; the row goes once CSI spells it right
+vendor-typo-name,SLD,PID 432994,"Shadowheart, Dark Justiciar","Shadowheart, Dark Justicar","Shadowheart, Dark Justiciar",SLD 2483 holds the Justiciar spelling,nameTable row
+vendor-typo-name,SLD,PID 447323,"Sakashima the Impostor (Man-E-Faces, Actor of Eternia)",Sakashima the Imposter,Sakashima the Impostor,SLD 2784 holds the Impostor spelling,nameTable row
+vendor-joined-name,SLD,PID 364091,"Doric, Nature's Warden","Doric, Nature's Warden // Doric, Owlbear Avenger (two faces' flavor names joined)","Doric, Nature's Warden (the front face flavor name) or the oracle name Casal, Lurkwood Pathfinder // Casal, Pathbreaker Owlbear",no index holds the joined string; the oracle name lands SLX 29 instead of SLD 1241,nameTable row to the front flavor name
+vendor-typo-note,FIN,PID 414699,"Zenos yae Galvus // Shinryu, Transcendent Rival",XIV in Black Blackground,XIV in Black Background,the note is the only handle the listing has for the borderless printing (FIN 384),finalFantasyBackground accepts both spellings
+wrong-number,TDM,PID 409117,Stormscale Scion,Number 0125 (Image TDM0125),123,the card is TDM 123; 0125 names another card,buylistNumberFixes row
+wrong-number,VOW,PID 325589,Demonic Bargain (extended art),Number 346 (Image vowa368),368,the extended art printing is VOW 368,buylistNumberFixes row
+wrong-number,M21,PID 299005,Demonic Embrace (extended art),Number 095 (Image DemonicEmbrace356),356,"M21 95 is the base printing, priced at 102% of its own retail ask",buylistNumberFixes row
+wrong-number,VOW,PID 325967,Avabruck Caretaker // Hollowhenge Huntmaster (extended art),Number 187 (Image VOW384),384,VOW 187 is the base printing,buylistNumberFixes row
+conflicting-edition-and-number,PLST,PID 289318,Graypelt Refuge (Mystery Booster Reprints),"notes Commander 2019 Edition, buylist Number 253 (C17-253)",one of C19-249 or C17-253,The List holds a Graypelt Refuge for each; the retail row can name only the notes,left to the wording; retail and buylist disagree

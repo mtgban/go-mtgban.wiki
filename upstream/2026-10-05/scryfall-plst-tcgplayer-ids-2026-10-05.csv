@@ -1,0 +1,4 @@
+set,collector_number,name,current_tcgplayer_id,proposed_tcgplayer_id,tcgplayer_product_name,evidence
+PLST,KLD-2,Aerial Responder,,638130,Aerial Responder (KLD),"TCGplayer The List Reprints product; resubmitted (first sent 2026-09-25, still unset on Scryfall 2026-10-05)"
+PLST,JUD-78†,Arcane Teachings,,637821,Arcane Teachings (Misprint),misprint copy; resubmitted (first sent 2026-09-25)
+PLST,ZNR-297,Dreadwurm,638136,694988,Dreadwurm (Showcase),"638136 is the plain ZNR-100 List product; 694988 is the showcase one (TCGplayer ""Dreadwurm (Showcase)"", number 297)"

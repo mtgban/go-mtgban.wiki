@@ -1,0 +1,3 @@
+game,datastore_id,set,number,datastore_name,correct_name,tcgplayer_product,tcgplayer_name,cardtrader_name,cardmarket_id,cardmarket_name,code_it_simplifies
+riftbound,sfd-179-221,SFD,179,Corinna Veraza,Corina Veraza,666471,Corina Veraza,Corina Veraza,866925,Corina Veraza,starcitygames/catalog.go:782 spelling row; Cardmarket name route without the bridge
+riftbound,ven-060-166,VEN,60,Sky Crusier,Sky Cruiser,706109,Sky Cruiser,Sky Cruiser,898001,Sky Cruiser,starcitygames/catalog.go:783-785 spelling row; Cardmarket name route without the bridge

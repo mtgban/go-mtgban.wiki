@@ -1,0 +1,31 @@
+game,feed,csi_product_id,field,current_value,correct_value,evidence
+yugioh,buylist,113173,Number,SD9-EN009,SD09-EN009,Tyranno Infinity on Structure Deck Dinosaurs Rage: catalog set code is SD09; image sku SD9EN009
+yugioh,buylist,113183,Number,SD9-EN019,SD09-EN019,Jurassic World on Structure Deck Dinosaurs Rage: catalog set code is SD09; image sku SD9EN019
+yugioh,buylist,113184,Number,SD9-EN020,SD09-EN020,Sebek's Blessing on Structure Deck Dinosaurs Rage: catalog set code is SD09; image sku SD9EN020
+yugioh,buylist,113186,Number,SD9-EN022,SD09-EN022,Mesmeric Control on Structure Deck Dinosaurs Rage: catalog set code is SD09; image sku SD9EN022
+yugioh,buylist,113187,Number,SD9-EN023,SD09-EN023,Mystical Space Typhoon on Structure Deck Dinosaurs Rage: catalog set code is SD09; image sku SD9EN023
+yugioh,buylist,113189,Number,SD9-EN025,SD09-EN025,Heavy Storm on Structure Deck Dinosaurs Rage: catalog set code is SD09; image sku SD9EN025
+yugioh,buylist,113190,Number,SD9-EN026,SD09-EN026,Lightning Vortex on Structure Deck Dinosaurs Rage: catalog set code is SD09; image sku SD9EN026
+yugioh,buylist,113193,Number,SD9-EN029,SD09-EN029,Survival Instinct on Structure Deck Dinosaurs Rage: catalog set code is SD09; image sku SD9EN029
+yugioh,buylist,113201,Number,SD9-SS1,SD09-ENSS1,Five-Headed Dragon: catalog code SD09-ENSS1; image sku sd9enss1
+yugioh,buylist,110304,Number and Notes,HL3EN001 / HL3-EN001,HL03-EN001,Giant Rat: catalog set code is HL03; image sku hl03en001
+yugioh,buylist,110306,Number and Notes,HL3EN003 / HL3-EN003,HL03-EN003,Trap Hole: catalog set code is HL03; image sku hl03en003
+yugioh,buylist,397742,Number,MP24-EN075,MP24-EN076,Superheavy Samurai Prodigy Wakaushi on 25th Anniversary Tin - Dueling Mirrors: the row's own image sku MP24EN076a carries MP24-EN076
+yugioh,buylist,417243,Number,BLMM-EN052,BLMM-EN053,"Enlilgirsu, the Orcust Mekk-Knight (Ultra Rare) on Battles of Legend - Monster Mayhem: the row's own image sku BLMMEN053 carries BLMM-EN053"
+yugioh,buylist,417246,Number,BLMM-EN053,BLMM-EN052,"Galatea-I, the Orcust Automaton (Starlight Rare) on Battles of Legend - Monster Mayhem: the row's own image sku BLMMEN052SLR carries BLMM-EN052"
+yugioh,buylist,114161,Number,STOR-ENLR0,STOR-EN021,Legendary Six Samurai - Enishi (Ultimate Rare) on Storm Of Ragnarok: the row's own image sku STOREN021LR carries STOR-EN021
+onepiece,buylist,386653,Number,ST03-008,ST02-008,Scratchmen Apoo - 008 (Offline Regional Participation Pack 2024 Vol. 1): its own note says ST02-008 and the shelf is ST02
+gundam,retail,449028,Name,Patimus Scirocco (ST14-011),Paptimus Scirocco (ST14-011),catalog and TCGplayer name the ST14-011 card Paptimus Scirocco
+gundam,buylist,449044,Name,Patimus Scirocco (ST14-011) (Alt-Art +),Paptimus Scirocco (ST14-011) (Alt-Art +),"same card, same typo"
+pokemon,buylist,253786,Name,Unit Energy GFW (Secret Rare) - 170/156,Unit Energy GRW (Secret Rare) - 170/156,catalog and printed card: Unit Energy GRW (Grass Rainbow Water)
+pokemon,buylist,243703,Name,Kyurem 43/113 (NON-HOLO),Kyurem - 43/113 (NON-HOLO),"every other listing writes "" - "" before the number"
+pokemon,retail,448578,Name,Vivilion - 008/128,Vivillon - 008/128,30th Celebration card is Vivillon
+pokemon,buylist,159492,Name,Professor Oak's Research - 98/112,Prof. Oak's Research - 98/112,"Ex FireRed and LeafGreen prints ""Prof. Oak's Research""; the Expedition listings swap the other way"
+pokemon,buylist,159493,Name,Professor Oak's Research - 98/112 (Reverse Foil),Prof. Oak's Research - 98/112 (Reverse Foil),"Ex FireRed and LeafGreen prints ""Prof. Oak's Research""; the Expedition listings swap the other way"
+pokemon,buylist,160395,Name,Prof. Elm's Training Method - 148/165,Professor Elm's Training Method - 148/165,"Expedition prints ""Professor""; the FireRed and LeafGreen listings swap the other way"
+pokemon,buylist,160396,Name,Prof. Elm's Training Method - 148/165 (Reverse Foil),Professor Elm's Training Method - 148/165 (Reverse Foil),"Expedition prints ""Professor""; the FireRed and LeafGreen listings swap the other way"
+pokemon,buylist,160397,Name,Prof. Oak's Research - 149/165,Professor Oak's Research - 149/165,"Expedition prints ""Professor""; the FireRed and LeafGreen listings swap the other way"
+pokemon,buylist,160398,Name,Prof. Oak's Research - 149/165 (Reverse Foil),Professor Oak's Research - 149/165 (Reverse Foil),"Expedition prints ""Professor""; the FireRed and LeafGreen listings swap the other way"
+palworld,buylist,450410,Name,Soul - Dawn of Palpagos (LA Release Party),Soul (LA Release Party),"catalog and TCGplayer name every Soul promo ""Soul""; the colours are in the notes"
+palworld,buylist,450411,Name,Soul - Dawn of Palpagos R/B (LA Release Party),Soul (LA Release Party),"catalog and TCGplayer name every Soul promo ""Soul""; the colours are in the notes"
+palworld,buylist,450412,Name,Soul - Dawn of Palpagos G/P (LA Release Party),Soul (LA Release Party),"catalog and TCGplayer name every Soul promo ""Soul""; the colours are in the notes"

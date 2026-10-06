@@ -4,6 +4,7 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-05 sweep
 
+- **[[Sweep report, 2026-10-05|Sweep-2026-10-05]]** and its [[upstream CSV reports|Upstream-2026-10-05]]
 - [[Hareruya retail treatments|Hareruya-retail-treatments]] (mtgban/go-mtgban#1122)
 - [[Hareruya promo rows|Hareruya-promo-rows]] (mtgban/go-mtgban#1122)
 - [[Cool Stuff Inc Magic sweep|Coolstuffinc-magic-sweep]] (mtgban/go-mtgban#1130)

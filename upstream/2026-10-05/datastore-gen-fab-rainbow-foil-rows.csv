@@ -1,0 +1,6 @@
+cardmarket_product_id,cardtrader_blueprint_id,name,number,set,current_datastore,wanted_row,evidence
+829858,352508,Palantir Aeronought (Rainbow Foil),SEA012,High Seas,sea012_630335 (Normal) and sea012_639879_rainbowfoil (Extended Art),sea012_630335_rainbowfoil,TCGplayer 630335 has no Rainbow Foil SKU; Cardmarket and CardTrader list a plain Rainbow Foil
+829859,352506,Give No Quarter (Rainbow Foil),SEA049,High Seas,sea049_632070 (Normal) and sea049_638537_rainbowfoil (Extended Art),sea049_632070_rainbowfoil,CM guide trend 40.33 avg30 39.37; TCGplayer 632070 Normal only
+829860,352510,King Kraken Harpoon (Rainbow Foil),SEA085,High Seas,sea085_630334 (Normal) and an Extended Art rainbowfoil,sea085_630334_rainbowfoil,TCGplayer 630334 Normal only; CardTrader blueprint has tcg_player_id 0
+829861,352512,King Shark Harpoon (Rainbow Foil),SEA086,High Seas,sea086_624369 (Normal) and an Extended Art rainbowfoil,sea086_624369_rainbowfoil,TCGplayer 624369 Normal only; CardTrader blueprint has tcg_player_id 0
+827705,334524,Claw of Vynserakai (Rainbow Foil),SEA257,High Seas,sea257_633376 (Normal only),sea257_633376_rainbowfoil,every other majestic SEA249-261 has Normal and Rainbow Foil on TCGplayer; 633376 has Normal only; CM low is 0 so low value

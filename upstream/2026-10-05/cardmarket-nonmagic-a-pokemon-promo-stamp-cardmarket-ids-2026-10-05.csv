@@ -1,0 +1,141 @@
+cardmarket_id,cardmarket_name,cardmarket_shelf,cardmarket_number,cardmarket_rarity,cardmarket_version,guide_trend_eur,target_row,target_set,target_number,target_finish,target_promo_types
+371605,Dimension Valley,Phantom Forces,93,Promo,2,4.7,093-119_200602_reverseholofoil,PR-1539,093,reverseholofoil,pokemonleague
+280582,Oran Berry,EX Ruby & Sapphire,85,Promo,2,15.77,085-109_282264,PR-1539,085,nonfoil,winner
+280585,Beldum,EX Hidden Legends,29,Promo,2,31.27,029-101_488813,MCAP,029,nonfoil,
+882854,Manectric,EX Deoxys,38,Promo,2,48.8,38-107_153078,PR-1423,38,nonfoil,prerelease
+882855,Grumpig,EX Emerald,29,Promo,2,18.41,29-106_220759,PR-1423,29,nonfoil,prerelease
+882856,Bayleef,EX Unseen Forces,35,Promo,2,60.77,35-115_232876,PR-1423,35,nonfoil,prerelease
+901195,Ho-Oh,EX Unseen Forces,27,Promo,2,0,027-115_181559_holofoil,PR-1840,027,holofoil,cosmosholo
+882858,Tentacruel,EX Legend Maker,45,Promo,2,93.82,45-92_186572,PR-1423,45,nonfoil,prerelease
+882878,Ivysaur,EX Crystal Guardians,35,Promo,2,220.28,35-100_118882,PR-1423,35,nonfoil,prerelease
+882889,Cacturne,EX Power Keepers,27,Promo,2,34.4,027-108_270475,MCAP,027,nonfoil,prerelease
+371551,Felicity's Drawing,Great Encounters,98,Promo,2,1.24,98-106_123192_reverseholofoil,PR-1539,98,reverseholofoil,leaguepromo
+449313,Call Energy,Majestic Dawn,92,Promo,2,10.98,092-100_215635_reverseholofoil,PR-1539,092,reverseholofoil,leaguepromo
+371570,Broken Time-Space,Platinum,104,Promo,2,3.06,104-127_123188_reverseholofoil,PR-1539,104,reverseholofoil,leaguepromo
+371555,Underground Expedition,Rising Rivals,97,Promo,2,0.74,097-111_178009_reverseholofoil,PR-1539,097,reverseholofoil,leaguepromo
+371562,Expert Belt,Arceus,87,Promo,2,0.85,087-099_164160_reverseholofoil,PR-1539,087,reverseholofoil,leaguepromo
+371559,Donphan,HeartGold & SoulSilver,40,Promo,2,2.66,040-123_186826_reverseholofoil,PR-1539,040,reverseholofoil,leaguepromo
+371563,Delibird,HeartGold & SoulSilver,39,Promo,2,5.86,039-123_177131_reverseholofoil,PR-1539,039,reverseholofoil,leaguepromo
+371572,Copycat,HeartGold & SoulSilver,90,Promo,2,2.12,090-123_123191_reverseholofoil,PR-1539,090,reverseholofoil,leaguepromo
+371574,Double Colorless Energy,HeartGold & SoulSilver,103,Promo,2,4.84,103-123_137281_reverseholofoil,PR-1539,103,reverseholofoil,leaguepromo
+450228,Rainbow Energy,HeartGold & SoulSilver,104,Promo,2,11.23,104-123_193683_reverseholofoil,PR-1539,104,reverseholofoil,leaguepromo
+902372,Delibird,HeartGold & SoulSilver,39,Promo,3,25,039-123_177131_reverseholofoil,PR-1539,039,reverseholofoil,leaguepromo
+371561,Crobat,Unleashed,14,Promo,2,5.08,014-095_153256_reverseholofoil,PR-1539,014,reverseholofoil,leaguepromo
+902388,Aipom,Unleashed,43,Promo,2,20,43-95_647537,MCAP,43,nonfoil,sdccstamp
+371566,Metal Energy,Undaunted,80,Promo,2,1.1,080-090_153266_reverseholofoil,PR-1539,080,reverseholofoil,leaguepromo
+371567,Houndoom,Undaunted,5,Promo,2,6.24,005-090_153259_reverseholofoil,PR-1539,005,reverseholofoil,leaguepromo
+371568,Darkness Energy,Undaunted,79,Promo,2,0.69,079-090_163857_reverseholofoil,PR-1539,079,reverseholofoil,leaguepromo
+371575,Lillipup,Black & White,81,Promo,2,1.19,081-114_164212_reverseholofoil,PR-1539,081,reverseholofoil,leaguepromo
+371582,Water Energy,Black & White,107,Promo,3,6,107-114_153052_holofoil,PR-1539,107,holofoil,playpokemon
+371584,Watchog,Black & White,79,Promo,2,1.16,079-114_164287_reverseholofoil,PR-1539,079,reverseholofoil,leaguepromo
+371585,Whirlipede,Black & White,53,Promo,2,1.13,053-114_164288_reverseholofoil,PR-1539,053,reverseholofoil,leaguepromo
+371586,Krokorok,Black & White,64,Promo,2,0.34,064-114_164211_reverseholofoil,PR-1539,064,reverseholofoil,leaguepromo
+371590,Zebstrika,Black & White,42,Promo,2,2.32,042-114_153276_reverseholofoil,PR-1539,042,reverseholofoil,leaguepromo
+450528,Water Energy,Black & White,107,Promo,3,3.15,107-114_153052_holofoil,PR-1539,107,holofoil,playpokemon
+371588,Cryogonal,Noble Victories,32,Promo,2,1.09,032-101_147240_reverseholofoil,PR-1539,032,reverseholofoil,leaguepromo
+371589,Fraxure,Noble Victories,87,Promo,2,2.52,087-101_164164_reverseholofoil,PR-1539,087,reverseholofoil,leaguepromo
+371594,Enhanced Hammer,Dark Explorers,94,Promo,2,2.6,094-108_126177_reverseholofoil,PR-1539,094,reverseholofoil,pokemonleague
+371591,Skyla,Boundaries Crossed,134,Promo,3,1.17,134-149_126200_reverseholofoil,PR-1539,134,reverseholofoil,pokemonleague
+371595,Escape Rope,Plasma Storm,120,Promo,2,2.71,120-135_126178_reverseholofoil,PR-1539,120,reverseholofoil,pokemonleague
+567076,Ghetsis,Plasma Freeze,101,Promo,,2.54,101-116_145860,PR-1840,101,nonfoil,
+886897,Squirtle,Plasma Blast,14,Promo,2,76.13,014-101_155087,MCAP,014,nonfoil,buildabearworkshopexclusive
+371593,Bianca,Legendary Treasures,109,Promo,2,1.4,109-113_126175_reverseholofoil,PR-1539,109,reverseholofoil,pokemonleague
+886890,Charmander,Legendary Treasures,17,Promo,2,22.75,017-113_155083,MCAP,017,nonfoil,buildabearworkshopexclusive
+371599,Professor's Letter,XY,123,Promo,1,2.85,123-146_126193_reverseholofoil,PR-1539,123,reverseholofoil,pokemonleague
+371601,Magnetic Storm,Flashfire,91,Promo,2,1.82,091-106_138126_reverseholofoil,PR-1539,091,reverseholofoil,pokemonleague
+886906,Snorlax,Flashfire,80,Promo,2,199.99,080-106_232309,MCAP,080,nonfoil,buildabearworkshopexclusive
+371604,Battle Reporter,Furious Fists,88,Promo,3,1.38,088-111_133418_reverseholofoil,PR-1539,088,reverseholofoil,pokemonleague
+371606,Training Center,Furious Fists,102,Promo,2,1.3,102-111_153311_reverseholofoil,PR-1539,102,reverseholofoil,pokemonleague
+371596,Crushing Hammer,XY Kalos Starter Set,34,Promo,2,9.01,034-039_126176_reverseholofoil,PR-1539,034,reverseholofoil,pokemonleague
+371598,Tierno,XY Kalos Starter Set,39,Promo,2,0.96,039-039_126201_reverseholofoil,PR-1539,039,reverseholofoil,pokemonleague
+886888,Pikachu,Roaring Skies,20,Promo,2,74.89,020-108_155086,MCAP,020,nonfoil,buildabearworkshopexclusive
+886898,Meowth,Roaring Skies,67,Promo,2,0,067-108_155085,MCAP,067,nonfoil,buildabearworkshopexclusive
+722693,Ponyta,Generations,14,Promo,2,20.48,014-083_635612_holofoil,MCAP,014,holofoil,ukexclusivepromo
+722697,Geodude,Generations,43,Promo,2,18.41,043-083_600060_holofoil,GEN,043,holofoil,stamped
+722699,Meowth,Generations,53,Promo,2,40.39,053-083_681598_holofoil,MCAP,053,holofoil,20thanniversary
+371655,Braixen,Fates Collide,12,Promo,2,1.03,012-124_153303_reverseholofoil,PR-1539,012,reverseholofoil,pokemonleague
+873083,Electabuzz,Evolutions,41,Promo,2,53.88,041-108_153288_holofoil,MCAP,041,holofoil,toysrus
+295325,Shiinotic,Sun & Moon,17,Promo,2,2.94,017-149_131300,PR-1840,017,nonfoil,
+295411,Kangaskhan,Sun & Moon,99,Promo,2,1.59,099-149_131301,PR-1840,099,nonfoil,
+295426,Oranguru,Sun & Moon,113,Promo,2,2.01,113-149_131303,PR-1840,113,nonfoil,
+450463,Vikavolt,Sun & Moon,52,Promo,2,1.25,052-149_131736_holofoil,PR-1539,052,holofoil,pokemonleague
+886904,Psyduck,Sun & Moon,28,Promo,2,45,028-149_230941,MCAP,028,nonfoil,buildabearworkshopexclusive
+886905,Snubbull,Sun & Moon,90,Promo,2,40,090-149_230942,MCAP,090,nonfoil,buildabearworkshopexclusive
+888622,Cosmog,Sun & Moon,64,Promo,2,1.2,064-149_144671_holofoil,MCAP,064,holofoil,toysrus
+319255,Alolan Vulpix,Guardians Rising,21,Promo,4,18.21,021-145_131861_holofoil,MCAP,021,holofoil,toysrus
+371618,Oricorio,Guardians Rising,14,Promo,2,0.71,014-145_133846_reverseholofoil,PR-1539,014,reverseholofoil,pokemonleague
+371619,Oricorio,Guardians Rising,56,Promo,2,0.65,056-145_139857_reverseholofoil,PR-1539,056,reverseholofoil,pokemonleague
+371620,Oricorio,Guardians Rising,46,Promo,2,0.92,046-145_134920_reverseholofoil,PR-1539,046,reverseholofoil,pokemonleague
+371657,Counter Catcher,Crimson Invasion,91,Promo,4,9.34,091-111_158422_reverseholofoil,PR-1539,091,reverseholofoil,"leaguecup,staff"
+886901,Jigglypuff,Crimson Invasion,71,Promo,2,0,071-111_191902,MCAP,071,nonfoil,buildabearworkshopexclusive
+371627,Torterra,Ultra Prism,9,Promo,2,1.75,009-156_164788_reverseholofoil,PR-1539,009,reverseholofoil,pokemonleague
+371630,Buzzwole,Forbidden Light,77,Promo,2,2.33,077-131_169142_reverseholofoil,PR-1539,077,reverseholofoil,pokemonleague
+888624,Fennekin,Forbidden Light,15,Promo,3,15,15-131_558745_holofoil,SMP,15,holofoil,toysrus
+888626,Dratini,Dragon Majesty,35,Promo,2,0,35-70_656276_reverseholofoil,MCAP,35,reverseholofoil,toysrus
+371637,Lost Blender,Lost Thunder,181,Promo,3,0.6,181-214_182886_reverseholofoil,PR-1539,181,reverseholofoil,pokemonleague
+449358,Cosmoem,Cosmic Eclipse,101,Promo,2,0.16,101-236_520084_reverseholofoil,PR-1539,101,reverseholofoil,
+449868,Lunala,Cosmic Eclipse,102,Promo,2,11,102-236_519139_reverseholofoil,PR-1539,102,reverseholofoil,
+895476,Gengar,Sword & Shield,85,Promo,2,0,085-202_694960_holofoil,MCAP,085,holofoil,libraryexclusive
+547931,Galarian Darmanitan,Darkness Ablaze,44,Promo,,5.17,044-189_220097_holofoil,PR-1840,044,holofoil,crackediceholo
+547936,Galarian Sirfetch'd,Darkness Ablaze,98,Promo,,5.71,098-189_220096_holofoil,PR-1840,098,holofoil,crackediceholo
+715463,Turbo Patch,Darkness Ablaze,172,Promo,3,0,172-189_274093_reverseholofoil,PR-1539,172,reverseholofoil,"pokemonleague,thankyou"
+845413,Galarian Mr. Rime,Darkness Ablaze,036,Promo,2,1.89,036-189_274096_reverseholofoil,MCAP,036,reverseholofoil,"pokemonleague,thankyou"
+845419,Dedenne,Darkness Ablaze,078,Promo,2,4.98,078-189_274097_reverseholofoil,PR-1539,078,reverseholofoil,"pokemonleague,thankyou"
+845422,Polteageist,Darkness Ablaze,083,Promo,2,0.96,083-189_274095_reverseholofoil,PR-1539,083,reverseholofoil,"pokemonleague,thankyou"
+547881,Charizard,Vivid Voltage,25,Promo,2,11.13,025-185_227648_holofoil,PR-1840,025,holofoil,crackediceholo
+547886,Drednaw,Vivid Voltage,39,Promo,,2.21,039-185_227650_holofoil,PR-1840,039,holofoil,crackediceholo
+874539,Zapdos,Vivid Voltage,48,Promo,2,6,048-185_489360_holofoil,MCAP,048,holofoil,cosmosholo
+562455,Tepig,Battle Styles,23,Promo,,0.26,023-163_234728_holofoil,MCAP,023,holofoil,cosmosholo
+562456,Shinx,Battle Styles,46,Promo,,0.69,046-163_234727_holofoil,MCAP,046,holofoil,cosmosholo
+752310,Galarian Slowking,Chilling Reign,098,Promo,2,5.14,098-198_487688_holofoil,MCAP,098,holofoil,cosmosholo
+751840,Pikachu,Evolving Skies,049,Promo,2,6,049-203_544181_reverseholofoil,PR-1539,049,reverseholofoil,pokemonleague
+901055,Marshadow,Evolving Skies,080,Promo,2,2.3,080-203_514450_holofoil,MCAP,080,holofoil,cosmosholo
+778297,Moltres,Brilliant Stars,021,Promo,3,1.72,021-172_489358_holofoil,MCAP,021,holofoil,cosmosholo
+731412,Absol,Astral Radiance,097,Promo,3,1.14,097-189_554303_holofoil,MCAP,097,holofoil,cosmosholo
+749041,Forest Seal Stone,Silver Tempest,156,Promo,2,4,156-195_527882,PR-1840,156,nonfoil,
+874538,Articuno,Silver Tempest,036,Promo,2,5.54,036-195_489359_holofoil,MCAP,036,holofoil,cosmosholo
+782676,Armarouge,Scarlet & Violet,041,Promo,3,2.69,041-198_505042_holofoil,MCAP,041,holofoil,lineholo
+800837,Skeledirge,Scarlet & Violet,038,Promo,4,0.81,038-198_620552_holofoil,MCAP,038,holofoil,sparkleholo
+858713,Spiritomb,Scarlet & Violet,129,Promo,2,1.85,129-198_619034_holofoil,MCAP,129,holofoil,cosmosholo
+759872,Maschiff,Paldea Evolved,142,Promo,2,0.29,142-193_544444_holofoil,MCAP,142,holofoil,cosmosholo
+785463,Pikachu ex,Paldea Evolved,063,Promo,2,3.52,063-193_565437_holofoil,MCAP,063,holofoil,holidaycalendar
+785703,Hydreigon,Paldea Evolved,140,Promo,2,1.88,140-193_556978_holofoil,BLE,140,holofoil,cosmosholo
+786659,Rockruff,Paldea Evolved,116,Promo,2,4.89,116-193_678764_holofoil,BLE,116,holofoil,cosmosholo
+858714,Larvitar,Paldea Evolved,110,Promo,2,4.9,110-193_610124_holofoil,MCAP,110,holofoil,cosmosholo
+858715,Pupitar,Paldea Evolved,111,Promo,2,5.72,111-193_610123_holofoil,MCAP,111,holofoil,cosmosholo
+858716,Tyranitar,Paldea Evolved,135,Promo,4,5.5,135-193_610125_holofoil,MCAP,135,holofoil,cosmosholo
+791826,Greavard,Obsidian Flames,100,Promo,2,0.25,100-197_613974_holofoil,PR-1840,100,holofoil,cosmosholo
+791828,Charmeleon,151,005,Promo,5,1.66,005-165_586829_holofoil,MCAP,005,holofoil,cosmosholo
+861151,Gengar,151,094,Promo,2,51.67,094-165_662072_holofoil,MCAP,094,holofoil,cosmosholo
+749909,Iron Moth,Paradox Rift,028,Promo,6,0.49,028-182_545659_reverseholofoil,MCAP,028,reverseholofoil,europeanpromo
+783485,Espathra,Paradox Rift,081,Promo,4,0.18,081-182_633143_holofoil,MCAP,081,holofoil,cosmosholo
+784939,Honedge,Paradox Rift,131,Promo,2,0.79,131-182_643130_holofoil,MCAP,131,holofoil,cosmosholo
+784940,Doublade,Paradox Rift,132,Promo,2,1.48,132-182_643131_holofoil,MCAP,132,holofoil,cosmosholo
+841258,Zekrom,Paradox Rift,066,Promo,2,1.71,066-182_664140_holofoil,MCAP,066,holofoil,stamped
+756335,Ceruledge,Paldean Fates,040,Promo,3,16.07,040-091_542095_holofoil,MCAP,040,holofoil,"pokemonday,cosmosholo"
+833339,Charmander,Paldean Fates,007,Promo,2,0.6,007-091_641613_holofoil,MCAP,007,holofoil,cosmosholo
+833342,Charmeleon,Paldean Fates,008,Promo,2,0.45,008-091_641614_holofoil,MCAP,008,holofoil,cosmosholo
+762531,Koraidon,Temporal Forces,119,Promo,4,3.35,119-162_586555,MCAP,119,nonfoil,europeanpromo
+766665,Iron Valiant,Temporal Forces,079,Promo,2,0.17,079-162_563016_holofoil,MCAP,079,holofoil,cosmosholo
+800144,Pikachu,Temporal Forces,051,Promo,2,1.89,051-162_599656_holofoil,MCAP,051,holofoil,cosmosholo
+800145,Hoothoot,Temporal Forces,126,Promo,2,0.36,126-162_595475_holofoil,MCAP,126,holofoil,cosmosholo
+800146,Noctowl,Temporal Forces,127,Promo,2,0.59,127-162_595476_holofoil,MCAP,127,holofoil,cosmosholo
+804338,Miraidon,Temporal Forces,121,Promo,4,21.89,121-162_604492_holofoil,MCAP,121,holofoil,cosmosholo
+865201,Incineroar ex,Temporal Forces,034,Promo,4,3.27,034-162_664089_holofoil,PR-1528,034,holofoil,
+866038,Iron Treads,Temporal Forces,118,Promo,2,1.52,118-162_666602_holofoil,MCAP,118,holofoil,stamped
+866039,Great Tusk,Temporal Forces,096,Promo,2,2.27,096-162_666604_holofoil,MCAP,096,holofoil,stamped
+800147,Dipplin,Twilight Masquerade,018,Promo,3,0.31,018-167_599655_holofoil,MCAP,018,holofoil,cosmosholo
+830114,Wellspring Mask Ogerpon ex,Twilight Masquerade,064,Promo,4,3.09,064-167_645415_holofoil,MCAP,064,holofoil,stamped
+858724,Sinistcha,Twilight Masquerade,022,Promo,3,9.8,022-167_616155_holofoil,BLE,022,holofoil,cosmosholo
+858725,Hisuian Arcanine,Twilight Masquerade,100,Promo,2,28.23,100-167_616142_holofoil,BLE,100,holofoil,cosmosholo
+841260,Kingdra ex,Shrouded Fable,012,Promo,3,2.09,012-064_664058_holofoil,MCAP,012,holofoil,stamped
+819402,Melmetal,Stellar Crown,104,Promo,2,13.58,104-142_626636_holofoil,MCAP,104,holofoil,cosmosholo
+841263,Reshiram,Stellar Crown,022,Promo,2,0.4,022-142_664136_holofoil,MCAP,022,holofoil,stamped
+841265,Meltan,Stellar Crown,102,Promo,2,2.2,102-142_664144_holofoil,MCAP,102,holofoil,stamped
+841273,Latias ex,Surging Sparks,076,Promo,4,6.89,076-191_663020_holofoil,MCAP,076,holofoil,stamped
+841275,Duraludon,Surging Sparks,129,Promo,2,1.49,129-191_663168_holofoil,MCAP,129,holofoil,stamped
+858727,Gastrodon,Surging Sparks,107,Promo,2,10.61,107-191_636308_holofoil,MCAP,107,holofoil,cosmosholo
+858734,Sylveon,Prismatic Evolutions: Additionals,040,Promo,4,5,040-131_654647_holofoil,MCAP,040,holofoil,cosmosholo
+819347,Hop's Dubwool,Journey Together: Additionals,136,Promo,2,0.32,136-159_628291_holofoil,MCAP,136,holofoil,cosmosholo
+833946,Team Rocket's Mimikyu,Destined Rivals: Additionals,087,Promo,2,15.3,087-182_634333_holofoil,MCAP,087,holofoil,"prerelease,staff"
+862171,Team Rocket's Zapdos,Destined Rivals: Additionals,070,Promo,4,2.18,070-182_658501_holofoil,MCAP,070,holofoil,cosmosholo

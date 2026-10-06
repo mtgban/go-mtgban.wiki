@@ -1,0 +1,21 @@
+game,cardmarket_id,cardmarket_shelf,cardmarket_name,cardmarket_number,cardtrader_blueprint,cardtrader_version,guide_trend_eur,guide_trend_foil_eur,tcgplayer_product,want_row,note
+lorcana,835454,Promos Year 2,Stitch - Little Rocket,43,345629,43/P2,0,41.55,,new row carrying this cardmarketId,P2 #43; CardTrader 43/P2
+lorcana,895480,Promos Year 2,Snow White - Unexpected Houseguest,042,397268,42/P2 | Chinese Exclusive,0,0,,new row carrying this cardmarketId,P2 #42 Chinese Exclusive; distinct from DLPC 41 JP Exclusive (cm 830054)
+lorcana,891468,Promos Year 3,Maleficent - Monstrous Dragon (V.3),61,,,33.75,0,,new row carrying this cardmarketId,PR3 #61 V.3; Cardmarket only
+lorcana,891469,Promos Year 3,Maleficent - Monstrous Dragon (V.4),62,,,0,200,,new row carrying this cardmarketId,PR3 #62 V.4; Cardmarket only
+lorcana,891472,Promos Year 3,Elsa - Exploring the Unknown (V.2),59,395329,59/P3,0,26.44,,new row carrying this cardmarketId,PR3 #59; CardTrader 59/P3
+lorcana,906561,Lorcana Challenge Promos Year 3,The Headless Horseman - Cursed Rider (V.1),13,410430,13/C2 | Foil,0,0,,new row carrying this cardmarketId,"Challenge Y3 #13 foil (V.1 = foil, like #11/#12/#14 which DLPC carries as ""(Foil)"")"
+lorcana,912787,Promos Year 4,Daisy Duck - Paranormal Investigator (V.1),7,,,35,0,,new row carrying this cardmarketId,"PR4 #7; Cardmarket only, reprint of DLPC 23"
+lorcana,912788,Promos Year 4,Daisy Duck - Paranormal Investigator (V.2),8,,,0,145,,new row carrying this cardmarketId,"PR4 #8; Cardmarket only, reprint of DLPC 24"
+riftbound,866421,Origins: Promos,Altar to Unity,275a,367440,Alternate Art,0,396.11,,new row carrying this cardmarketId,promo absent from TCGplayer; CardTrader blueprint has no TCGplayer id
+riftbound,900480,Origins: Promos,"Jinx, Demolitionist",080,404412,2026 Fan Festa Promo,29.89,0,,new row carrying this cardmarketId,promo absent from TCGplayer; CardTrader blueprint has no TCGplayer id
+riftbound,900504,Origins: Promos,"Yasuo, Remorseful",076a,,,305.61,0,,new row carrying this cardmarketId,promo absent from TCGplayer and CardTrader
+riftbound,873230,Spiritforged: Promos,"Irelia, Blade Dancer",195a,374738,Showcase | Lunar Revel 2026,130,118.66,,new row carrying this cardmarketId,promo absent from TCGplayer; CardTrader blueprint has no TCGplayer id
+riftbound,874096,Spiritforged: Promos,Blade of the Ruined King (V.2 - Epic),178b,374953,Top 8,0,0,,new row carrying this cardmarketId,promo absent from TCGplayer; CardTrader blueprint has no TCGplayer id
+riftbound,874097,Spiritforged: Promos,Blade of the Ruined King (V.1 - Epic),178a,374954,Champion Prize,0,0,,new row carrying this cardmarketId,promo absent from TCGplayer; CardTrader blueprint has no TCGplayer id
+riftbound,891137,Spiritforged: Promos,"Rengar, Pouncing",025a,408693,Nexus Night Promo,0,773.88,,new row carrying this cardmarketId,promo absent from TCGplayer; CardTrader blueprint has no TCGplayer id
+riftbound,890067,Unleashed: Promos,"Poppy, Defender of the Meek (V.3 - Showcase)",178b,394807,Summoner Skirmish | Champion,0,0,,new row carrying this cardmarketId,promo absent from TCGplayer; CardTrader blueprint has no TCGplayer id
+riftbound,891913,Unleashed: Promos,Lillia Fae Fawn,082b,408923,Champion Prize,0,0,,new row carrying this cardmarketId,promo absent from TCGplayer; CardTrader blueprint has no TCGplayer id
+riftbound,903066,Vendetta: Promos,"Jayce, Brilliant Inventor (V.1 - Epic)",068,406631,Vendetta Regional Qualifier | Participation Promo,38.17,24.36,,new row carrying this cardmarketId,promo absent from TCGplayer; CardTrader blueprint has no TCGplayer id
+riftbound,903067,Vendetta: Promos,"Jayce, Brilliant Inventor (V.2 - Showcase)",068a,406632,Vendetta Regional Qualifier | Top 128,0,457.35,,new row carrying this cardmarketId,promo absent from TCGplayer; CardTrader blueprint has no TCGplayer id
+gundam,908683,Special Tournament Promos,Char's Zaku II (ST03-006) (V.1 - Legendary Rare),ST03-006,,,0,0,,new row carrying this cardmarketId if the print exists,Gundam Promotional Cards holds no Special Tournament ST03-006; unpriced on Cardmarket; resolver refuses it by id
