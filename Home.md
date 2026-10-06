@@ -14,3 +14,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Card Trader id overrides and shelf guards|Cardtrader-id-overrides]] (mtgban/go-mtgban#1128)
 - [[Card Kingdom sweep, 2026-10-05|Cardkingdom-sweep]] (mtgban/go-mtgban#1133)
 - [[Card Trader Magic: which id names the printing|Cardtrader-magic-ids]] (mtgban/go-mtgban#1144)
+- [[Strike Zone sweep, 2026-10-05|Strikezone-sweep]] (mtgban/go-mtgban#1141)
