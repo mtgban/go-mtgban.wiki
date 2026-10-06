@@ -13,3 +13,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Resolver fixes from the 2026-10-05 census|Cardmarket-resolver-census]] (mtgban/go-mtgban#1127)
 - [[Card Trader id overrides and shelf guards|Cardtrader-id-overrides]] (mtgban/go-mtgban#1128)
 - [[Card Kingdom sweep, 2026-10-05|Cardkingdom-sweep]] (mtgban/go-mtgban#1133)
+- [[Card Trader Magic: which id names the printing|Cardtrader-magic-ids]] (mtgban/go-mtgban#1144)
