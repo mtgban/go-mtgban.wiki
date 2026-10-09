@@ -20,3 +20,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Game Nerdz sweep, 2026-10-05|Gamenerdz-sweep]] (mtgban/go-mtgban#1153)
 - [[Magic Corner: a version written on the buylist name|Magiccorner-buylist-versions]] (mtgban/go-mtgban#1156)
 - [[Magic Corner: Cardmarket ids in image names|Magiccorner-image-ids]] (mtgban/go-mtgban#1156)
+
+## 2026-10-09 sweep
+- [[Cardmarket Magic versions: per-product changes (2026-10-09)|Sweep-2026-10-09-cm-magic-versions]] (mtgban/go-mtgban#1188)
