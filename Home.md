@@ -39,3 +39,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-09 sweep
 - [[Hareruya retail replay moves, 2026-10-09|Hareruya-retail-moves-2026-10-09]] (mtgban/go-mtgban#1195)
+
+## 2026-10-09 sweep
+- [[CardTrader fixes, per-listing moves|CardTrader-Fixes-2026-10-09]] (mtgban/go-mtgban#1196)
