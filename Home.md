@@ -60,3 +60,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-09 sweep
 - [[Game Nerdz per-listing moves (PR 1208)|Gamenerdz-Per-Listing-Moves]] (mtgban/go-mtgban#1208)
+
+## 2026-10-09 sweep
+- [[Magic Corner replay: 29 gained, 81 moved, 0 lost|Sweep-2026-10-09-Lowprio-Others-Replay]] (mtgban/go-mtgban#1210)
