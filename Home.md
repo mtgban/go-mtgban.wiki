@@ -23,3 +23,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-09 sweep
 - [[Cardmarket Magic versions: per-product changes (2026-10-09)|Sweep-2026-10-09-cm-magic-versions]] (mtgban/go-mtgban#1188)
+
+## 2026-10-09 sweep
+- [[Cardmarket One Piece, Pokemon and Yu-Gi-Oh: per-product changes (2026-10-09)|Sweep-2026-10-09-cm-nonmagic]] (mtgban/go-mtgban#1189)
