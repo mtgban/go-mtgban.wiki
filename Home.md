@@ -51,3 +51,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-09 sweep
 - [[CSI One Piece, Riftbound and Palworld per-listing moves|CSI-OnePiece-Riftbound-Palworld-Moves]] (mtgban/go-mtgban#1204)
+
+## 2026-10-09 sweep
+- [[Cool Stuff Inc Pokemon shelf fixes: per-listing moves|csi-pokemon-shelf-moves]] (mtgban/go-mtgban#1206)
