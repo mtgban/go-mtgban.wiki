@@ -48,3 +48,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-09 sweep
 - [[Pokemon placement and finish tie-breaks (PR #1203)|Pokemon-tie-breaks]] (mtgban/go-mtgban#1203)
+
+## 2026-10-09 sweep
+- [[CSI One Piece, Riftbound and Palworld per-listing moves|CSI-OnePiece-Riftbound-Palworld-Moves]] (mtgban/go-mtgban#1204)
