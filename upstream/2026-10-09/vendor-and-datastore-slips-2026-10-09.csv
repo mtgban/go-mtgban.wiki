@@ -1,0 +1,13 @@
+owner,game,id_kind,id,field,current,wanted,evidence
+datastore-gen,fleshandblood,uuid,kyo001_537219_rainbowfoil,name,"Kayo, Armed and Dangerous",Kayo,"KYO001 is the Kayo Blitz Deck's young hero (Brute Hero Young, rainbow foil) per LSS cards.fabtcg.com and the-fab-cube card.json; Kayo, Armed and Dangerous is the adult hero (HVY001/AKO001/HER108/WIN028); Cardmarket 760404 'Kayo (Rainbow Foil)' is right; go-mtgban fabRenames row 760404 copies the datastore name and must be dropped once fixed"
+tcgplayer,fleshandblood,tcgplayer_product,537219,name,"Kayo, Armed and Dangerous",Kayo,"KYO001 young hero, see datastore-gen kyo001_537219_rainbowfoil; source of the datastore's name"
+cardtrader,fleshandblood,cardtrader_blueprint,281905,name,"Kayo, Armed and Dangerous",Kayo,"KYO001 young hero, see datastore-gen kyo001_537219_rainbowfoil"
+cardmarket,fleshandblood,cardmarket_product,604970,name,Ironrot Chest (Artist Proof),Ironrot Plate (Artist Proof),Slingshot Underground #002; datastore OXO002 is Ironrot Plate; no card named Ironrot Chest exists (CardTrader 158894 repeats the slip)
+cardtrader,fleshandblood,cardtrader_blueprint,158894,name,Ironrot Chest,Ironrot Plate,"OXO002, see Cardmarket 604970"
+cardmarket,fleshandblood,cardmarket_product,899323,number,277,441,CardTrader 403197 FAB441; FAB277 is Glyph Overlay (Red)
+cardmarket,fleshandblood,cardmarket_product,747346,name,Popped Collar Pollo,(delete: duplicate),"no number, no prices, id adjacent to LSS 747347-747349 Popped Collar Polo"
+cardmarket,fleshandblood,cardmarket_product,790994,name,Heatbeat of Candlehold (Extended Art Rainbow Foil),(delete: duplicate of 794820),794820 is the correctly spelt product of FAB269
+datastore-gen,fleshandblood,uuid,tnp035_722627_coldfoil,name,Barraging Beatdown (Marvel),"Barraging Beatdown (Yellow) or Barraging Beatdown, as TNP034/TNP036",row minted from TCGplayer 722627 whose title drops the pitch; Cardmarket 890075 and CardTrader 394761 both say Yellow
+cardtrader,fleshandblood,cardtrader_blueprint,373070,tcg_player_id,821689,0 (unknown),the value is the blueprint's own Cardmarket id 821689 (Intellect Penalty Token Cold Foil JDG037)
+cardtrader,fleshandblood,cardtrader_blueprint,413605-413614,tcg_player_id,0,"722616,722618,722619,722620,722621,722622,722623,722624,722625,722626","FAB514a..j Corrupted Corpse (Marvel); TCGplayer titles carry (A)..(J); recheck before filing, IAR-era promo added 2026-09-16"
+cardtrader,lorcana,cardtrader_blueprint,412625,collector_number,24/C3,check,"Cardmarket 910860 Mickey Mouse - Brave Little Tailor (V.2) is #12, same as V.1; one of the two is wrong"

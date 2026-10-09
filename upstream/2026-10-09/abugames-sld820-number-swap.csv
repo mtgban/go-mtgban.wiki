@@ -1,0 +1,3 @@
+abu_product_id,current_card_number,correct_card_number,current_scryfall_id,correct_scryfall_id,evidence
+8037997,820★,820,3722c7e8-bba3-4db0-a157-577cf37f53b4,6002d99a-c7b4-4845-aca9-b55dabb62d9f,Nonfoil title and TCGplayer 547740 resolve to SLD 820 nonfoil; current Scryfall ID resolves to SLD 820★ foil in the loaded backend
+8037999,820,820★,6002d99a-c7b4-4845-aca9-b55dabb62d9f,3722c7e8-bba3-4db0-a157-577cf37f53b4,FOIL title and TCGplayer 547742 resolve to SLD 820★ foil; current Scryfall ID resolves to SLD 820 nonfoil in the loaded backend

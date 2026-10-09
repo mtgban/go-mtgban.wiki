@@ -1,0 +1,7 @@
+sku,name,field,current_value,correct_value,evidence
+SGL-MTG-PRM-GAME_2025_001-ENF,"Cloud, Midgar Mercenary",scryfall_id / tcgplayer_id,570ca3e8-1563-4cef-8559-776982a78838 / 638818 (the Pro Tour product PT_2025_001),the Game Edition Cloud (Card Kingdom 321597 'Game Edition Foil'; PMEI 2025-21; tcgplayer 656729),only shared-id group in the Magic catalog; SCG prices it $49.49 while the Pro Tour Cloud sells at about $18k
+SGL-MTG-PRM-PTQ_2025_002-ENN,Tifa Lockhart,scryfall_id / tcgplayer_id,empty,PF25 9 nonfoil (MagicCon promo; Card Kingdom PF25-0009 'MagicCon Non-Foil' at $2399.99),SCG price $1799.99 matches the MagicCon Tifa not the $31 Final Fantasy prerelease
+SGL-MTG-PRM-PTQ_2025_002-ENF,Tifa Lockhart,scryfall_id / tcgplayer_id,empty,PF25 9 foil (Card Kingdom foil $6399.99),SCG price $4049.99
+SGL-FAB-DYN-110-ENR,Hyper Driver (Red),finish,Rainbow Foil (buylist placeholder qty 0),no such printing,TCGplayer product 453390 has Normal and Cold Foil only
+SGL-FAB-HVY-155-ENR,Flat Trackers,finish,Rainbow Foil (buylist placeholder qty 0),no such printing,TCGplayer product 533043 has Normal and Cold Foil only
+SGL-LOR-PRM-P01_041a-ENC,Let It Go,number,P01 #041a,DLPC 2 (Top 128 Challenge foil; TCGplayer 544501),the sku number is not a Lorcana promo number; SCG labels the product Challenge and the datastore carries it as DLPC 2

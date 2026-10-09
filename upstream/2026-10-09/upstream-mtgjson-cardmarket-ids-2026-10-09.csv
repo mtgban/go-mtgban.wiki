@@ -1,0 +1,21 @@
+set,number,name,mtgjson_uuid,scryfall_id,current_mcmId,proposed_cardmarket_id,evidence
+SUM,292,Plains,e9816d23-6491-5bc3-9410-64174d6de68a,fc776814-bc15-421e-990f-6de7b5f6873f,16937,16942,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,293,Plains,a5ebd08e-9beb-5610-85a6-556013a746b3,621c7296-a1d1-49da-a1f1-dd62758ad7f7,16937,16947,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,294,Plains,b99eed30-2d5d-57d6-9353-4b18c981fdbd,e7847fb1-bb6b-414f-9639-8be5b6f09917,16937,16937,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,295,Island,6c92acf6-29b7-501c-bb31-bcc0e6aaa88e,8b8d9fae-a2a8-425a-8b82-34aa8e3eef06,16935,16940,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,296,Island,200667fc-e322-510c-836c-19730ed50430,0aea8148-43a7-45dc-84b1-8636cdb50412,16935,16935,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,297,Island,99a6b68f-5426-554a-9b9f-ea73dbc654ea,e24d0c78-4df5-4cc9-8b9e-65b969c5babd,16935,16945,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,298,Swamp,0e0a78c6-7d64-5fc9-9719-102b191324d9,51477c65-1fc6-4a0c-986f-d51d4e36bc1a,16938,16943,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,299,Swamp,e8ddbab6-9c9e-5554-948e-06ff98072054,0b35ed4a-c1b1-4cf7-8eab-95a85ce75e92,16938,16948,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,300,Swamp,bc0855fb-db03-5b38-b558-e1906e216fec,91f15da4-396e-4704-926f-cda3b3f532e0,16938,16938,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,301,Mountain,e9ee72b8-f819-54b9-b636-719fed241c8f,bf11766b-2614-433d-a3b3-e49b31769c98,16936,16946,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,302,Mountain,86ce6fe0-b393-52c4-9827-bef73f2f9cba,0d446f70-cdbf-4ac3-81db-6fe77e064dd0,16936,16936,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,303,Mountain,e8c1b019-002e-5df4-a063-80e641742afb,0cc818c8-32b7-4f15-9db5-0aacb92296b1,16936,16941,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,304,Forest,8e2ecf65-f6ac-5aa3-a5f2-0e2ed0224457,450d2a6a-0576-44c3-ba66-3a64f5e65fcf,16934,16944,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,305,Forest,64414f5b-b1ac-550f-b76b-27233f5f1439,bd712cf8-d5aa-439f-8030-db612bf6d0b1,16934,16939,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+SUM,306,Forest,813f8ed4-bfd7-5336-84d7-28573aae32b5,8dc0660e-6fe0-48b9-aba0-0e7a72ea4afd,16934,16934,CardTrader blueprint links this number to this Cardmarket product; all three arts carry the V.1 id upstream
+MIR,120†,Ebony Charm,044c4a7a-2863-5113-ae27-9490a6104006,72bf17a8-d30d-4ac4-b052-7226de1b9679,8069,878087,"CardTrader 380336 ""Korrigierte Version"" (scryfall 72bf17a8) is Cardmarket 878087 Ebony Charm (V.2); 8069 is the uncorrected MIR 120"
+PLST,MUL-12,"Tetsuko Umezawa, Fugitive",4eaa62b5-9070-55b6-8ecf-6a2551113a1c,04f0f06a-9768-4c32-ac2f-fd54b650b111,,826306,CardTrader 336002 (scryfall 04f0f06a) links Cardmarket 826306; DOM-69 is 793101 (CardTrader 304121)
+4BB,376,Forest,54b0d1ae-9db1-50aa-b5ce-909a7b8f977a,37876a70-a403-4d59-83cb-e1df8688e61c,249454,251139,upstream 249454 is a WCD 2002 Sim Han How Forest product (CardTrader 4ebb blueprints; image not checked)
+4BB,377,Forest,6c5317c3-d1e3-5c43-a870-d9aee5d62522,3f72315b-4c5c-45c2-a5af-30fcfe28bb95,249455,251138,upstream 249455 is a WCD 2002 product (CardTrader 4ebb blueprints; image not checked)
+4BB,378,Forest,227019f0-283e-55f0-aa3b-38ce718cd96b,8f8f85ed-29ed-44f4-837a-0c6ef1e44f04,251138,251140,"upstream gives 251138, CardTrader 41791 gives 251140 (CardTrader 4ebb blueprints; image not checked)"

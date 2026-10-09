@@ -1,0 +1,38 @@
+cardmarket_id,cardmarket_shelf,cardmarket_name,cardmarket_number,walk_verdict,guide_trend_eur,target_row,target_set,target_number,target_promo_types,target_tcgplayer_id,tcgplayer_market_usd,confidence,evidence
+280585,EX Hidden Legends,Beldum,29,twin,31.27,029-101_488813,MCAP,029,,488813,35.71,high,2026-10-05 stamp census challenge; row still unheld
+882856,EX Unseen Forces,Bayleef,35,twin,60.77,35-115_232876,PR-1423,35,prerelease,232876,35.8,high,2026-10-05 stamp census challenge; row still unheld
+901195,EX Unseen Forces,Ho-Oh,27,twin,0,027-115_181559_holofoil,PR-1840,027,cosmosholo,181559,61.37,high,2026-10-05 stamp census challenge; row still unheld
+902372,HeartGold & SoulSilver,Delibird,39,twin,25,039-123_177131_reverseholofoil,PR-1539,039,leaguepromo,177131,4.89,exclude,exclude: row already priced by product 371563
+450528,Black & White,Water Energy,107,twin,3.28,107-114_153052_holofoil,PR-1539,107,playpokemon,153052,4.74,exclude,exclude: row already priced by product 371582
+567076,Plasma Freeze,Ghetsis,101,twin,2.54,101-116_145860,PR-1840,101,,145860,0.88,high,2026-10-05 stamp census challenge; row still unheld
+722693,Generations,Ponyta,14,twin,18.1,014-083_635612_holofoil,MCAP,014,ukexclusivepromo,635612,91.75,high,2026-10-05 stamp census challenge; row still unheld
+722697,Generations,Geodude,43,twin,18.41,043-083_600060_holofoil,GEN,043,stamped,600060,15,high,2026-10-05 stamp census challenge; row still unheld
+722699,Generations,Meowth,53,twin,40.39,053-083_681598_holofoil,MCAP,053,20thanniversary,681598,33.99,high,2026-10-05 stamp census challenge; row still unheld
+295325,Sun & Moon,Shiinotic,17,twin,2.79,017-149_131300,PR-1840,017,,131300,0.42,high,2026-10-05 stamp census challenge; row still unheld
+295411,Sun & Moon,Kangaskhan,99,twin,1.59,099-149_131301,PR-1840,099,,131301,0.44,high,2026-10-05 stamp census challenge; row still unheld
+295426,Sun & Moon,Oranguru,113,twin,2.01,113-149_131303,PR-1840,113,,131303,0.58,high,2026-10-05 stamp census challenge; row still unheld
+319255,Guardians Rising,Alolan Vulpix,21,twin,18.21,021-145_131861_holofoil,MCAP,021,toysrus,131861,28.26,high,2026-10-05 stamp census challenge; row still unheld
+371657,Crimson Invasion,Counter Catcher,91,twin,12.03,091-111_158422_reverseholofoil,PR-1539,091,"leaguecup,staff",158422,32,high,2026-10-05 stamp census challenge; row still unheld
+449358,Cosmic Eclipse,Cosmoem,101,twin,0.16,101-236_520084_reverseholofoil,PR-1539,101,,520084,45.55,exclude,"exclude: bare TCG name, EUR 0.16 vs USD 45.55; no second source"
+449868,Cosmic Eclipse,Lunala,102,twin,11,102-236_519139_reverseholofoil,PR-1539,102,,519139,250,exclude,"exclude: bare TCG name, EUR 11 vs USD 250; no second source"
+749041,Silver Tempest,Forest Seal Stone,156,twin,4,156-195_527882,PR-1840,156,,527882,0.53,high,2026-10-05 stamp census challenge; row still unheld
+800837,Scarlet & Violet,Skeledirge,038,twin,0.92,038-198_620552_holofoil,MCAP,038,sparkleholo,620552,6.91,high,2026-10-05 stamp census challenge; row still unheld
+858716,Paldea Evolved,Tyranitar,135,twin,4.63,135-193_610125_holofoil,MCAP,135,cosmosholo,610125,0.33,high,2026-10-05 stamp census challenge; row still unheld
+749909,Paradox Rift,Iron Moth,028,twin,0.49,028-182_545659_reverseholofoil,MCAP,028,europeanpromo,545659,29.98,high,2026-10-05 stamp census challenge; row still unheld
+841258,Paradox Rift,Zekrom,066,twin,2,066-182_664140_holofoil,MCAP,066,stamped,664140,1.2,high,2026-10-05 stamp census challenge; row still unheld
+762531,Temporal Forces,Koraidon,119,twin,3.35,119-162_586555,MCAP,119,europeanpromo,586555,25.65,high,2026-10-05 stamp census challenge; row still unheld
+800144,Temporal Forces,Pikachu,051,twin,2.23,051-162_599656_holofoil,MCAP,051,cosmosholo,599656,3,high,2026-10-05 stamp census challenge; row still unheld
+804338,Temporal Forces,Miraidon,121,twin,21.89,121-162_604492_holofoil,MCAP,121,cosmosholo,604492,1.63,high,2026-10-05 stamp census challenge; row still unheld
+865201,Temporal Forces,Incineroar ex,034,twin,3.22,034-162_664089_holofoil,PR-1528,034,,664089,3.71,exclude,exclude: row is the Jumbo Incineroar ex that Oversized products 864136/865203 reach by the jumbo rule
+858724,Twilight Masquerade,Sinistcha,022,twin,9.8,022-167_616155_holofoil,BLE,022,cosmosholo,616155,0.46,high,2026-10-05 stamp census challenge; row still unheld
+841273,Surging Sparks,Latias ex,076,twin,6.66,076-191_663020_holofoil,MCAP,076,stamped,663020,5.1,high,2026-10-05 stamp census challenge; row still unheld
+858734,Prismatic Evolutions: Additionals,Sylveon,040,twin,5.66,040-131_654647_holofoil,MCAP,040,cosmosholo,654647,5.42,high,2026-10-05 stamp census challenge; row still unheld
+819347,Journey Together: Additionals,Hop's Dubwool,136,twin,0.29,136-159_628291_holofoil,MCAP,136,cosmosholo,628291,0.21,high,2026-10-05 stamp census challenge; row still unheld
+833946,Destined Rivals: Additionals,Team Rocket's Mimikyu,087,twin,28.68,087-182_634333_holofoil,MCAP,087,"prerelease,staff",634333,149.1,high,2026-10-05 stamp census challenge; row still unheld
+862171,Destined Rivals: Additionals,Team Rocket's Zapdos,070,twin,2.57,070-182_658501_holofoil,MCAP,070,cosmosholo,658501,1.04,high,2026-10-05 stamp census challenge; row still unheld
+855028,Southeast Asia Promos,Air Balloon,BLK 079,refused,49.57,079-086_696170_holofoil,SEA,079,greatballleague,696170,,medium,"older product (2025) pairs with the League holofoil row, the 2026-10-07 product with the new GYM row"
+855691,Southeast Asia Promos,Wally's Compassion,MEG 132,refused,100.76,132-132_702301_holofoil,SEA,132,ultraballleague,702301,1,medium,"older product (2025) pairs with the League holofoil row, the 2026-10-07 product with the new GYM row"
+868432,Southeast Asia Promos,Lillie's Determination,MEG 119,refused,129.95,119-132_681248_holofoil,SEA,119,ultraballleague,681248,,medium,"older product (2025) pairs with the League holofoil row, the 2026-10-07 product with the new GYM row"
+916454,Southeast Asia Promos,Air Balloon,BLK 079,refused,0,079-086_714875,SEA,079,gym,714875,,medium,"older product (2025) pairs with the League holofoil row, the 2026-10-07 product with the new GYM row"
+916469,Southeast Asia Promos,Wally's Compassion,MEG 132,refused,0,132-132_714870,SEA,132,gym,714870,,medium,"older product (2025) pairs with the League holofoil row, the 2026-10-07 product with the new GYM row"
+916463,Southeast Asia Promos,Lillie's Determination,MEG 119,refused,0,119-132_714846,SEA,119,gym,714846,,medium,"older product (2025) pairs with the League holofoil row, the 2026-10-07 product with the new GYM row"

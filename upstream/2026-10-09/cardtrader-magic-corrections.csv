@@ -1,0 +1,41 @@
+blueprint_id,expansion,name,number,field,current,suggested,evidence
+48983,Ravnica Allegiance Prerelease,Domri's Nodorog,272,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 272, a planeswalker deck card or basic; no prerelease printing exists"
+48984,Ravnica Allegiance Prerelease,Charging War Boar,271,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 271, a planeswalker deck card or basic; no prerelease printing exists"
+48985,Ravnica Allegiance Prerelease,Ragefire,270,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 270, a planeswalker deck card or basic; no prerelease printing exists"
+48986,Ravnica Allegiance Prerelease,"Domri, City Smasher",269,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 269, a planeswalker deck card or basic; no prerelease printing exists"
+48987,Ravnica Allegiance Prerelease,Dovin's Automaton,268,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 268, a planeswalker deck card or basic; no prerelease printing exists"
+48988,Ravnica Allegiance Prerelease,Dovin's Dismissal,267,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 267, a planeswalker deck card or basic; no prerelease printing exists"
+48989,Ravnica Allegiance Prerelease,Elite Arrester,266,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 266, a planeswalker deck card or basic; no prerelease printing exists"
+48990,Ravnica Allegiance Prerelease,"Dovin, Architect of Law",265,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 265, a planeswalker deck card or basic; no prerelease printing exists"
+48991,Ravnica Allegiance Prerelease,Forest,264,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 264, a planeswalker deck card or basic; no prerelease printing exists"
+48992,Ravnica Allegiance Prerelease,Mountain,263,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 263, a planeswalker deck card or basic; no prerelease printing exists"
+48993,Ravnica Allegiance Prerelease,Swamp,262,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 262, a planeswalker deck card or basic; no prerelease printing exists"
+48994,Ravnica Allegiance Prerelease,Island,261,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 261, a planeswalker deck card or basic; no prerelease printing exists"
+48995,Ravnica Allegiance Prerelease,Plains,260,expansion,Ravnica Allegiance Prerelease,Ravnica Allegiance,"tcgplayer and scryfall ids both name RNA 260, a planeswalker deck card or basic; no prerelease printing exists"
+331102,Welcome Deck 2024,Serra Angel,025,scryfall_id,b804473a-0dc6-473a-89c2-0b35ef6856de,,Scryfall answers 404 for this id and has no Welcome Deck 2024 set; sibling blueprints on this shelf carry live PLST ids
+331108,Welcome Deck 2024,Plains,267,scryfall_id,34446378-a1fb-4102-8a2c-313a020bda0c,,Scryfall answers 404 for this id and has no Welcome Deck 2024 set; sibling blueprints on this shelf carry live PLST ids
+331139,Welcome Deck 2024,Dawnhart Rejuvenator,180,scryfall_id,6e7b4c85-c373-4536-ad87-4fe72e6fc1d8,,Scryfall answers 404 for this id and has no Welcome Deck 2024 set; sibling blueprints on this shelf carry live PLST ids
+331140,Welcome Deck 2024,Canopy Baloth,182,scryfall_id,47810807-5ae0-42b1-8dcc-675073b235ab,,Scryfall answers 404 for this id and has no Welcome Deck 2024 set; sibling blueprints on this shelf carry live PLST ids
+331144,Welcome Deck 2024,Island,270,scryfall_id,88cddf85-3859-4093-9104-0847570322ae,,Scryfall answers 404 for this id and has no Welcome Deck 2024 set; sibling blueprints on this shelf carry live PLST ids
+331146,Welcome Deck 2024,Swamp,272,scryfall_id,0abd0cd4-0a60-4c17-8ed8-41c040c21f33,,Scryfall answers 404 for this id and has no Welcome Deck 2024 set; sibling blueprints on this shelf carry live PLST ids
+331149,Welcome Deck 2024,Forest,275,scryfall_id,220bf5a5-6d0c-4724-8b13-756867fdda0a,,Scryfall answers 404 for this id and has no Welcome Deck 2024 set; sibling blueprints on this shelf carry live PLST ids
+331151,Welcome Deck 2024,Plains,277,scryfall_id,02204189-c178-429c-9da0-849c56d380ce,,Scryfall answers 404 for this id and has no Welcome Deck 2024 set; sibling blueprints on this shelf carry live PLST ids
+331154,Welcome Deck 2024,Island,280,scryfall_id,99c158b6-0231-4b47-9b6c-65d4c7f97f96,,Scryfall answers 404 for this id and has no Welcome Deck 2024 set; sibling blueprints on this shelf carry live PLST ids
+331155,Welcome Deck 2024,Swamp,281,scryfall_id,c8b370e0-2c58-4da7-a701-5cb5796b865f,,Scryfall answers 404 for this id and has no Welcome Deck 2024 set; sibling blueprints on this shelf carry live PLST ids
+331158,Welcome Deck 2024,Forest,286,scryfall_id,f67c556b-213e-402d-a63f-626d2784bd2b,,Scryfall answers 404 for this id and has no Welcome Deck 2024 set; sibling blueprints on this shelf carry live PLST ids
+346401,Avatar: The Last Airbender Beginner Box,Warship Scout,285,tcgplayer_id,662307,662308,tcgplayer 662307 is Run Amok TLE 284; Warship Scout TLE 285 is 662308 (scryfall id agrees with 285)
+14369,Duel Decks: Sorin vs. Tibalt,Recoup,063,tcgplayer_id,174158,,tcgplayer id names WC03 pk216 Recoup; scryfall id names DDK 63
+158707,Modern Horizons 2,Food,018,cardmarket_id,1568783,568783,"one digit too many; blueprint 170906 (Food T18, Modern Horizons 2 Collectors) carries 568783 and duplicates this card"
+170906,Modern Horizons 2 Collectors,Food,T18,blueprint,duplicate,,"same printing as 158707 (TMH2 Food 18), filed on the Collectors shelf with number T18"
+159108,Modern Horizons 2 Art Series,Art Series: Shattered Ego,A19g,cardmarket_id,2568598,568598,one digit too many; sibling A19 is 568597
+333732,Final Fantasy: Through the Ages,Strixhaven Stadium,063,blueprint,"one blueprint, two printings",,Version says Luka Stadium and tcgplayer 632707 is the Luka misprint (FCA 63†); scryfall id names Luca Stadium (FCA 63)
+169567,Media Inserts Promos,Crop Rotation,,blueprint,"one blueprint, two printings",,"scryfall id names PMEI 2020-7 Japanese, tcgplayer 672480 names PMEI 2025-9 English"
+299152,Duskmourn: House of Horror Collectors,"Victor, Valgavoths's Seneschal",364,name,"Victor, Valgavoths's Seneschal","Victor, Valgavoth's Seneschal",card name misspelled; ids resolve the printing
+167088,Innistrad: Midnight Hunt Collectors,Kessig Naturalist // Lord of Ulvenwald,310,name,Kessig Naturalist // Lord of Ulvenwald,Kessig Naturalist // Lord of the Ulvenwald,card name misspelled; ids resolve the printing
+167054,Innistrad: Midnight Hunt,Kessig Naturalist // Lord of Ulvenwald,231,name,Kessig Naturalist // Lord of Ulvenwald,Kessig Naturalist // Lord of the Ulvenwald,card name misspelled; ids resolve the printing
+223516,Unfinity Collectors,Grand Marshal Marcie,260,name,Grand Marshal Marcie,Grand Marshal Macie,card name misspelled; ids resolve the printing
+223530,Unfinity Collectors,Grand Marshal Marcie,511,name,Grand Marshal Marcie,Grand Marshal Macie,card name misspelled; ids resolve the printing
+223502,Unfinity Collectors,Grand Marshal Marcie,454,name,Grand Marshal Marcie,Grand Marshal Macie,card name misspelled; ids resolve the printing
+328033,Tarkir: Dragonstorm Promos,Mardu Siegebreakers,206,name,Mardu Siegebreakers,Mardu Siegebreaker,card name misspelled; ids resolve the printing
+333405,Secret Lair Drop Series,Day of Judgement,1858,name,Day of Judgement,Day of Judgment,card name misspelled; ids resolve the printing
+352063,Secret Lair Drop Series,Temporal Tresspass,2190,name,Temporal Tresspass,Temporal Trespass,card name misspelled; ids resolve the printing

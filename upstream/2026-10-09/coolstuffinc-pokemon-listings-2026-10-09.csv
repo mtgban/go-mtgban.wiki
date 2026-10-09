@@ -1,0 +1,8 @@
+pid,name,field,current,suggested,evidence
+286081,Zoroark-GX (Shiny) - 77a/73,buylist number,77/a73,77a/73,letter transposed; the name says 77a/73 and the catalog card is PR-1938 077a (TCGplayer 198529)
+286081,Zoroark-GX (Shiny) - 77a/73,name bracket,(Shiny),(Alt Art),not a Shiny Vault card; the catalog files it with the Alternate Art Promos
+290563,Rayquaza-GX (Shiny) - 177a/168,name bracket,(Shiny),(Alt Art),same shape as Zoroark-GX; catalog PR-1938 177a (TCGplayer 202638)
+201404,Chespin - 3/39 - NON HOLO,name tail,NON HOLO,NON-HOLO,the six other Kalos Starter non-holo listings spell it NON-HOLO; only this one has a space
+150815,Victory Cup 1st Place - BW31,name,Victory Cup 1st Place,Victory Cup,"the catalog names the card Victory Cup and gives the place on the number (BW31) and a 1stplace label; the note 'Can be Autumn 2011, Spring 2012, Autumn 2012, and Spring 2013' leaves the season open, so the listing cannot be matched to one of the four catalog copies (TCGplayer 90353, 96860, 96865, 96866)"
+150814,Victory Cup 2nd Place - BW30,name,Victory Cup 2nd Place,Victory Cup,"same shape: catalog number BW30 with a 2ndplace label, four seasonal copies (TCGplayer 90354, 96861, 96864, 96867)"
+150813,Victory Cup 3rd Place - BW29,name,Victory Cup 3rd Place,Victory Cup,"same shape: catalog number BW29 with a 3rdplace label, four seasonal copies (TCGplayer 90355, 96862, 96863, 96868)"

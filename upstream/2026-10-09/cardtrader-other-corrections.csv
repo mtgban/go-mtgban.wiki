@@ -1,0 +1,30 @@
+recipient,game,ct_blueprint,cardmarket_id,vendor_name,vendor_version,vendor_number,vendor_shelf,problem,correct_value,our_fix
+CardTrader,pokemon,337188,830118,Team Rocket's Giovanni,Holo | DRI 174,174,SV Black Star Promos,no tcg_player_id; duplicate of blueprint 408194 (Cosmos Holo 174/182),tcg_player_id 639952,tcgIDOverrides
+CardTrader,pokemon,299930,786728,Basic Lightning Energy,004 | Pikachu 7,004-7,Battle Academy 2024,no tcg_player_id,tcg_player_id 607999,tcgIDOverrides
+CardTrader,pokemon,299914,786710,Jacq,175 | Armarouge 49,175-49,Battle Academy 2024,no tcg_player_id,tcg_player_id 557054,tcgIDOverrides
+CardTrader,pokemon,396495,894885,Pikachu,MEP 093 | Winner Stamp,093w,Play! Pokémon Prize Pack Series,no tcg_player_id; filed on the Prize Pack shelf,tcg_player_id 716740 (MEP Black Star Promos),tcgIDOverrides
+CardTrader,pokemon,120070,722698,Clefairy,20th Anniversary Holo Promo 50/83,50/83p,Miscellaneous Promos,no tcg_player_id,tcg_player_id 136645 (Toys R Us Promo),tcgIDOverrides
+CardTrader,pokemon,228430,363911,Arcanine BREAK,Jumbo Oversized | 180,180,XY Black Star Promos,tcg_player_id 245147 names no TCGplayer product,tcg_player_id 131869,tcgIDOverrides
+CardTrader,pokemon,341092,701242,Pikachu VMAX,Jumbo Oversized | 286,124,XY Black Star Promos,no tcg_player_id; SWSH promo filed on the XY shelf with number 124,tcg_player_id 478425; shelf SWSH Black Star Promos; number SWSH286,tcgIDOverrides
+CardTrader,pokemon,323065,363910,Snorlax GX,Jumbo Oversized | 069,069,SM Black Star Promos,no tcg_player_id; number 069 is not the card's (SM05),tcg_player_id 131864; number SM05,tcgIDOverrides
+CardTrader,yugioh,346313,842831,Effect Veiler,Ultra Rare | YCS Stamp,002,Championship Prize Cards 2025,no tcg_player_id,tcg_player_id 637080 (25YC-EN002),tcgIDOverrides
+CardTrader,fleshandblood,215671,,"Azalea, Ace in the Hole // Azalea",,,Arcane Rising - First,blueprint has no collector number and no ids; listings carry ARC038 which names 12 pairings,collector number ARC039//ARC038; tcg_player_id 225528,fabBlueprintNumbers
+CardTrader,riftbound,415799,,Heimerdiner - Academy Instructor,,132,Radiance,name typo,Heimerdinger - Academy Instructor (tcg_player_id 722299),none (Radiance unreleased until 2026-10-23)
+CardTrader,onepiece,354274,854579,Nami,Meet-up event,P-102,One Piece Promos,Japanese-only promo (links only Cardmarket Promos (Japanese)) on an English shelf,mark Japanese,none
+CardTrader,onepiece,354275,854583,Portgas.D.Ace,Meet-up event,P-103,One Piece Promos,Japanese-only promo (links only Cardmarket Promos (Japanese)) on an English shelf,mark Japanese,none
+CardTrader,onepiece,399678,804533,Buggy,Shonen Jump Promo,P-084,Magazine Promos,Japanese-only promo (links only Cardmarket Promos (Japanese)),mark Japanese,none
+CardTrader,onepiece,358981,864647,DON!!,,EB-03,EB-03: Heroines Edition,links the Asia-region DON!! only; no English printing named,English id or tcg_player_id (710745 Heroines Special Set?) - unverified,none
+CardTrader,onepiece,414813,912175,Perona,Extra Grand Battle 2026 | Gold,OP14-033,Championships Promo,no tcg_player_id; three 2026 EGB printings exist,tcg_player_id 722594 or 719682 - unverified,none (TCGplayer added 722594 on 2026-10-05)
+datastore-gen,onepiece,310610,799198,Kouzuki Momonosuke,Reprint,OP01-041,PRB-01: The Best - Premium Booster,no printing (TCGplayer sells none); 46 CardTrader keys/run,"handCarriedPrintings row {""OP01-041"", """", ""PRB-01"", ""Reprint"", """", 799198, 310610} (Arlong OP06-023 precedent)",datastore-gen cmd/onepiece/main.go
+datastore-gen,yugioh,76676,251521,Blackwing - Sirocco the Dawn,Super Rare,013,Advent Calendar 2011,"AC11/AC14 rows (48) carry TCGplayer's German translation in the name ('Blackwing - Sirocco the Dawn - ""Schwarzflugel - Sirocco die Morgenröte""'), so no storefront wording reaches them and plain names mis-land (Junk Synchron -> DPCT-ENY01)","strip the trailing ' - ""<German>""' from AC11/AC14 names",none yet
+datastore-gen,riftbound,406631,903066,Jayce - Brilliant Inventor,Vendetta Regional Qualifier | Participation Promo,068a,Championship Promo,no printing (TCGplayer sells none; Cardmarket Vendetta: Promos V.1),handCarried row from Cardmarket 903066,none
+datastore-gen,riftbound,406632,903067,Jayce - Brilliant Inventor,Vendetta Regional Qualifier | Top 128,068a,Championship Promo,no printing (Cardmarket Vendetta: Promos V.2 068a),handCarried row from Cardmarket 903067,none
+datastore-gen,yugioh,79235,283117,Skelengel (and 41 more),Common,010,2-Player Starter Deck Yuya & Declan,EU deck YS15-ENY/END (42 cards; Cardmarket 283107-283148) has no rows; 83 CardTrader keys silent,mint YS15-ENY000-020/END000-020 from YGOPRODeck,none (re-filed from 2026-10-05)
+datastore-gen,yugioh,83640,265719,Zubaba General,Ultra Rare,104,War of the Giants Reinforcements,WGRT-EN104 has no row,mint WGRT,none (re-filed)
+datastore-gen,yugioh,66677,102225,Blizzard Dragon,Super Rare,001,GX Card Almanac,YDB1-EN001 has no row,mint YDB1,none (re-filed)
+datastore-gen,yugioh,208973,651767,Blue-Eyes White Dragon,Ultra Rare | Limited Edition,001-l,Shonen Jump Magazine,"JMP-EN001 (Swedish Shonen Jump 2004 Issue 2, Cardmarket JUMP EN001 V.2) has no row; datastore only has JMP-001",mint JMP-EN001,none (re-filed)
+datastore-gen,yugioh,208974,651768,Red-Eyes B. Dragon,Ultra Rare | Limited Edition,002l,Shonen Jump Magazine,"JMP-EN002 (Swedish Shonen Jump 2005 Issue 12, Cardmarket 651768) has no row; datastore only has JMP-002",mint JMP-EN002,none (re-filed)
+datastore-gen,yugioh,169260,502870,Dark Magician,,2015-02,World Championship Celebration Promos,no row,mint WCCP,none (re-filed)
+datastore-gen,fleshandblood,394799,890997,"Taipanis, Dracai of Judgement",,JDG079,Judge Promos,no row (TCGplayer sells none),fabcube/handCarried,none
+datastore-gen,fleshandblood,394801,890999,"Theryon, Magister of Justice",,JDG081,Judge Promos,no row (TCGplayer sells none),fabcube/handCarried,none
+datastore-gen,fleshandblood,396514,894896,Confidence,Marvel,FAB488m,FAB Organized Play,no row (TCGplayer sells none),fabcube/handCarried,none

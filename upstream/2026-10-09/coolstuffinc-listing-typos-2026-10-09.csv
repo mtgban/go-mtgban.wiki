@@ -1,0 +1,4 @@
+game,side,pid,name,field,vendor_value,correct_value,evidence
+yugioh,buylist,300983,Ten Thousand Dragon,Number,BLAR-EN093,BLAR-EN10K,"BLAR has no EN093; Ten Thousand Dragon is BLAR-EN10K, 10000 Secret Rare (TCGplayer 218039)"
+yugioh,buylist,110504,Gladiator Beast Secutor,Number,LCGX-EN040,LCGX-EN240,LCGX-EN040 is Neos Wiseman; Secutor's Legendary Collection 2 Secret Rare is LCGX-EN240 (TCGplayer 56880); image sku LC02EN038 is wrong too
+yugioh,retail,109545,Slifer the Sky Dragon,Notes,GB1-001,GBI-001,digit 1 for letter I; the God Card promo is GBI-001 (TCGplayer 25371)

@@ -22,44 +22,20 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Magic Corner: Cardmarket ids in image names|Magiccorner-image-ids]] (mtgban/go-mtgban#1156)
 
 ## 2026-10-09 sweep
-- [[Cardmarket Magic versions: per-product changes (2026-10-09)|Sweep-2026-10-09-cm-magic-versions]] (mtgban/go-mtgban#1188)
 
-## 2026-10-09 sweep
+- **[[Sweep report, 2026-10-09|Sweep-2026-10-09]]** and its [[upstream CSV reports|Upstream-2026-10-09]]
+- [[Cardmarket Magic versions: per-product changes (2026-10-09)|Sweep-2026-10-09-cm-magic-versions]] (mtgban/go-mtgban#1188)
 - [[Cardmarket One Piece, Pokemon and Yu-Gi-Oh: per-product changes (2026-10-09)|Sweep-2026-10-09-cm-nonmagic]] (mtgban/go-mtgban#1189)
 - [[Strike Zone promo shelf fixes, per-listing diff|Sweep-2026-10-09-strikezone-promo-shelves]] (mtgban/go-mtgban#1190)
-
-## 2026-10-09 sweep
 - [[ABU Avatar Eternal nonfoils and Arcane Signet 820|Sweep-2026-10-09-abugames-eternal]] (mtgban/go-mtgban#1192)
-
-## 2026-10-09 sweep
 - [[CoolStuffInc Magic mapping moves, 2026-10-09|Sweep-2026-10-09-csi-magic-moves]] (mtgban/go-mtgban#1193)
-
-## 2026-10-09 sweep
 - [[Cool Stuff Inc Yu-Gi-Oh per-listing moves|Coolstuffinc-Yugioh-Moves]] (mtgban/go-mtgban#1194)
-
-## 2026-10-09 sweep
 - [[Hareruya retail replay moves, 2026-10-09|Hareruya-retail-moves-2026-10-09]] (mtgban/go-mtgban#1195)
-
-## 2026-10-09 sweep
 - [[CardTrader fixes, per-listing moves|CardTrader-Fixes-2026-10-09]] (mtgban/go-mtgban#1196)
-
-## 2026-10-09 sweep
 - [[Mana Pool language and etched fixes: per-listing moves|Manapool-Language-And-Etched-Moves]] (mtgban/go-mtgban#1199)
-
-## 2026-10-09 sweep
 - [[Pokemon placement and finish tie-breaks (PR #1203)|Pokemon-tie-breaks]] (mtgban/go-mtgban#1203)
-
-## 2026-10-09 sweep
 - [[CSI One Piece, Riftbound and Palworld per-listing moves|CSI-OnePiece-Riftbound-Palworld-Moves]] (mtgban/go-mtgban#1204)
-
-## 2026-10-09 sweep
 - [[Cool Stuff Inc Pokemon shelf fixes: per-listing moves|csi-pokemon-shelf-moves]] (mtgban/go-mtgban#1206)
-
-## 2026-10-09 sweep
 - [[Magic Japanese SLD foils and Foundations starter printings: per-listing moves|Magic-Japanese-SLD-and-FDN-landings]] (mtgban/go-mtgban#1207)
-
-## 2026-10-09 sweep
 - [[Game Nerdz per-listing moves (PR 1208)|Gamenerdz-Per-Listing-Moves]] (mtgban/go-mtgban#1208)
-
-## 2026-10-09 sweep
 - [[Magic Corner replay: 29 gained, 81 moved, 0 lost|Sweep-2026-10-09-Lowprio-Others-Replay]] (mtgban/go-mtgban#1210)

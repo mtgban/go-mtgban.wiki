@@ -1,0 +1,16 @@
+set,number,name,mtgjson_uuid,current_mcmId,cardmarket_nonfoil_product,cardmarket_etched_product,evidence
+SLD,163,"Razaketh, the Foulblooded",49dff80a-61b3-5550-af95-8d3cce7686e2,609643,609642,609643,"mcmId names the Etched Foil product (CardTrader blueprint Razaketh, the Foulblooded); the nonfoil printing is sold as 609642"
+SLD,305,Ravenous Chupacabra,c3f7a479-17ad-5572-a37a-9d83b3982217,666814,657778,666814,mcmId names the Etched Foil product (CardTrader blueprint Ravenous Chupacabra); the nonfoil printing is sold as 657778
+SLD,309,Winding Constrictor,08cd6f82-d502-5380-b06b-642d0bbdd471,666810,657785,666810,mcmId names the Etched Foil product (CardTrader blueprint Winding Constrictor); the nonfoil printing is sold as 657785
+SLD,316,Fleet Swallower,eb149e90-52c6-55f4-867d-d2676444a538,609622,609621,609622,mcmId names the Etched Foil product (CardTrader blueprint Fleet Swallower); the nonfoil printing is sold as 609621
+SLD,328,Snow-Covered Mountain,8dee5491-eee5-514e-8120-412c9986fb00,660446,657793,660446,mcmId names the Etched Foil product (CardTrader blueprint Snow-Covered Mountain); the nonfoil printing is sold as 657793
+SLD,1053,Talisman of Dominance,363f6b00-6a05-58e2-973b-37a2008a6655,674316,674317,674316,mcmId names the Etched Foil product (CardTrader blueprint Talisman of Dominance); the nonfoil printing is sold as 674317
+SLD,1055,Talisman of Impulse,32743d64-e7e4-5d4d-b2a3-2fd6ce5e450c,674320,674321,674320,mcmId names the Etched Foil product (CardTrader blueprint Talisman of Impulse); the nonfoil printing is sold as 674321
+SLD,1056,Talisman of Unity,760de224-66ec-5d0b-b026-588a5bb8a15d,674319,674318,674319,mcmId names the Etched Foil product (CardTrader blueprint Talisman of Unity); the nonfoil printing is sold as 674318
+SLD,1057,Talisman of Hierarchy,22caa1e2-3059-51d4-a896-4143da0377c8,674311,674310,674311,mcmId names the Etched Foil product (CardTrader blueprint Talisman of Hierarchy); the nonfoil printing is sold as 674310
+SLD,1058,Talisman of Creativity,48d71efe-fa4d-550b-85bb-de85c88cc651,674315,674314,674315,mcmId names the Etched Foil product (CardTrader blueprint Talisman of Creativity); the nonfoil printing is sold as 674314
+SLD,1059,Talisman of Resilience,0ad03e94-eac8-5aaa-9bdd-807303af390b,674308,674309,674308,mcmId names the Etched Foil product (CardTrader blueprint Talisman of Resilience); the nonfoil printing is sold as 674309
+SLD,1060,Talisman of Conviction,951501c3-b786-5631-879a-2f52eb0f1721,674312,674313,674312,mcmId names the Etched Foil product (CardTrader blueprint Talisman of Conviction); the nonfoil printing is sold as 674313
+SLD,1061,Talisman of Curiosity,e6e4d49e-fe75-58b3-9e20-f285dc4db156,674324,674325,674324,mcmId names the Etched Foil product (CardTrader blueprint Talisman of Curiosity); the nonfoil printing is sold as 674325
+SLD,306,Managorger Hydra,a0fab005-b156-59aa-bcf7-160224984bda,666813,657779,666813,"mcmId names the Etched Foil product (CardTrader blueprint 204751, numbered 3006e by CardTrader); the nonfoil printing is sold as 657779"
+SLD,46,Plains,b1877893-452e-5444-a216-b1219b03647f,674280,674281,674280,mcmId names the Etched Foil product (CardTrader blueprint 219364); the nonfoil printing is sold as 674281

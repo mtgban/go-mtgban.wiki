@@ -1,0 +1,6 @@
+vendor,product_id,title_as_written,problem,should_be,evidence
+Hareruya,147548,"【エッチング・Foil】(001)《不屈の自然/Rampant Growth》(プロモパック)[流星マーク] 緑",labelled promo pack with number 001; the only etched promo is Wizards Play Network 2023 #9,"PW23 9 (etched)","Scryfall pw23/9 finishes [etched]"
+Hareruya,182430,"【Foil】《稲妻/Lightning Bolt》(MagicConプロモ)[流星マーク] 赤",MagicCon promo with no number; two foil MagicFest Bolts exist,"PF25 13 (2025-08-18)","PF19 1 is the 2019 textless full art; image 202508"
+Hareruya,(buylist),"【EN】【Foil】《セラのアバター/Serra Avatar》(Japan Junior Tournament)[USG-P] 白","Japan Junior Tournament Serra Avatar has no catalog row; the foil 1999 junior promo is PSUS 2","PSUS 2 (medium confidence)","Scryfall has no pjjt Serra Avatar"
+Scryfall/MTGJSON,ONE 419,"Elesh Norn, Mother of Machines (Junji Ito, step-and-compleat)","frame_effects carries 'showcase' while its non-S&C twin ONE 415 (Junji Ito) does not; 419 and 420 are indistinguishable in data except by artist","drop 'showcase' from ONE 419","Scryfall one/415 vs one/419 vs one/298 (Dominik Mayer showcase)"
+Hareruya,(PT96 retail+buylist; e.g. 127327),"【EN】【金枠】《真鍮の都/City of Brass》[PT96] 土地 Leon Linback(SB)",player name misspelled (Linback),"Leon Lindback","PTC deck prefix ll; Match with Lindback lands PTC ll112sb, with Linback lands Eric Tam et112"

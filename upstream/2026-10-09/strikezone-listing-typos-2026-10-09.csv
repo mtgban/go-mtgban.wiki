@@ -1,0 +1,9 @@
+vendor,shelf,listing_as_written,finish,problem,should_be,evidence
+Strike Zone,Promos: Magicfest,"Counterspell (Retro Frame) (2)",foil,wrong collector number,"Counterspell (Retro Frame) (5) - MagicFest 2026 PF26 #5","PF26 holds one Counterspell (5, retro frame, foil only)"
+Strike Zone,Secret Lair,"Spira's Punishment - Day of Judgement",nonfoil+foil,card name misspelled (Judgement),"Spira's Punishment - Day of Judgment (SLD 1858 / 1858★)","Scryfall/MTGJSON name is Day of Judgment"
+Strike Zone,Secret Lair,"Spell Pierce (61)",nonfoil,wrong collector number,"Spell Pierce (41) - SLD 41","SLD holds Spell Pierce 41 (nonfoil) and 2388 (borderless) only"
+Strike Zone,Secret Lair,"Archangel of Tunes - Archangel of Thune (234)",foil,truncated collector number,"Archangel of Tunes - Archangel of Thune (2430)","SLD 2430 is the Archangel of Tunes flavor printing"
+Strike Zone,Secret Lair,"Lightning Bolt (042) / Lightning Greaves (382) / Sol Ring (288)",nonfoil+foil,number is the reprinted-from set's (GN2/NCC/SCD) not the drop's,"SLD IFIYW-2 / IFIYW-4 / IFIYW-5 (Pool Party Foil: IFIYW-7 / -9 / -10)","SLD files the I Fight In Your Wake drop under IFIYW-N"
+Strike Zone,Secret Lair,"Sliver Hive (Retro Frame) / Ugin, the Spirit Dragon (Retro Frame) / Ponder (Future Sight) (002)",foil,shelved under Secret Lair,"MagicFest 2025 PF25 7 / PF25 6 / PF25 2","Scryfall pf25/7, pf25/6, pf25/2"
+Strike Zone,Promo Pack: Throne of Eldraine,"Blood Crypt / Hallowed Fountain / Overgrown Tomb / Steam Vents / Temple Garden",nonfoil+foil,RNA/GRN promo-pack shocks shelved under Throne of Eldraine,"PRNA 245p.. / PGRN 253p..","the shelf's other rows land PRNA/PGRN/PWAR/PELD"
+Strike Zone,Promo Pack: Dominaria United,"Shattered Sanctum",nonfoil,VOW promo-pack card on the DMU shelf,"PVOW 264p","DMU has no Shattered Sanctum"

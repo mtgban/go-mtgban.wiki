@@ -1,0 +1,89 @@
+cardmarket_id,cardmarket_shelf,cardmarket_name,walk_verdict,guide_trend_eur,target_row,target_set,target_number,target_promo_types,target_tcgplayer_id,tcgplayer_market_usd,confidence,evidence
+776930,Promos,Monkey.D.Luffy (P-043) (V.1),twin,23.59,p-043_552131,OP-PR,P-043,"conventionpromo,2024",552131,83.04,high,"CT ""Convention Promo 2024 | Non-Foil"""
+792749,Promos,Monkey.D.Luffy (P-043) (V.2),twin,514.04,p-043_552131_foil,OP-PR,P-043,"conventionpromo,2024",552131,405.37,high,"CT ""Convention Promo 2024 | Foil"""
+858533,Promos,Tony Tony.Chopper (P-101) (V.1),twin,0.33,p-101_668173,OP-PR,P-101,"storetournament,vol4,2025",668173,0.53,high,"Store Tournament 2025 Vol.4 cluster added 2025-11-11, sole unheld row"
+858534,Promos,Nami (P-102) (V.1),twin,0.4,p-102_668174,OP-PR,P-102,"storetournament,vol4,2025",668174,0.57,high,Store Tournament 2025 Vol.4 cluster
+858535,Promos,Portgas.D.Ace (P-103) (V.1),twin,0.36,p-103_668175,OP-PR,P-103,"storetournament,vol4,2025",668175,0.32,high,Store Tournament 2025 Vol.4 cluster
+858536,Promos,Shanks (P-104) (V.1),twin,0.25,p-104_668177,OP-PR,P-104,"storetournament,vol4,2025",668177,0.25,high,Store Tournament 2025 Vol.4 cluster
+858537,Promos,Sabo (P-105) (V.1),twin,0.31,p-105_668179,OP-PR,P-105,"storetournament,vol4,2025",668179,0.4,high,Store Tournament 2025 Vol.4 cluster
+858538,Promos,Monkey.D.Luffy (P-106) (V.1),twin,0.29,p-106_668181,OP-PR,P-106,"storetournament,vol4,2025",668181,0.4,high,Store Tournament 2025 Vol.4 cluster
+858539,Promos,Gol.D.Roger (P-107) (V.1),error,3.89,p-107_668182,OP-PR,P-107,"storetournament,vol4,2025",668182,7.04,high,Store Tournament 2025 Vol.4 cluster
+869926,Promos,Monkey.D.Luffy (P-075) (V.2),twin,7.65,p-075_669279_foil,OP-PR,P-075,"tinpackset,vol2",669279,9.15,high,"Tin Pack Set Vol.2 cluster added 2026-01-29, trend 7.65 vs mkt 9.15"
+869927,Promos,Portgas.D.Ace (P-074) (V.2),twin,1.64,p-074_669293_foil,OP-PR,P-074,"tinpackset,vol2",669293,1.12,high,Tin Pack Set Vol.2 cluster
+869928,Promos,Sabo (P-073) (V.2),twin,1.16,p-073_669296_foil,OP-PR,P-073,"tinpackset,vol2",669296,0.87,high,Tin Pack Set Vol.2 cluster
+840669,Promos,Tony Tony.Chopper (P-089) (V.1),error,15.03,p-089_646734_foil,OP-PR,P-089,"offlineregional,participationpack,vol2,2025",646734,26.94,high,"CT ""Offline Regional 25-26 | Participant"""
+840672,Special Tournament Promos,Tony Tony.Chopper (P-089) (V.1),error,141.21,p-089_646733_foil,OP-PR,P-089,"offlineregional,finalistcardset,vol2,2025",646733,167.93,high,"CT ""Offline Regional 25-26 | Finalist"""
+840673,Special Tournament Promos,Tony Tony.Chopper (P-089) (V.2),error,375,p-089_646731_foil,OP-PR,P-089,"offlineregional,championcardset,vol2,2025",646731,,high,"CT ""Offline Regional 25-26 | Champion"""
+840688,Special Tournament Promos,Kid & Killer (EB01-003) (V.2),twin,1449.07,eb01-003_646720_foil,OP-PR,EB01-003,"offlineregional,championcardset,vol2,2025",646720,999.99,high,"CT ""Offline Regional 25-26 | Champion"", trend 1449 vs mkt 1000"
+840710,Special Tournament Promos,Trafalgar Law (OP07-047) (V.2),twin,450,op07-047_646727_foil,OP-PR,OP07-047,"offlineregional,championcardset,vol2,2025",646727,,high,"CT ""Offline Regional 25-26 | Champion"""
+787474,Special Tournament Promos,Hatchan (OP03-033),refused,16.57,op03-033_580043_foil,OP-PR,OP03-033,"cs,celebrationpack,2024",580043,12.08,high,"CS 2024 Celebration Pack cluster added 2024-09-10, trend 16.57 vs 12.08"
+787493,Special Tournament Promos,Crocodile (ST03-003),error,23.8,st03-003_580052_foil,OP-PR,ST03-003,"cs,celebrationpack,2024",580052,19.72,high,"CS 2024 Celebration Pack cluster, trend 23.8 vs 19.72"
+787496,Special Tournament Promos,Kaido (ST04-003),twin,34.61,st04-003_580053_foil,OP-PR,ST04-003,"cs,celebrationpack,2024",580053,23.77,high,"CS 2024 Celebration Pack cluster, trend 34.61 vs 23.77"
+845293,Special Tournament Promos,Raizo (OP01-052) (V.2),twin,290,op01-052_539552_foil,OP-PR,OP01-052,"cs,eventpack,finalist,2023",539552,,high,CS 2023 Event Pack Finalist cluster added 2025-08-26
+845294,Special Tournament Promos,Sasaki (OP01-101) (V.2),twin,0,op01-101_525694_foil,OP-PR,OP01-101,"cs,eventpack,finalist,2023",525694,,high,CS 2023 Event Pack Finalist cluster
+845295,Special Tournament Promos,Tsuru (OP02-106) (V.2),twin,600,op02-106_539549_foil,OP-PR,OP02-106,"cs,eventpack,finalist,2023",539549,,high,CS 2023 Event Pack Finalist cluster
+845297,Special Tournament Promos,Portgas.D.Ace (P-028) (V.2),twin,0,p-028_539553_foil,OP-PR,P-028,"cs,eventpack,finalist,2023",539553,,high,CS 2023 Event Pack Finalist cluster
+845298,Special Tournament Promos,Bartolomeo (P-029) (V.2),twin,550,p-029_539557_foil,OP-PR,P-029,"cs,eventpack,finalist,2023",539557,0.25,high,CS 2023 Event Pack Finalist cluster
+845299,Special Tournament Promos,Jinbe (P-030) (V.2),twin,36.21,p-030_539555_foil,OP-PR,P-030,"cs,eventpack,finalist,2023",539555,,high,CS 2023 Event Pack Finalist cluster
+845300,Special Tournament Promos,Uta (P-031) (V.2),twin,925,p-031_539550_foil,OP-PR,P-031,"cs,eventpack,finalist,2023",539550,,high,CS 2023 Event Pack Finalist cluster
+845301,Special Tournament Promos,Sengoku (P-032) (V.2),twin,0,p-032_539548_foil,OP-PR,P-032,"cs,eventpack,finalist,2023",539548,,high,CS 2023 Event Pack Finalist cluster
+845302,Special Tournament Promos,Monkey.D.Luffy (P-033) (V.2),twin,0,p-033_539554_foil,OP-PR,P-033,"cs,eventpack,finalist,2023",539554,,high,CS 2023 Event Pack Finalist cluster
+845303,Special Tournament Promos,Sanji (P-034) (V.2),twin,1100,p-034_539551_foil,OP-PR,P-034,"cs,eventpack,finalist,2023",539551,,high,CS 2023 Event Pack Finalist cluster
+794716,Special Tournament Promos,Shirahoshi (OP03-116) (V.1),twin,707.81,op03-116_584365_foil,OP-PR,OP03-116,"championship,onlineregional,october2024",584365,761.97,high,"October Championship 2024 trio (2026-10-05 challenge), trend 708 vs 762"
+794717,Special Tournament Promos,Nefeltari Vivi (OP05-086) (V.1),refused,1438.65,op05-086_583773_foil,OP-PR,OP05-086,"championship,storeregionals,october2024",583773,,high,October Championship 2024 trio (2026-10-05 challenge)
+794718,Special Tournament Promos,Rebecca (OP05-091) (V.1),refused,3800.83,op05-091_584366_foil,OP-PR,OP05-091,"championship,onlineregional,october2024",584366,8000,high,"October Championship 2024 trio, trend 3801 vs 8000"
+837872,Special Tournament Promos,Koby (OP11-119),refused,2221.24,op11-119_646747_foil,OP-PR,OP11-119,"treasurecup,august2025",646747,,high,"Treasure Cup August 2025, CT 340698 tcg 646747"
+882469,Special Tournament Promos,Monkey.D.Luffy (EB04-061) (V.1),refused,30000,eb04-061_675742_foil,OP-PR,EB04-061,serialnumbered,675742,,high,"only serial-numbered row, CT ""CS 26-27 Limited Serial Numbered"""
+882471,Special Tournament Promos,Dracule Mihawk (OP14-119) (V.1),refused,2500,op14-119_684110_foil,OP-PR,OP14-119,"cs,regional,2627season1",684110,,high,CS 26-27 Regionals Season 1
+882472,Special Tournament Promos,Crocodile (OP14-120) (V.1),refused,1181.4,op14-120_683981_foil,OP-PR,OP14-120,"cs,regional,2627season1",683981,1281.94,high,"CS 26-27 Regionals Season 1, trend 1181 vs 1282"
+901283,Special Tournament Promos,Nico Robin (OP15-109) (V.1),refused,2500,op15-109_710741_foil,OP-PR,OP15-109,"cs,regional,top16,2627season2",710741,,high,"CT ""Championship 26-27 | Regionals Season 2"""
+904363,Special Tournament Promos,Nami (OP08-106) (V.1),refused,0,op08-106_710222_foil,OP-PR,OP08-106,"cs,celebrationpack,serialnumbered,2627",710222,,high,"CT ""Limited Serial Numbered"""
+904401,Special Tournament Promos,Shachi & Penguin (ST10-008) (V.1),refused,35,st10-008_710245_foil,OP-PR,ST10-008,"cs,celebrationpack,2627",710245,,high,"CT ""Championship 26-27 | Celebration Pack"""
+904370,Special Tournament Promos,Baby 5 (OP12-112) (V.1),refused,0,op12-112_710237_foil,OP-PR,OP12-112,"cs,celebrationpack,2627",710237,35.84,medium,"CT ""Championship 26-27"", row CS 26-27 Celebration Pack"
+904371,Special Tournament Promos,Donquixote Doflamingo (OP14-069) (V.1),twin,0,op14-069_710276_foil,OP-PR,OP14-069,"cs,place,trophycard,26273rd",710276,,high,"CT ""Championship 26-27 | 3rd Place"""
+904372,Special Tournament Promos,Donquixote Doflamingo (OP14-069) (V.2),twin,0,op14-069_710277_foil,OP-PR,OP14-069,"cs,place,trophycard,26272nd",710277,,high,"CT ""Championship 26-27 | 2nd Place"""
+912181,Special Tournament Promos,Tashigi (OP10-032) (V.2),twin,0,op10-032_710271_foil,OP-PR,OP10-032,"finalistcardset,vol1",710271,,high,"CT ""CS 26-27 | Finalist Card Set Vol.1"""
+912182,Special Tournament Promos,Tashigi (OP10-032) (V.3),twin,0,op10-032_710270_foil,OP-PR,OP10-032,"winnercardset,vol1",710270,,high,"CT ""CS 26-27 | Winner Card Set Vol.1"""
+904376,Special Tournament Promos,Trafalgar Law (P-088) (V.1),twin,0,p-088_710212_foil,OP-PR,P-088,"cs,eventpack,finalist,2627",710212,47.37,high,2026-10-05 challenge (images)
+904378,Special Tournament Promos,Charlotte Smoothie (P-090) (V.1),twin,0,p-090_710213_foil,OP-PR,P-090,"cs,eventpack,finalist,2627",710213,16.22,high,2026-10-05 challenge (images)
+904380,Special Tournament Promos,Shirahoshi (P-091) (V.1),twin,0,p-091_710214_foil,OP-PR,P-091,"cs,eventpack,finalist,2627",710214,37.84,high,2026-10-05 challenge (images)
+904382,Special Tournament Promos,Koby (P-092) (V.1),twin,0,p-092_710215_foil,OP-PR,P-092,"cs,eventpack,finalist,2627",710215,13.91,high,2026-10-05 challenge (images)
+904384,Special Tournament Promos,Shanks (P-097) (V.1),twin,0,p-097_710216_foil,OP-PR,P-097,"cs,eventpack,finalist,2627",710216,36.55,high,2026-10-05 challenge (images)
+904386,Special Tournament Promos,Buggy (P-098) (V.1),error,0,p-098_710218_foil,OP-PR,P-098,"cs,eventpack,finalist,2627",710218,23.82,high,2026-10-05 challenge (images)
+904387,Special Tournament Promos,Buggy (P-098) (V.2),error,31.85,p-098_710254_foil,OP-PR,P-098,"cs,eventpack,2627",710254,79.25,high,2026-10-05 challenge (images)
+904388,Special Tournament Promos,Monkey.D.Luffy (P-099) (V.1),twin,0,p-099_710219_foil,OP-PR,P-099,"cs,eventpack,finalist,2627",710219,220,high,2026-10-05 challenge (images)
+904390,Special Tournament Promos,Marshall.D.Teach (P-100) (V.1),twin,100,p-100_710221_foil,OP-PR,P-100,"cs,eventpack,finalist,2627",710221,30.37,high,2026-10-05 challenge (images)
+904415,Special Tournament Promos,Monkey.D.Dragon (OP07-015) (V.1),twin,5.59,op07-015_710728_foil,OP-PR,OP07-015,"regional,participationpack,vol2,2026",710728,5.25,high,Regional Participation Pack 2026 Vol.2 cluster added 2026-08-26
+904418,Special Tournament Promos,Jozu (OP08-047) (V.1),twin,14.7,op08-047_710729_foil,OP-PR,OP08-047,"regional,participationpack,vol2,2026",710729,30.06,high,Regional Participation Pack 2026 Vol.2 cluster
+904421,Special Tournament Promos,Kouzuki Oden (OP14-026) (V.1),twin,7.11,op14-026_710730_foil,OP-PR,OP14-026,"regional,participationpack,vol2,2026",710730,12.79,high,Regional Participation Pack 2026 Vol.2 cluster
+904424,Special Tournament Promos,Shakuyaku (OP14-107) (V.1),twin,21.62,op14-107_710731_foil,OP-PR,OP14-107,"regional,participationpack,vol2,2026",710731,46.16,high,Regional Participation Pack 2026 Vol.2 cluster
+806194,Unnumbered Promos,Sanji (EB01-014) (V.1),twin,0.16,eb01-014_607976,OP-PR,EB01-014,"tournamentpack,vol1,2025",607976,0.43,high,Tournament Pack 2025 Vol.1 cluster added 2025-01-16
+806198,Unnumbered Promos,Hitokiri Kamazo (OP06-076) (V.1),twin,0.07,op06-076_607978,OP-PR,OP06-076,"tournamentpack,vol1,2025",607978,0.19,high,Tournament Pack 2025 Vol.1 cluster
+854473,Unnumbered Promos,Monkey.D.Luffy (OP10-111) (V.1),twin,22.65,op10-111_656608,OP-PR,OP10-111,"setsailevent,learntogetherdeckset",656608,16.58,high,"Learn Together Set Sail Event, added 2025-10-17"
+854474,Unnumbered Promos,Roronoa Zoro (OP10-113) (V.1),refused,20.38,op10-113_656609,OP-PR,OP10-113,"setsailevent,learntogetherdeckset",656609,21.45,high,Learn Together Set Sail Event
+858766,Unnumbered Promos,"If I Bowed Down to Power, What's the Point in Living? (OP13-057) (V.1)",refused,1.02,op13-057_661690_foil,OP-PR,OP13-057,"anniversarytreasure,campaignpack,3rd",661690,1.63,high,3rd Anniversary Treasure Campaign Pack cluster added 2025-11-12
+858767,Unnumbered Promos,But Ace Here Said You Deserved It!! (OP13-019) (V.1),error,0.76,op13-019_661692_foil,OP-PR,OP13-019,"anniversarytreasure,campaignpack,3rd",661692,1.12,high,3rd Anniversary Treasure Campaign Pack cluster
+858768,Unnumbered Promos,I Know You're Strong... So I'll Go All Out from the Very Start!!! (OP13-040) (V.1),refused,3.86,op13-040_661693_foil,OP-PR,OP13-040,"anniversarytreasure,campaignpack,3rd",661693,5.62,high,3rd Anniversary Treasure Campaign Pack cluster
+858769,Unnumbered Promos,Monkey.D.Luffy (ST10-006) (V.3),twin,1.26,st10-006_661694_foil,OP-PR,ST10-006,"anniversarytreasure,campaignpack,3rd",661694,1.6,high,3rd Anniversary Treasure Campaign Pack cluster
+858773,Unnumbered Promos,Sabo (OP10-049) (V.2),twin,0.52,op10-049_661702_foil,OP-PR,OP10-049,"anniversarytreasure,campaignpack,3rd",661702,1.2,high,3rd Anniversary Treasure Campaign Pack cluster
+866566,Unnumbered Promos,Sabo (OP05-007),refused,0.71,op05-007_671734_foil,OP-PR,OP05-007,"illustrationbox,vol5",671734,0.59,high,Illustration Box cluster added 2026-01-17
+866567,Unnumbered Promos,Donquixote Rosinante (OP12-108) (V.1),refused,1.17,op12-108_671741_foil,OP-PR,OP12-108,"illustrationbox,vol6",671741,0.71,high,Illustration Box cluster
+866568,Unnumbered Promos,Portgas.D.Ace (ST15-005) (V.3),twin,1.97,st15-005_671735_foil,OP-PR,ST15-005,"illustrationbox,vol5",671735,1.36,high,Illustration Box cluster
+867182,Unnumbered Promos,"Eustass""Captain""Kid (OP14-014) (V.1)",twin,0.82,op14-014_672373_foil,OP14-EB04,OP14-014,dashpack,672373,0.72,high,Dash Pack cluster added 2026-01-19
+867183,Unnumbered Promos,Tashigi (OP14-029) (V.1),refused,1.11,op14-029_672374_foil,OP14-EB04,OP14-029,dashpack,672374,1.3,high,Dash Pack cluster
+867185,Unnumbered Promos,Monet (OP14-074) (V.1),refused,1.37,op14-074_672376_foil,OP14-EB04,OP14-074,dashpack,672376,1.46,high,Dash Pack cluster
+867187,Unnumbered Promos,Silvers Rayleigh (OP14-108) (V.1),twin,1.65,op14-108_672378_foil,OP14-EB04,OP14-108,dashpack,672378,1.65,high,Dash Pack cluster
+874225,Unnumbered Promos,Roronoa Zoro (OP12-020) (V.1),error,315.99,op12-020_657221_foil,OP-PR,OP12-020,"officialplaymat,limitededitionvol4",657221,546.41,high,"Official Playmat Vol.4, trend 316 vs 546"
+894408,Unnumbered Promos,Monkey.D.Luffy (EB02-010) (V.3),twin,312.15,eb02-010_694713_foil,OP-PR,EB02-010,"officialplaymat,limitededitionvol5",694713,710.15,medium,"Official Playmat Vol.5, trend 312 vs 710"
+825209,Unnumbered Promos,Zeus (OP11-106) (V.1),refused,105.94,op11-106_641163_foil,OP-PR,OP11-106,"officialplaymat,bandaicardgamesfest2425edition",641163,225.76,medium,"Official Playmat Fest 24-25, trend 106 vs 226"
+850913,Premium Bandai Products,When You're at Sea You Fight against Pirates!! (OP05-076),error,1250,op05-076_668672_foil,OP-PR,OP05-076,"piratesleaguefinals,texturedfoil,2025",668672,,medium,"2025 Pirates League Finals, trend 1250"
+901342,Unnumbered Promos,Issho (EB04-022) (V.1),refused,0.02,eb04-022_712840,OP-PR,EB04-022,beginnersdeckparty,712840,1.07,high,"CT ""Beginners Deck Party"""
+901343,Unnumbered Promos,Scratchmen Apoo (OP10-108) (V.1),refused,0.21,op10-108_712842,OP-PR,OP10-108,beginnersdeckparty,712842,0.43,high,"CT ""Beginners Deck Party"""
+901344,Unnumbered Promos,Streusen (OP11-074) (V.1),refused,0.31,op11-074_712844,OP-PR,OP11-074,beginnersdeckparty,712844,0.34,high,"CT ""Beginners Deck Party"""
+901345,Unnumbered Promos,Demon Aura Nine Sword Style Asura Blades Drawn Dead Man's Game (OP12-037) (V.1),refused,2.62,op12-037_712848,OP-PR,OP12-037,beginnersdeckparty,712848,3.87,high,"CT ""Beginners Deck Party"""
+901346,Unnumbered Promos,Emporio.Ivankov (OP12-084) (V.1),refused,0.74,op12-084_712846,OP-PR,OP12-084,beginnersdeckparty,712846,1.01,high,"CT ""Beginners Deck Party"""
+901347,Unnumbered Promos,Gum-Gum Mole Pistol (ST21-017) (V.2),twin,0.71,st21-017_712851,OP-PR,ST21-017,beginnersdeckparty,712851,2.11,high,"CT ""Beginners Deck Party"""
+914111,Unnumbered Promos,Fullalead (OP09-099) (V.1),refused,0.08,op09-099_722631,OP-PR,OP09-099,"tournamentpack,vol4,2026",722631,3.07,high,"CT ""Tournament Pack 2026 Vol.4"""
+914113,Unnumbered Promos,I Know You're Strong... So I'll Go All Out from the Very Start!!! (OP13-040) (V.2),error,1.81,op13-040_722640,OP-PR,OP13-040,"tournamentpack,vol4,2026",722640,1.97,high,"CT ""Tournament Pack 2026 Vol.4"""
+914116,Unnumbered Promos,Satori (OP15-066) (V.1),refused,0.91,op15-066_722634,OP-PR,OP15-066,"tournamentpack,vol4,2026",722634,1.48,high,"CT ""Tournament Pack 2026 Vol.4"""
+914117,Unnumbered Promos,Thatch (ST15-004) (V.1),refused,0.49,st15-004_722637,OP-PR,ST15-004,"tournamentpack,vol4,2026",722637,3,high,"CT ""Tournament Pack 2026 Vol.4"""

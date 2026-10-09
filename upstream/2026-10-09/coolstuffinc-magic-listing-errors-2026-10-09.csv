@@ -1,0 +1,9 @@
+feed,pid,name,field,csi_value,expected,evidence
+retail,416386,"Tellah, Great Sage",image,FIN0510,FIN0349,"note '0349 - Borderless Art' and buylist Number 0349; PID 416385 carries FIN0349 (images swapped)"
+retail,416385,"Tellah, Great Sage",image,FIN0349,FIN0510,"note 'Extended Art Frame' and buylist Number 0510"
+buylist,411004,Purging Stormbrood,Number,0215,0315,"Image TDM0315, note 'Showcase Frame'; TDM 215 does not exist"
+buylist,289318,Graypelt Refuge,Number,253,249,"note 'Commander 2019 Edition' (C19-249); 253 is the C17 number"
+buylist,401731,Pelakka Wurm (isFoil=0),Number,0720,0765,"note 'Nonfoil is number 0765, Foil is 0720'"
+retail+buylist,407433,"Giada, Font of Hope (Japanese)",Number,(empty),1586,"Image SLDMikuGiadaJPN; Miku Winter Japanese printing SLD 1586jpn"
+retail+buylist,407435,"Youthful Valkyrie (Japanese)",Number,(empty),1588,"Image SLDMikuYouthValkJPN; SLD 1588jpn"
+retail,313777/313797/313799,STA Japanese Variants,notes,"067- Japanese Variant","067 - Japanese Variant","missing space before the dash glues the number to the word"
