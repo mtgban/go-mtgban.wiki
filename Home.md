@@ -27,3 +27,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 ## 2026-10-09 sweep
 - [[Cardmarket One Piece, Pokemon and Yu-Gi-Oh: per-product changes (2026-10-09)|Sweep-2026-10-09-cm-nonmagic]] (mtgban/go-mtgban#1189)
 - [[Strike Zone promo shelf fixes, per-listing diff|Sweep-2026-10-09-strikezone-promo-shelves]] (mtgban/go-mtgban#1190)
+
+## 2026-10-09 sweep
+- [[ABU Avatar Eternal nonfoils and Arcane Signet 820|Sweep-2026-10-09-abugames-eternal]] (mtgban/go-mtgban#1192)
