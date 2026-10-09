@@ -42,3 +42,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-09 sweep
 - [[CardTrader fixes, per-listing moves|CardTrader-Fixes-2026-10-09]] (mtgban/go-mtgban#1196)
+
+## 2026-10-09 sweep
+- [[Mana Pool language and etched fixes: per-listing moves|Manapool-Language-And-Etched-Moves]] (mtgban/go-mtgban#1199)
