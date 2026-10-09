@@ -30,3 +30,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-09 sweep
 - [[ABU Avatar Eternal nonfoils and Arcane Signet 820|Sweep-2026-10-09-abugames-eternal]] (mtgban/go-mtgban#1192)
+
+## 2026-10-09 sweep
+- [[CoolStuffInc Magic mapping moves, 2026-10-09|Sweep-2026-10-09-csi-magic-moves]] (mtgban/go-mtgban#1193)
