@@ -45,3 +45,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-09 sweep
 - [[Mana Pool language and etched fixes: per-listing moves|Manapool-Language-And-Etched-Moves]] (mtgban/go-mtgban#1199)
+
+## 2026-10-09 sweep
+- [[Pokemon placement and finish tie-breaks (PR #1203)|Pokemon-tie-breaks]] (mtgban/go-mtgban#1203)
