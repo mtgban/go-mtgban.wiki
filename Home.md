@@ -57,3 +57,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-09 sweep
 - [[Magic Japanese SLD foils and Foundations starter printings: per-listing moves|Magic-Japanese-SLD-and-FDN-landings]] (mtgban/go-mtgban#1207)
+
+## 2026-10-09 sweep
+- [[Game Nerdz per-listing moves (PR 1208)|Gamenerdz-Per-Listing-Moves]] (mtgban/go-mtgban#1208)
