@@ -54,3 +54,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-09 sweep
 - [[Cool Stuff Inc Pokemon shelf fixes: per-listing moves|csi-pokemon-shelf-moves]] (mtgban/go-mtgban#1206)
+
+## 2026-10-09 sweep
+- [[Magic Japanese SLD foils and Foundations starter printings: per-listing moves|Magic-Japanese-SLD-and-FDN-landings]] (mtgban/go-mtgban#1207)
