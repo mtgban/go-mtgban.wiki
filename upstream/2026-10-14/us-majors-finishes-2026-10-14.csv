@@ -1,0 +1,5 @@
+source,set,number,name,mtgjson_uuid,datastore_finishes,vendor_evidence,note
+MTGJSON/Scryfall,PLG21,J1,Orb of Dragonkind,18441809-3027-5c19-b373-a85a5629aba1,foil,"Card Kingdom 312764 (is_foil=false, cardKingdomId set on the foil-only row); ABU 7790672 (title without FOIL)",Two US vendors sell the Japanese LGS 2021 promo as nonfoil; the row is foil-only
+MTGJSON/Scryfall,PLG21,J2,Orb of Dragonkind,2b1f73ca-a54d-5735-9404-16b397ca88a3,foil,"Card Kingdom 312765 (is_foil=false); ABU 7790674 (no FOIL)",same as J1
+MTGJSON/Scryfall,PLG21,J3,Orb of Dragonkind,12c30aa1-9fcd-542b-a0e8-6d0897c50b76,foil,"Card Kingdom 312766 (is_foil=false); ABU 7790676 (no FOIL)",same as J1
+MTGJSON/Scryfall,PW26,22,Tragic Trajectory,15ce743b-b106-53ec-997c-f051c1fc51a2,foil,"Card Kingdom 334518 'Standard Showdown Non-Foil' and 334519 'Standard Showdown Foil'; MTGJSON already carries both cardKingdomId and cardKingdomFoilId",Released 2026-10-02; recheck before reporting

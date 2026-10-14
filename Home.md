@@ -41,6 +41,8 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Magic Corner replay: 29 gained, 81 moved, 0 lost|Sweep-2026-10-09-Lowprio-Others-Replay]] (mtgban/go-mtgban#1210)
 
 ## 2026-10-14 sweep
+
+- **[[Sweep report, 2026-10-14|Sweep-2026-10-14]]** and its [[upstream CSV reports|Upstream-2026-10-14]]
 - [[Hareruya Arena lands and promos, 2026-10-14|Hareruya-Arena-Lands-Sweep-2026-10-14]] (mtgban/go-mtgban#1234)
 - [[Mtgseattle Homelands and Launch Promo listings|Mtgseattle-Homelands-Launch-Promo]] (mtgban/go-mtgban#1235)
 - [[Cool Stuff Inc Pokemon holo brackets and promo shelves|Coolstuffinc-Pokemon-Holo-Shelves-2026-10-14]] (mtgban/go-mtgban#1236)

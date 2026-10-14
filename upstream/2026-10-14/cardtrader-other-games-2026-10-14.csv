@@ -1,0 +1,36 @@
+recipient,game,ct_blueprint,cardmarket_id,vendor_name,vendor_version,vendor_number,vendor_shelf,problem,correct_value,our_fix
+CardTrader,pokemon,296379,782258,Morpeko,Non-Holo | Cosmos Holo  | PAR 121,121,Play! Pokémon Prize Pack Series,"no tcg_player_id; version names two printings (6 sibling 'Non-Holo / Cosmos Holo' blueprints carry the non-holo product id)",tcg_player_id 565488 (non-holo),tcgIDOverrides
+CardTrader,pokemon,296385,782276,Counter Catcher,Non-Holo / Cosmos Holo | PAR 160,160,Play! Pokémon Prize Pack Series,no tcg_player_id; version names two printings,tcg_player_id 565453 (non-holo),tcgIDOverrides
+CardTrader,pokemon,296386,782277,Earthen Vessel,Non-Holo / Cosmos Holo | PAR 163,163,Play! Pokémon Prize Pack Series,no tcg_player_id; version names two printings (the Cosmos Holo has its own blueprint 413001),tcg_player_id 565266 (non-holo),tcgIDOverrides
+CardTrader,gundam,417447,,Victory Gundam,Store Tournament | Participation,GD04-011,Store Tournament Promos,no tcg_player_id,tcg_player_id 721540,tcgIDOverrides (optional)
+CardTrader,gundam,417448,,Destined Battle,Store Tournament | Participation,GD04-107,Store Tournament Promos,no tcg_player_id,tcg_player_id 721541,tcgIDOverrides (optional)
+CardTrader,gundam,417449,,Murasame,Store Tournament | Participation,GD05-016,Store Tournament Promos,no tcg_player_id,tcg_player_id 721542,tcgIDOverrides (optional)
+CardTrader,gundam,417450,,Re-GZ,Store Tournament | Participation,GD05-019,Store Tournament Promos,no tcg_player_id,tcg_player_id 721543,tcgIDOverrides (optional)
+CardTrader,gundam,417451,,Gundam Maxter,Store Tournament | Participation,GD05-069,Store Tournament Promos,no tcg_player_id,tcg_player_id 721544,tcgIDOverrides (optional)
+CardTrader,gundam,417452,,Quess Paraya,Store Tournament | Participation,GD05-094,Store Tournament Promos,no tcg_player_id,tcg_player_id 721545,tcgIDOverrides (optional)
+CardTrader,gundam,417453,,Airframe Seizure,Store Tournament | Participation,GD05-111,Store Tournament Promos,no tcg_player_id,tcg_player_id 721546,tcgIDOverrides (optional)
+CardTrader,gundam,417454,,Bit / Funnel,Store Tournament | Participation,T-029,Store Tournament Promos,no tcg_player_id,tcg_player_id 721547,tcgIDOverrides (optional)
+CardTrader,gundam,417438,,Victory Gundam,Winner Pack 06,GD04-011,Winner Pack,no tcg_player_id,tcg_player_id 721548,tcgIDOverrides (optional)
+CardTrader,gundam,417440,,Destined Battle,Winner Pack 06,GD04-107,Winner Pack,no tcg_player_id,tcg_player_id 721549,tcgIDOverrides (optional)
+CardTrader,gundam,417441,,Murasame,Winner Pack 06,GD05-016,Winner Pack,no tcg_player_id,tcg_player_id 721550,tcgIDOverrides (optional)
+CardTrader,gundam,417442,,Re-GZ,Winner Pack 06,GD05-019,Winner Pack,no tcg_player_id,tcg_player_id 721551,tcgIDOverrides (optional)
+CardTrader,gundam,417443,,Gundam Maxter,Winner Pack 06,GD05-069,Winner Pack,no tcg_player_id,tcg_player_id 721552,tcgIDOverrides (optional)
+CardTrader,gundam,417444,,Quess Paraya,Winner Pack 06,GD05-094,Winner Pack,no tcg_player_id,tcg_player_id 721553,tcgIDOverrides (optional)
+CardTrader,gundam,417445,,Airframe Seizure,Winner Pack 06,GD05-111,Winner Pack,no tcg_player_id,tcg_player_id 721554,tcgIDOverrides (optional)
+CardTrader,gundam,417446,,Bit / Funnel,Winner Pack 06,T-029,Winner Pack,no tcg_player_id,tcg_player_id 721555,tcgIDOverrides (optional)
+CardTrader,gundam,413488,910482,GOOhN,,T-28,ST-11: Aquatic Assault,"token number unpadded and name lacks 'Token' (GOOhN is also GD01-062, a card)",GOOhN Token T-028 (tcg 721037),none (token)
+CardTrader,gundam,413553,910587,Bit / Funnel,,T-29,ST-13: Silent Barrage,token number unpadded,T-029 (tcg 721038),none (token)
+CardTrader,riftbound,415799,,Heimerdiner - Academy Instructor,,132,Radiance,name typo,Heimerdinger (RAD 132),none (Radiance unreleased until 2026-10-23)
+CardTrader,riftbound,361627,,Risposte,,206,Spiritforged,name typo (lands by tcg id),Riposte,none needed
+CardTrader,yugioh,79246,283121,Rush Recklely,Common,014,2-Player Starter Deck Yuya & Declan,name typo,Rush Recklessly,none (shelf unsupported)
+CardTrader,yugioh,79252,283147,Mask of Weakne,Common,019,2-Player Starter Deck Yuya & Declan,name typo,Mask of Weakness,none (shelf unsupported)
+CardTrader,yugioh,83640,265719,Zubaba General,Ultra Rare,104,War of the Giants Reinforcements,"BPW2 runs EN001-EN103 at TCGplayer; the Ultra Rare Zubaba General is JUMP-EN065",verify the printing (likely JUMP-EN065),none (refused)
+CardTrader,pokemon,115234,,Barbaracle,,054/107,EX Deoxys,name typo (lands by tcg id 83727),Barboach,none needed
+CardTrader,pokemon,116013,,Drowsee,,032/112,EX FireRed & LeafGreen,name typo (lands by tcg id),Drowzee,none needed
+CardTrader,pokemon,128782,,Dewgon[G] Lv.40,,024,Supreme Victors,name typo (lands by tcg id),Dewgong [G] Lv.40,none needed
+CardTrader,pokemon,145227,,Lierpard,,107/189,Darkness Ablaze,name typo (lands by tcg id),Liepard,none needed
+CardTrader,pokemon,153083,,Hatternee,Shiny Rare,SV56,Shining Fates,name typo (lands by tcg id),Hatterene,none needed
+CardTrader,pokemon,113271,,Oriocorio GX,Full-Art,217,Cosmic Eclipse,name typo (lands by tcg id),Oricorio GX,none needed
+CardTrader,yugioh,77159,,Ectoasmer,Common | ©1996,024,Yugi's Legendary Decks,name typo (lands by tcg id),Ectoplasmer,none needed
+CardTrader,yugioh,224137,,Expreroid,Common,007,Speed Duel GX: Midterm Paradox,name typo (lands by tcg id),Expressroid,none needed
+CardTrader,yugioh,236686,,Minairuki,Common,081,Photon Hypernova,name typo (lands by tcg id),Minairuka,none needed

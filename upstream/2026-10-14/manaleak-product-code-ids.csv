@@ -1,0 +1,4 @@
+product_id,name,category,product_code,current_value,correct_value,evidence
+179211,"Deadpool, Trading Card",Secret Lair Drop Series - Deadpool,mtgSLD213821-jp-f,TCGplayer id 213821,TCGplayer id 689823 (SLD 7129 foil),"213821 names no Deadpool printing in the datastore; 689823 is the foil of the card the row sells (689824 is its nonfoil)"
+1539,Mountain (268),Battle for Zendikar,mtg401955,multiverse id 401955 (BFZ 268a),"multiverse id of BFZ 268, the printing the row names","the code names the sibling basic 268a while the row says (268)"
+49454,Wastes (184),Oath of the Gatewatch,mtg407695,multiverse id 407695 (OGW 184a),"multiverse id of OGW 184, the printing the row names","the code names the sibling basic 184a while the row says (184)"

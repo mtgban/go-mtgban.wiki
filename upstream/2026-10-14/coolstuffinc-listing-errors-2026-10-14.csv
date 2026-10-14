@@ -1,0 +1,9 @@
+game,side,pid,name,field,vendor_value,correct_value,evidence
+magic,buylist,296103,Huntmaster Liger,Number,016,280,"Shelf 'Ikoria: Lair of Behemoths: Variants', note 'Showcase Frame', image HuntmasterLiger280; the sell listing of the same product lands IKO 280, the buylist row lands the regular IKO 16"
+magic,buylist,310976,Usher of the Fallen,ItemSet,Promo (lands PMEI 2022-3),KHM 401 promo pack,"Number 401 and image khm401usherofthefallen; retail lands KHM 401"
+magic,buylist,319773,You Find the Villains' Lair,ItemSet,Promo (lands AFR 84),AFR 399 promo pack,"Number 399 and image afr399youfindthevillainslair; retail lands AFR 399"
+magic,both,421839,"Zhao, the Seething Flame",image vs Number,"image TLE0245, buylist Number 0286","TLE 245 is foil-only, TLE 286 nonfoil-only: one product sells both finishes","retail lands both finishes on 245; buylist (nonfoil) lands 286"
+magic,retail,408630,Living End,image,living0030,SLP 30 (Secret Lair Promo),"note 'Secret Lair Regional Championship Promo'; retail lands SLD 1769, buylist (Number 00030) lands SLP 30"
+magic,retail,412528,Fatal Push (Black and White),image,fatalpushsld884,SLD 884,"note 'Black and White Secret Lair Bonus Cards'; retail lands SLD 112, buylist (Number 0884) lands SLD 884"
+yugioh,buylist,319756,The Winged Dragon of Ra,product,"Ultra Rare, $12.00","same printing as 442041 (Ultra Pharaoh's Rare, $50.00)","KICO-EN065 exists only as Secret and Ultra Pharaoh's Rare; both rows land kico-en065_243521"
+pokemon,both,424722,Meganium - MEP001,Notes,Stamped,Staff (if the staff stamp is meant),"MEP 001 holds the plain promo and a Staff copy only; 'Stamped' names neither"

@@ -1,0 +1,59 @@
+blueprint_id,expansion,name,number,field,current,suggested,evidence
+318750,Aetherdrift Collectors,Count on Luck,385,scryfall_id,d9dd57c7-2e2d-4445-9011-2f246c9d917e,5d2abab5-c4f0-41ec-ae6f-e42721ca2cfd,Scryfall merged this id on 2025-01-26: Duplicate entry
+5049,Amonkhet,Punch Card,027,scryfall_id,0ca931b5-6e12-468c-a1d1-e01363b872b1,993b4bfd-c5c1-4d0e-b7ff-7615245f9df8,Scryfall merged this id on 2025-07-12: Merged Punchcard entries
+288752,Commander: Modern Horizons 3,Hideous Taskmaster,109,scryfall_id,a10ba09f-dac9-4124-95de-d42fca257b17,ba7191d0-d567-4814-8a92-52e96aa7660f,"Scryfall deleted this id on 2024-06-23: Taskmasker 109 did not make it to print; its tcgplayer id 552505 names M3C 57 ripple foil, the printing that was made"
+4152,Hour of Devastation,Punch Card,014,scryfall_id,1b6d3368-6295-4db1-ac89-06c77175c6de,37022fc1-6a13-4873-9eaf-b827da73328e,Scryfall merged this id on 2025-07-12: Merged Punchcard entries
+17644,Judge Gift Cards,Wolf,009,scryfall_id,ba563df6-08d8-465c-a89e-858e26f6b49b,a53f8031-aaa8-424c-929a-5478538a8cc6,Scryfall merged this id on 2024-06-23: Duplicate entry
+60735,Mystery Booster,Arch of Orazca,,scryfall_id,f009cea2-4669-41d8-aa59-c09ec8e6f872,1a5f3ba3-8c20-4d94-8c97-0f393132168a,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+60738,Mystery Booster,Ancient Den,,scryfall_id,5803fdbb-57a4-4b70-8585-23c1cc54d657,e22e5250-5285-4d7f-931b-545b73f5187f,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+60744,Mystery Booster,Umbral Mantle,,scryfall_id,4cebecc8-52e9-4381-8d66-dc625df8aaf3,616e50a5-9c29-4557-a1a8-d64a2cd28d2e,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+60797,Mystery Booster,Herald's Horn,,scryfall_id,b4db653c-14ed-48dd-b866-1c59e0fc517e,d6fa81d5-2ae1-433a-812b-9cf8ecb89a09,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+60817,Mystery Booster,Dolmen Gate,,scryfall_id,a6502dc2-8d8a-4057-89e3-98a7fda87346,8a44fcd0-9c12-4cd7-9eff-b58294891fdc,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+60837,Mystery Booster,Boompile,,scryfall_id,126fd1f1-03f1-4baa-a16e-487d1863521f,86dea2dc-7e94-41e6-a0ef-81aaa10aaf8c,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+60977,Mystery Booster,Cunning Breezedancer,,scryfall_id,2ed8508b-c987-4197-aaee-e6410f7db58e,b0957d7e-6b38-48ff-a996-5c3cbcfdbfc0,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+60990,Mystery Booster,Bladewing the Risen,,scryfall_id,f6833e5e-8a3f-4de1-9f5a-9084b7c5ce5a,cd264040-c10d-4244-9229-e11238f7cd5c,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+61029,Mystery Booster,Tireless Tracker,,scryfall_id,262331f4-5e9c-4019-8ab8-3a97a2a6f1e6,7e656b81-43b6-4d92-b68b-fbf8848620c2,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+61091,Mystery Booster,Priest of Titania,,scryfall_id,99a3376b-80be-4a53-9030-21d6256dc996,0f86709d-6f77-4ecf-9bd4-a7644b290a1a,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+61229,Mystery Booster,Chatter of the Squirrel,,scryfall_id,4a92a679-cea2-4f39-94c1-24c34b3c51c5,d93195a9-de97-47c2-8168-7d545d7a6212,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+61322,Mystery Booster,Star of Extinction,,scryfall_id,1048853f-8427-403b-a9df-5c558cae18d8,857534fb-75e4-47a2-8f36-f6dcf8976ad9,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+61366,Mystery Booster,Pillage,,scryfall_id,79cbc0db-8394-4ec6-ab1f-6589204b051f,ad7b5cf1-9f23-4e73-8520-a90f5cf1fdd4,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+61379,Mystery Booster,Miner's Bane,,scryfall_id,abb324ee-de6f-4d6f-af61-7db8279a18b3,7845eecf-2acd-4e07-88b8-f8c133db1ece,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+61564,Mystery Booster,Will-o'-the-Wisp,,scryfall_id,e8d2dfc3-5d16-479a-afdf-7fcb7e1c703e,6ea0b7f7-06cf-4cc8-80f7-0d2c9194fef9,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+61824,Mystery Booster,Animate Dead,,scryfall_id,d77ffc48-ccec-4801-bd29-3ee5f05b1deb,4c732dc7-dd6b-4cc1-bbe0-ff3b1d2c7419,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+61843,Mystery Booster,Whir of Invention,,scryfall_id,d3f6a9c7-9b19-420d-a7b3-40fe31ce5713,a679659c-7fed-4afa-9b99-fdeb8ccda964,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+61913,Mystery Booster,Sakashima the Impostor,,scryfall_id,7e56f614-cba4-49d9-b5fc-7566abba4a10,9ab09047-f76b-4d3a-843b-73f798e8f03e,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+61984,Mystery Booster,Invisibility,,scryfall_id,bc212676-8852-456a-a36f-925f2c3a3f0e,4ad1dc5c-ed9f-44a9-bd39-1d7498d01cd8,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+62154,Mystery Booster,Snubhorn Sentry,,scryfall_id,59d776a6-f2e6-4437-9c38-14df00611557,77642e28-24db-4082-971c-e7137c305a39,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+62337,Mystery Booster,Champion of the Parish,,scryfall_id,92273f0a-a7b4-4d36-907b-049a008842a2,5f2296b1-4fc7-4adf-b531-7471d223bf06,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+107864,Mystery Booster Retail Edition Foils,Springjack Shepherd,015,scryfall_id,c0c0ff06-a43e-4790-90aa-4544b89da3f0,308fbcf8-0475-4c0b-a365-418588f84b5a,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+107911,Mystery Booster Retail Edition Foils,Stigma Lasher,062,scryfall_id,5eaaba9f-ae7a-4039-911e-4aba95cebe78,b0c3ae4e-b6fe-4547-ab4b-2e437e4e7c6c,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+107922,Mystery Booster Retail Edition Foils,Gleeful Sabotage,116,scryfall_id,7b2a3cf4-096f-4b25-abcd-01a3f6b77150,fa34a49c-4b7c-4427-b5af-5c3b98e4a424,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+107929,Mystery Booster Retail Edition Foils,Panglacial Wurm,116,scryfall_id,c7edde6b-d0e9-497a-bd34-779d34b8f374,db7ce449-d833-4954-945a-2f609cf083ad,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+107946,Mystery Booster Retail Edition Foils,Yore-Tiller Nephilim,140,scryfall_id,28dc7541-d47c-4149-ae34-c4ef681fd795,1a52e7c4-c363-414b-a255-6abeb70fe69a,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+107955,Mystery Booster Retail Edition Foils,Geth's Grimoire,123,scryfall_id,862c7be6-1b9f-4df4-80d5-9a3b63946497,18cc75dd-7fcf-463a-9f03-21fba9c30e7d,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+107957,Mystery Booster Retail Edition Foils,Knowledge Pool,111,scryfall_id,e42531d6-6f7c-48dc-9718-cf65f1e305e1,d3e684c1-7718-4f00-a787-a692c148f0ff,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+107958,Mystery Booster Retail Edition Foils,Lantern of Insight,135,scryfall_id,2ae5baac-2a1e-42c3-b146-ecca9d21f044,01ab7a5c-c73a-4a4b-803c-ab98f0e74092,Scryfall merged this id on 2024-01-20: Duplicate PLIST item
+415464,Secret Lair Commander Deck: Odds and Ends,Fabled Passage,252,tcgplayer_id,717741,(none published yet); scryfall_id 84d63b9c-d820-4903-a892-16be1141e267,717741 is Reality Fracture Commander 71; Scryfall files this deck reprint as The List BLB-252
+290354,Secret Lair Drop Series,Codex Shredder,0790,scryfall_id,76a4cca2-bcee-4961-8efe-1b3b57fee45b,eaa3fc7c-c340-454f-b89c-2d059d376cb1,Scryfall deleted this id on 2024-10-24: Nonfoil does not exist; SLD 790 exists in foil only (tcgplayer 547732)
+155490,Strixhaven: School of Mages Promos,"Nicol Bolas, God-Pharaoh",140,scryfall_id,256ff8d2-0f0d-4717-a58f-ce3be1d6340c,c3d3bc3a-0c88-41ad-8607-f56cd4aa71d1,"the id is Gnarled Professor PSTX 133p, the shelf neighbour; the blueprint's own cardmarket id 560939 and name are Nicol Bolas PHOU 140p"
+155490,Strixhaven: School of Mages Promos,"Nicol Bolas, God-Pharaoh",140,tcgplayer_id,0,237359,"PHOU 140p, the printing the name and cardmarket id 560939 name"
+331102,Welcome Deck 2024,Serra Angel,025,scryfall_id,b804473a-0dc6-473a-89c2-0b35ef6856de,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331108,Welcome Deck 2024,Plains,267,scryfall_id,34446378-a1fb-4102-8a2c-313a020bda0c,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331116,Welcome Deck 2024,Quicksilver Fisher,066,scryfall_id,d9fe2cc0-7515-45c2-b4bd-b2c847b2e5cd,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331122,Welcome Deck 2024,Inkrise Infiltrator,100,scryfall_id,e22be56e-9b18-4d45-96c0-51c6dddbc93a,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331123,Welcome Deck 2024,Dreadwurm,100,scryfall_id,b33700dc-8577-4cf5-beb8-12f03300b960,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331139,Welcome Deck 2024,Dawnhart Rejuvenator,180,scryfall_id,6e7b4c85-c373-4536-ad87-4fe72e6fc1d8,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331140,Welcome Deck 2024,Canopy Baloth,182,scryfall_id,47810807-5ae0-42b1-8dcc-675073b235ab,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331144,Welcome Deck 2024,Island,270,scryfall_id,88cddf85-3859-4093-9104-0847570322ae,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331146,Welcome Deck 2024,Swamp,272,scryfall_id,0abd0cd4-0a60-4c17-8ed8-41c040c21f33,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331149,Welcome Deck 2024,Forest,275,scryfall_id,220bf5a5-6d0c-4724-8b13-756867fdda0a,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331151,Welcome Deck 2024,Plains,277,scryfall_id,02204189-c178-429c-9da0-849c56d380ce,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331154,Welcome Deck 2024,Island,280,scryfall_id,99c158b6-0231-4b47-9b6c-65d4c7f97f96,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331155,Welcome Deck 2024,Swamp,281,scryfall_id,c8b370e0-2c58-4da7-a701-5cb5796b865f,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331158,Welcome Deck 2024,Forest,286,scryfall_id,f67c556b-213e-402d-a63f-626d2784bd2b,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331159,Welcome Deck 2024,Plains,393,scryfall_id,be29df89-e399-4547-81a3-6e89b1c97745,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331161,Welcome Deck 2024,Island,395,scryfall_id,adc5a2a3-7eac-460c-b3bd-1b4eff0e1080,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331163,Welcome Deck 2024,Swamp,397,scryfall_id,320434dc-ef3e-45ce-a47d-50cbc633d558,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331165,Welcome Deck 2024,Mountain,399,scryfall_id,bc9367e9-7943-4c6b-8fb8-e3950349fe00,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331168,Welcome Deck 2024,Forest,402,scryfall_id,dca41fbf-a6f5-4ea8-9eb5-3d343940629d,retire the blueprint,Scryfall deleted this id on 2025-08-08: Not actually printed
+331180,Welcome Deck 2024,Chandra's Magmutt,137,scryfall_id,fb518f5a-17b6-4d6c-920a-778a025cc709,"retire the blueprint, or keep only its tcgplayer id 638134 (The List M21-303)",Scryfall deleted this id on 2025-08-08: Not actually printed

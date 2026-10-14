@@ -1,0 +1,10 @@
+game,side,pid,name,field,vendor_value,correct_value,evidence
+magic,buylist,296043,Void Beckoner,isFoil / product,"isFoil=1, image SpacegodzillaVoidInvaderarena, no number","Spacegodzilla, Void Invader (IKO 373A) is printed nonfoil only","Lands IKO 373 foil beside 296044 Void Beckoner (Spacegodzilla, Death Corona) $3.00; bantool: 60x 2 prices at one grade"
+yugioh,buylist,319756,The Winged Dragon of Ra,RarityName,Ultra Rare (plain),"King's Court KICO-EN065 exists only as Secret/Ultra Pharaoh's Rare (TCGplayer 243520, 243521)","$12.00 lands Ultra Pharaoh's Rare beside 442041 at $50.00; bantool: 4.2x 2 prices"
+yugioh,buylist,319754,Slifer the Sky Dragon,RarityName,Ultra Rare (plain),"KICO-EN063 exists only as Pharaoh's Rare variants","lands Ultra Pharaoh's Rare 243517"
+onepiece,buylist,414581,Nami (054),ItemSet,"OP11 - A Fist Of Divine Speed (isFoil=0)","LT-01 OP11-054 (the only nonfoil printing)","OP11-054 is printed foil only in OP11; the nonfoil row lands the foil (2 prices at one grade)"
+onepiece,buylist,378039,Zoro-Juurou - 067,ItemSet,"OP05 - Awakening of the New Era (isFoil=0)","ST-18 OP05-067 (the only nonfoil printing)","nonfoil row lands OP05 foil"
+onepiece,buylist,403594,Mr.3(Galdino),ItemSet,"OP09 - Emperors in the New World (isFoil=0)","ST-25 OP09-056 reprint (the only nonfoil printing)","nonfoil row lands OP09 foil"
+onepiece,buylist,371354,Bad Manners Kick Course - 016,ItemSet,"OP04 - Kingdoms of Intrigue (isFoil=0)","ST-31 OP04-016 (the only nonfoil printing)","nonfoil row lands OP04 foil"
+onepiece,buylist,353660,Crocodile - 001,ItemSet,"ST03 (isFoil=0)","OP-RP ST03-001 (the only nonfoil printing)","nonfoil row lands ST-03 foil"
+magic,buylist,417466,Swords to Plowshares,Number,0001,PF25 12 (FINAL FANTASY event promo),"Notes 'Magic: the Gathering - Final Fantasy Event Promo', image FFEvent0001; lands FNM 2001 (F01 6) beside 94501 ($350 vs $300)"

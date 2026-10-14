@@ -1,0 +1,3 @@
+source,blueprint_id,cardmarket_id,product,field,current_value,correct_value,evidence
+cardtrader,342006,829741,"Effect Veiler | Ultra Rare | World Championship Qualifier (25YC-EN002)",tcg_player_id,637080,"none (TCGplayer sells no qualifier copy)","TCGplayer 637080 is the unlabelled 25YC-EN002 product, the YCS Stamp, as 637082 is the stamped Blue-Eyes 25YC-ENP01 beside the labelled 679562 qualifier; market USD 198 sits near Cardmarket 842831 (trend EUR 400, low 250) not 829741 (trend EUR 633, low 600)"
+cardtrader,346313,842831,"Effect Veiler | Ultra Rare | YCS Stamp (25YC-EN002)",tcg_player_id,0,637080,"the unlabelled TCGplayer product is the stamp; go-mtgban cardtrader.tcgIDOverrides already carries 346313:637080"
