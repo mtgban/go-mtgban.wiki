@@ -46,3 +46,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Cool Stuff Inc Pokemon holo brackets and promo shelves|Coolstuffinc-Pokemon-Holo-Shelves-2026-10-14]] (mtgban/go-mtgban#1236)
 - [[CardTrader id overrides and refusal dedupe 2026-10-14|CardTrader-Id-Overrides-2026-10-14]] (mtgban/go-mtgban#1237)
 - [[Cardmarket walk diff, One Piece, Yu-Gi-Oh and Magic|Cardmarket-Walk-Diff-2026-10-14]] (mtgban/go-mtgban#1238)
+- [[ABU Summer lands, typo'd rows and foreign ids (2026-10-14)|Abugames-Summer-Lands-And-Typos-2026-10-14]] (mtgban/go-mtgban#1239)
