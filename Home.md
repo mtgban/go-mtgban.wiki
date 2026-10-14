@@ -52,3 +52,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Strike Zone promo and Secret Lair shelf moves|Strikezone-Promo-Shelf-Moves-2026-10-14]] (mtgban/go-mtgban#1242)
 - [[CSI Pokemon: id-less lettered twins to PR-1938 (I11)|Pokemon-lettered-twin-replay]] (mtgban/go-mtgban#1244)
 - [[Cool Stuff Inc dispatch, 2026-10-14|Coolstuffinc-Dispatch-2026-10-14]] (mtgban/go-mtgban#1245)
+- [[Magic Corner image resolution, 2026-10-14|Magiccorner-Image-Resolution-2026-10-14]] (mtgban/go-mtgban#1253)
