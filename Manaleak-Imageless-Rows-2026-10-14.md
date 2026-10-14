@@ -3,20 +3,20 @@
 _Evidence for [mtgban/go-mtgban#1256](https://github.com/mtgban/go-mtgban/pull/1256), measured in the 2026-10-14 sweep._
 
 
-Replay of the 2026-10-14 Manaleak crawl through the scraper's own `match`, master 8a2069de1 against the branch.
+Replay of the 2026-10-14 Manaleak crawl through the scraper's own `match`, master 8a2069de1 against the branch, counted per listing (the crawl serves 114 listings twice).
 
 ## Totals
 
 | side | master | branch |
 |---|---|---|
-| retail landed | 49,288 | 50,101 |
-| retail silent (no id) | 909 | 34 |
-| retail skipped | 9 | 71 |
+| retail landed | 49,177 | 49,987 |
+| retail silent (no id) | 905 | 34 |
+| retail skipped | 9 | 70 |
 | retail refused | 1 (Emblem) | 1 (same) |
 | buylist landed | 771 | 772 |
 | buylist silent | 1 | 0 |
 
-0 of the 49,958 base non-silent rows moved or changed verdict. Net gain: 813 retail rows and 1 buylist row.
+0 of the 49,958 base non-silent listings moved or changed verdict. Net gain: 810 retail listings and 1 buylist listing; 61 more are skipped.
 
 ## Rows that were silent on master and land now, by the product page's category (top 15)
 
@@ -67,7 +67,7 @@ Replay of the 2026-10-14 Manaleak crawl through the scraper's own `match`, maste
 
 Repack bundles ("20 x Forests", "5 x Red Magic the Gathering Rare Cards", and similar), sealed (a Foundations beginner box, a Play Booster pack, a Challenger Deck) and store event entries (Commander Nights, Modern FNM player entries).
 
-## Skipped on purpose (71 retail rows)
+## Skipped on purpose (70 retail listings)
 
 - 37 Jumpstart theme cards (no datastore printing to land on) and other tokens.
 - EURO, APAC and ARENA basic lands: the shelf indexes them by the storefront's own number.
