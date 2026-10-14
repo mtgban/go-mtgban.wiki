@@ -39,3 +39,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Magic Japanese SLD foils and Foundations starter printings: per-listing moves|Magic-Japanese-SLD-and-FDN-landings]] (mtgban/go-mtgban#1207)
 - [[Game Nerdz per-listing moves (PR 1208)|Gamenerdz-Per-Listing-Moves]] (mtgban/go-mtgban#1208)
 - [[Magic Corner replay: 29 gained, 81 moved, 0 lost|Sweep-2026-10-09-Lowprio-Others-Replay]] (mtgban/go-mtgban#1210)
+
+## 2026-10-14 sweep
+- [[Hareruya Arena lands and promos, 2026-10-14|Hareruya-Arena-Lands-Sweep-2026-10-14]] (mtgban/go-mtgban#1234)
