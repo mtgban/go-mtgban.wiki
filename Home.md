@@ -42,3 +42,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-14 sweep
 - [[Hareruya Arena lands and promos, 2026-10-14|Hareruya-Arena-Lands-Sweep-2026-10-14]] (mtgban/go-mtgban#1234)
+- [[Mtgseattle Homelands and Launch Promo listings|Mtgseattle-Homelands-Launch-Promo]] (mtgban/go-mtgban#1235)
