@@ -45,3 +45,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Mtgseattle Homelands and Launch Promo listings|Mtgseattle-Homelands-Launch-Promo]] (mtgban/go-mtgban#1235)
 - [[Cool Stuff Inc Pokemon holo brackets and promo shelves|Coolstuffinc-Pokemon-Holo-Shelves-2026-10-14]] (mtgban/go-mtgban#1236)
 - [[CardTrader id overrides and refusal dedupe 2026-10-14|CardTrader-Id-Overrides-2026-10-14]] (mtgban/go-mtgban#1237)
+- [[Cardmarket walk diff, One Piece, Yu-Gi-Oh and Magic|Cardmarket-Walk-Diff-2026-10-14]] (mtgban/go-mtgban#1238)
