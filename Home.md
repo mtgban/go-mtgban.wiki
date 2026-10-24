@@ -64,3 +64,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Cool Stuff Inc: non-Magic printings named by product id|CSI-Non-Magic-Product-Id-Rows]] (mtgban/go-mtgban#1285)
 - [[Hareruya preprocess rows, per-listing moves|Hareruya-Preprocess-Rows-2026-10-24]] (mtgban/go-mtgban#1286)
 - [[Cool Stuff Inc: Gundam, Palworld, Riftbound and Exodia landings|CSI-Gundam-Palworld-Riftbound-Exodia]] (mtgban/go-mtgban#1287)
+- [[Cardmarket Riftbound and Lorcana resolver, per-product moves|Cardmarket-Riftbound-Lorcana-Resolver-2026-10-24]] (mtgban/go-mtgban#1288)
