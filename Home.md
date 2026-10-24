@@ -61,3 +61,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 ## 2026-10-24 sweep
 - [[Cardmarket Magic MBC reprint shelf|Cardmarket-Magic-MBC-Reprint-Shelf]] (mtgban/go-mtgban#1283)
 - [[2026-10-24 sweep: Star City Games reads its vendor id for Magic only|Sweep-2026-10-24-SCG-vendor-id]] (mtgban/go-mtgban#1284)
+- [[Cool Stuff Inc: non-Magic printings named by product id|CSI-Non-Magic-Product-Id-Rows]] (mtgban/go-mtgban#1285)
