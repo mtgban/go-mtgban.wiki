@@ -68,3 +68,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[CardTrader overrides and Pokemon print runs|CardTrader-Overrides-Pokemon-Run]] (mtgban/go-mtgban#1289)
 - [[2026-10-24 sweep: Cardmarket One Piece event promos and Pokemon RUN Pikachu|Cardmarket-OnePiece-Pokemon-Links-2026-10-24]] (mtgban/go-mtgban#1290)
 - [[CardTrader FaB treatment guard and unrowed shelves|CardTrader-FaB-Guard-And-Shelves-2026-10-24]] (mtgban/go-mtgban#1293)
+- [[strikezone: table rows (magic:strikezone, 2026-10-24)|PR-strikezone-table-rows]] (mtgban/go-mtgban#1294)
