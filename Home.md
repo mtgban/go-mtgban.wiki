@@ -2,9 +2,13 @@
 
 Measurement evidence from scraper sweeps, kept here rather than in the repository.
 
+## 2026-09-24 sweep
+
+- **[[Sweep report, 2026-09-24|Sweep-2026-09-24]]** (#735 to #815; that run kept no handoff file)
+
 ## 2026-10-05 sweep
 
-- **[[Sweep report, 2026-10-05|Sweep-2026-10-05]]** and its [[upstream CSV reports|Upstream-2026-10-05]]
+- **[[Sweep report, 2026-10-05|Sweep-2026-10-05]]** and its [[upstream CSV reports|Upstream-2026-10-05]], and the [[handoff to the next run|Handoff-2026-10-05]]
 - [[Hareruya retail treatments|Hareruya-retail-treatments]] (mtgban/go-mtgban#1122)
 - [[Hareruya promo rows|Hareruya-promo-rows]] (mtgban/go-mtgban#1122)
 - [[Cool Stuff Inc Magic sweep|Coolstuffinc-magic-sweep]] (mtgban/go-mtgban#1130)
@@ -23,7 +27,7 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-09 sweep
 
-- **[[Sweep report, 2026-10-09|Sweep-2026-10-09]]** and its [[upstream CSV reports|Upstream-2026-10-09]]
+- **[[Sweep report, 2026-10-09|Sweep-2026-10-09]]** and its [[upstream CSV reports|Upstream-2026-10-09]], and the [[handoff to the next run|Handoff-2026-10-09]]
 - [[Cardmarket Magic versions: per-product changes (2026-10-09)|Sweep-2026-10-09-cm-magic-versions]] (mtgban/go-mtgban#1188)
 - [[Cardmarket One Piece, Pokemon and Yu-Gi-Oh: per-product changes (2026-10-09)|Sweep-2026-10-09-cm-nonmagic]] (mtgban/go-mtgban#1189)
 - [[Strike Zone promo shelf fixes, per-listing diff|Sweep-2026-10-09-strikezone-promo-shelves]] (mtgban/go-mtgban#1190)
@@ -42,7 +46,7 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-14 sweep
 
-- **[[Sweep report, 2026-10-14|Sweep-2026-10-14]]** and its [[upstream CSV reports|Upstream-2026-10-14]]
+- **[[Sweep report, 2026-10-14|Sweep-2026-10-14]]** and its [[upstream CSV reports|Upstream-2026-10-14]], and the [[handoff to the next run|Handoff-2026-10-14]]
 - [[Hareruya Arena lands and promos, 2026-10-14|Hareruya-Arena-Lands-Sweep-2026-10-14]] (mtgban/go-mtgban#1234)
 - [[Mtgseattle Homelands and Launch Promo listings|Mtgseattle-Homelands-Launch-Promo]] (mtgban/go-mtgban#1235)
 - [[Cool Stuff Inc Pokemon holo brackets and promo shelves|Coolstuffinc-Pokemon-Holo-Shelves-2026-10-14]] (mtgban/go-mtgban#1236)
