@@ -75,3 +75,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Card Game Corner wording, per-listing diff|Card-Game-Corner-Wording]] (mtgban/go-mtgban#1303)
 - [[Game Nerdz preprocess rows (2026-10-24)|Game-Nerdz-Preprocess-Rows-2026-10-24]] (mtgban/go-mtgban#1304)
 - [[Card Game Corner Yu-Gi-Oh US copies, per-listing diff|CGC-Yugioh-US-Copies]] (mtgban/go-mtgban#1305)
+- [[Mint Card Magic refusals: finish tiebreak and lumped basics|Mintcard-Refusals-2026-10-24]] (mtgban/go-mtgban#1308)
