@@ -1,0 +1,7 @@
+sku,name,scg_tcgplayer_id,datastore_row_for_that_id,correct_tcgplayer_id,note
+SGL-FAB-SEA-142-ENN,Saltwater Swell (Yellow),633285,sea143_633285 Saltwater Swell (Blue),633284,pitch swapped
+SGL-FAB-SEA-142-ENR,Saltwater Swell (Yellow),633285,sea143_633285_rainbowfoil Saltwater Swell (Blue),633284,pitch swapped
+SGL-FAB-SEA-143-ENN,Saltwater Swell (Blue),633284,sea142_633284 Saltwater Swell (Yellow),633285,pitch swapped
+SGL-FAB-SEA-143-ENR,Saltwater Swell (Blue),633284,sea142_633284_rainbowfoil Saltwater Swell (Yellow),633285,pitch swapped
+SGL-FAB-OMN-173-ENN,Heaven's Claws (Yellow),695228,omn174_695228 Heaven's Claws (Blue),695227,pitch swapped
+SGL-FAB-OMN-174-ENN,Heaven's Claws (Blue),695227,omn173_695227 Heaven's Claws (Yellow),695228,pitch swapped

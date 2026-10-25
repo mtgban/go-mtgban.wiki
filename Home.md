@@ -59,8 +59,9 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Manaleak imageless rows, 2026-10-14|Manaleak-Imageless-Rows-2026-10-14]] (mtgban/go-mtgban#1256)
 
 ## 2026-10-24 sweep
+- **[[Sweep report, 2026-10-24|Sweep-2026-10-24]]** and its [[upstream CSV reports|Upstream-2026-10-24]]
 - [[Cardmarket Magic MBC reprint shelf|Cardmarket-Magic-MBC-Reprint-Shelf]] (mtgban/go-mtgban#1283)
-- [[2026-10-24 sweep: Star City Games reads its vendor id for Magic only|Sweep-2026-10-24-SCG-vendor-id]] (mtgban/go-mtgban#1284)
+- [[2026-10-24 sweep: Star City Games reads the vendor id in the product's finish|Sweep-2026-10-24-SCG-vendor-id]] (mtgban/go-mtgban#1284)
 - [[Cool Stuff Inc: non-Magic printings named by product id|CSI-Non-Magic-Product-Id-Rows]] (mtgban/go-mtgban#1285)
 - [[Hareruya preprocess rows, per-listing moves|Hareruya-Preprocess-Rows-2026-10-24]] (mtgban/go-mtgban#1286)
 - [[Cool Stuff Inc: Gundam, Palworld, Riftbound and Exodia landings|CSI-Gundam-Palworld-Riftbound-Exodia]] (mtgban/go-mtgban#1287)

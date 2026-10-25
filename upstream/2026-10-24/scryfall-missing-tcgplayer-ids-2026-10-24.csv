@@ -1,0 +1,174 @@
+tcgplayer_product_id,tcgplayer_name,tcgplayer_group,tcgplayer_number,mtgjson_set,mtgjson_number,mtgjson_uuid,scryfall_id,note
+637821,Arcane Teachings (Misprint),LIST,78/143,PLST,JUD-78†,ab8ec5f3-dd3c-5745-89c1-ac4a4a068ea5,f84a7a98-345e-489b-b888-567744dd0ddf,printing carries no tcgplayerProductId
+638130,Aerial Responder (KLD),LIST,002/264,PLST,KLD-2,67762238-1162-5f97-91b4-518003ab329f,b31adac8-9be2-426a-9be4-ef04265361d3,printing carries no tcgplayerProductId
+716340,Thought Scour,GAME,51,SCH,51,92f6c6d9-028f-52df-8d63-644165b4caab,1bb1eb5f-acab-4c2e-ad86-43f5207e6336,printing carries no tcgplayerProductId
+716345,Mastermind's Acquisition,GAME,52,SCH,52,619699cf-aa79-5d7e-a72e-3d802efad009,ccd4addb-d43c-4bec-bb2b-822e9cd2ba47,printing carries no tcgplayerProductId
+716347,Jace Reawakened,GAME,53,SCH,53,c03b12b6-8fa9-5188-93e1-83daf76bb6c6,4d0bf49d-3730-4f03-bd94-4095068aa2fc,printing carries no tcgplayerProductId
+716720,Fatehold Charm,PPFRA,432,FRA,432,ece6653d-9c9d-52ff-b8cb-0d9c66ff6ce4,a2008313-659e-4132-85a2-e7b7be93bcdc,"new set (Reality Fracture promo pack, 2026-10-02)"
+716721,Konstrari Charm,PPFRA,433,FRA,433,12c8d08a-033d-5f6c-b09b-28841a33325c,2261c33e-1667-4554-ad31-0adf4805a69d,"new set (Reality Fracture promo pack, 2026-10-02)"
+716722,Stingerquill Charm,PPFRA,434,FRA,434,ff9d686e-bd53-5696-8034-b78fd2cc6a4f,7c9013bc-bc85-49b2-ad9b-745b97d6775d,"new set (Reality Fracture promo pack, 2026-10-02)"
+716723,Theorix Charm,PPFRA,435,FRA,435,fbf39d97-03ea-573a-9f01-4784fc8ef6ca,984491e5-4005-42d4-b144-29a87e388f15,"new set (Reality Fracture promo pack, 2026-10-02)"
+716724,Vigorbloom Charm,PPFRA,436,FRA,436,0ab6ea3c-e833-50be-af46-99192b6150d8,8f273559-b6af-4dc1-9980-b132988c68b1,"new set (Reality Fracture promo pack, 2026-10-02)"
+719555,Enlightened Confidant,PPFRA,5,PFRA,5p,3c51ff5f-db9c-5f32-a197-799ff19f2fd0,16ce2a80-f711-40de-a6bb-c142c239bd51,"new set (Reality Fracture promo pack, 2026-10-02)"
+719556,Flickering Hound,PPFRA,7,PFRA,7p,3d7d899d-04fd-5014-b8ed-f9f03872bece,a52af69b-f061-4db8-b566-1f48be50f7f0,"new set (Reality Fracture promo pack, 2026-10-02)"
+719557,Germinate Recruits,PPFRA,9,PFRA,9p,71af1e37-0e01-56ae-8e1b-b943126e2e2a,bb768d4c-f749-4dc7-acef-48e082c873f0,"new set (Reality Fracture promo pack, 2026-10-02)"
+719558,Guiding Hydra,PPFRA,11,PFRA,11p,a6d7483d-c0d6-5dc0-a832-56cb1b51697c,25065b92-a1e7-4d8a-bfbc-3c4a2ab6c874,"new set (Reality Fracture promo pack, 2026-10-02)"
+719559,Kindred Judgment,PPFRA,13,PFRA,13p,e26753a0-01e8-5e31-a805-4788e74607ce,1d95514a-5838-4a08-987b-609355b6497c,"new set (Reality Fracture promo pack, 2026-10-02)"
+719560,Loyal Tutor,PPFRA,14,PFRA,14p,604df5fe-c67a-5c37-b59c-e381203174fb,7157a599-7691-4b87-b772-fcdc23a193fc,"new set (Reality Fracture promo pack, 2026-10-02)"
+719561,Repurposed Enforcer,PPFRA,19,PFRA,19p,b71af9e9-3c7b-577a-a9ae-4c52d4854c09,ac69d662-fcbf-451a-aa5c-2f5912c4b6c2,"new set (Reality Fracture promo pack, 2026-10-02)"
+719562,Return to the Light Realms,PPFRA,20,PFRA,20p,94c4bbdb-80a1-5698-a6ed-75d639e63b13,119165c9-322f-4a69-840a-f5cddfeeec45,"new set (Reality Fracture promo pack, 2026-10-02)"
+719563,Ajani Resolute,PPFRA,195,PFRA,195p,e4a8efd6-175f-5668-8380-b48825426f05,46074aa4-89bb-4f97-bc39-738d8a723130,"new set (Reality Fracture promo pack, 2026-10-02)"
+719564,Gideon's Memorial,PPFRA,198,PFRA,198p,41f37027-7dc0-5c39-9238-b88cc21595b1,9ce01017-2982-4d67-9a4e-bd71e5671c48,"new set (Reality Fracture promo pack, 2026-10-02)"
+719565,Liliana the Faultless,PPFRA,200,PFRA,200p,ca240c21-4271-5dd1-aa22-fe7928150104,10ac126c-d3bf-413d-98e5-82bfe474f0d4,"new set (Reality Fracture promo pack, 2026-10-02)"
+719566,"Lyra, Archangel of Dawn",PPFRA,201,PFRA,201p,6ad4618c-0026-5b8a-9400-a470055ff6c1,9fbdad8b-7fac-4d1e-876a-9e91ce114705,"new set (Reality Fracture promo pack, 2026-10-02)"
+719567,Cruel Calculations,PPFRA,26,PFRA,26p,1f0dfcf5-a985-5e11-9c52-8a8b0c83dc76,1c550340-db0e-4e5c-813d-527b3690c36d,"new set (Reality Fracture promo pack, 2026-10-02)"
+719568,Diviner of Victory,PPFRA,28,PFRA,28p,70a85071-ceb2-5c5f-9c9f-f11c12b44898,fb4b2fbe-77af-49ec-825e-dd2203b4b302,"new set (Reality Fracture promo pack, 2026-10-02)"
+719569,Jace's Machinations,PPFRA,32,PFRA,32p,01ef0c58-7f45-5ce0-903e-3d2178958c8e,da316700-4a6f-4f45-8d5d-032cca28ee70,"new set (Reality Fracture promo pack, 2026-10-02)"
+719570,Seasoned Cryomancer,PPFRA,38,PFRA,38p,e1a7932e-ce0e-58da-b6a4-1e75904a5e64,ce553ca7-9f49-4a9a-a16c-711b24b5434f,"new set (Reality Fracture promo pack, 2026-10-02)"
+719571,Sphinx of False Conclusions,PPFRA,40,PFRA,40p,6642f45c-4d1b-5ad8-92fb-51a43227af59,a0348c3f-e2b5-4d8e-968d-3d9c4f109dc4,"new set (Reality Fracture promo pack, 2026-10-02)"
+719572,"The Theorist, Jace Beleren",PPFRA,43,PFRA,43p,31658d75-4bea-5345-a061-32e631e39d5c,df84f2d5-51ae-4fec-a9c1-e791f972173a,"new set (Reality Fracture promo pack, 2026-10-02)"
+719573,Theorist's Proxy,PPFRA,44,PFRA,44p,ae50369a-0527-500d-a01b-61ec4f92aebe,bc21bbc1-8d05-4b0f-9bce-dcce4302400d,"new set (Reality Fracture promo pack, 2026-10-02)"
+719574,Variable Chaser,PPFRA,47,PFRA,47p,0174fcd1-1c6c-5102-9991-622dd8985541,605c9415-b723-4483-be51-e51c1ffc0d5a,"new set (Reality Fracture promo pack, 2026-10-02)"
+719575,"Chandra, Chill of Compliance",PPFRA,212,PFRA,212p,0159a3e3-137b-5a58-aeff-a2480a894794,eb3119cb-c5f7-4c3e-a40d-81b335b1d79d,"new set (Reality Fracture promo pack, 2026-10-02)"
+719576,"Jace, Reality Sculptor",PPFRA,216,PFRA,216p,8356defd-9d0c-533f-9c79-e49103621806,3fb1f1d8-4676-4853-b496-b88df8912780,"new set (Reality Fracture promo pack, 2026-10-02)"
+719577,"Lyra, Tolarian Archangel",PPFRA,217,PFRA,217p,9a4ae7d0-bd99-572a-97b9-929e8cbdb617,16f845e3-8d6f-4457-883a-2ea362bd6c80,"new set (Reality Fracture promo pack, 2026-10-02)"
+719578,"Samut, Tyrant of Naktamun",PPFRA,220,PFRA,220p,99a4c932-3388-577e-983b-0ff785f18fc8,89d40d7c-35d5-41b6-abdc-2ef251c39719,"new set (Reality Fracture promo pack, 2026-10-02)"
+719579,Bloodline Recollector,PPFRA,49,PFRA,49p,6c7eed68-16f7-5c22-aa27-97639c11ed2e,545db49d-ee24-496b-8c00-443af20b1066,"new set (Reality Fracture promo pack, 2026-10-02)"
+719580,Dark Matter Manipulator,PPFRA,52,PFRA,52p,9f07beea-043a-5461-827a-650c78714c71,812e4717-99ae-4ebd-8109-2ca4551d2060,"new set (Reality Fracture promo pack, 2026-10-02)"
+719581,Darklight Phoenix,PPFRA,53,PFRA,53p,ae1ce4ff-96db-5d69-9b93-c1037efb0061,ff193682-f66a-4a6e-a422-bc43a2d1e959,"new set (Reality Fracture promo pack, 2026-10-02)"
+719582,Extrapolate the Impossible,PPFRA,55,PFRA,55p,9587bd5c-8d87-5b0b-96ea-7db5d107b73b,67afbbe5-9a2a-4296-a156-66a3000ce1dc,"new set (Reality Fracture promo pack, 2026-10-02)"
+719583,Lich's Relic,PPFRA,57,PFRA,57p,941e9d15-9ac6-530e-9251-d3ac4845c1af,f6c83e21-892d-478b-9ee1-4e724cb6ca0b,"new set (Reality Fracture promo pack, 2026-10-02)"
+719584,Overwrite the Multiverse,PPFRA,59,PFRA,59p,4bea454c-3344-539e-9db5-838e8cd52255,f262542a-61bc-4622-b6fb-c579bbd56a3d,"new set (Reality Fracture promo pack, 2026-10-02)"
+719585,Rise of the Deathbringer,PPFRA,63,PFRA,63p,9152aef0-3f97-5a00-8cc9-9b70a4a85e85,c6029326-36b7-4af0-8fe9-bcd006d6b553,"new set (Reality Fracture promo pack, 2026-10-02)"
+719586,Sanctum Lurker,PPFRA,64,PFRA,64p,35b86d60-44ac-574f-83e9-2a5b9fc43fa2,8ca50dfe-e558-41d5-98c9-38b9c4291f63,"new set (Reality Fracture promo pack, 2026-10-02)"
+719587,Vraska's Final Mercy,PPFRA,71,PFRA,71p,c20bd929-5547-58fc-899a-a92d88054c8f,92ae3d06-9b54-4269-9421-1f69da3cc7e5,"new set (Reality Fracture promo pack, 2026-10-02)"
+719588,"Garruk, Veiled Butcher",PPFRA,229,PFRA,229p,f9edacba-fe8d-5451-8b46-57327206e638,14b2c004-f37b-4db0-b224-307bad862b07,"new set (Reality Fracture promo pack, 2026-10-02)"
+719589,Gideon the Oathless,PPFRA,230,PFRA,230p,876d1377-6925-5d64-aa13-c3693419e54a,fa1c1ee8-c2ce-4be7-b017-c9d59c65cc92,"new set (Reality Fracture promo pack, 2026-10-02)"
+719590,Liliana the Repentant,PPFRA,231,PFRA,231p,8fb3061b-c754-5e4d-936d-0cdd777f9d75,519c9c8e-bb70-40d3-a832-89fa12fb422c,"new set (Reality Fracture promo pack, 2026-10-02)"
+719591,Ajani's Anguish,PPFRA,72,PFRA,72p,fa23c28d-d942-5c82-ac2c-6acc4976fb18,a2da8b64-a397-409f-91c8-b6aed72f4251,"new set (Reality Fracture promo pack, 2026-10-02)"
+719592,Craterclaw Colossus,PPFRA,78,PFRA,78p,d2730c8a-537e-563c-8879-5ea02b0353dc,68e537d1-6605-4735-9026-035a2027880b,"new set (Reality Fracture promo pack, 2026-10-02)"
+719593,Curse-Marred Demon,PPFRA,79,PFRA,79p,312fc58c-f488-52ac-8589-d1967fd16f59,20e84ef6-d340-4584-977e-92bf2754388b,"new set (Reality Fracture promo pack, 2026-10-02)"
+719594,Draconic Visitor,PPFRA,80,PFRA,80p,f6e2af03-4ccf-567a-9823-6e7e55d08cae,df97239b-8512-46d3-8cbd-6221c609a86b,"new set (Reality Fracture promo pack, 2026-10-02)"
+719595,Face Yourself,PPFRA,83,PFRA,83p,4ea7b12e-99c9-515d-a23b-6c5bf6e47793,3b562944-fb68-40b3-bbd4-4d119f3223b6,"new set (Reality Fracture promo pack, 2026-10-02)"
+719596,Identity Echo,PPFRA,87,PFRA,87p,3bb8b3bb-bce9-5f3c-b5bf-858ef9740b37,ac8da09c-8160-4625-a873-6e4f005a7105,"new set (Reality Fracture promo pack, 2026-10-02)"
+719597,Master of Barbs,PPFRA,88,PFRA,88p,237d2d65-019d-5d7a-a451-a15f3179b90b,2256823c-2b25-4865-865d-e2ff27f71b16,"new set (Reality Fracture promo pack, 2026-10-02)"
+719598,Pompous Battlemage,PPFRA,90,PFRA,90p,dcfad001-bdba-5f1a-9696-bf88cc5abdca,d6eee9e7-8767-4091-9e1c-9b0bd5c9e0d7,"new set (Reality Fracture promo pack, 2026-10-02)"
+719599,Pyre Rhymer,PPFRA,91,PFRA,91p,e4526232-0d3a-5341-8162-f9f431e749b8,80154fd8-3faf-44df-9684-ddc66ddba2a2,"new set (Reality Fracture promo pack, 2026-10-02)"
+719600,Stingcaster Mage,PPFRA,93,PFRA,93p,39a0ca2b-0c8e-53ed-852b-826ad8a4ce89,fc2fe97a-0656-4e95-a6af-a213782223e6,"new set (Reality Fracture promo pack, 2026-10-02)"
+719601,Ajani Unrelenting,PPFRA,242,PFRA,242p,ffbf7d99-d23a-5c41-ac4f-cb30e133a46e,b78c173a-e57a-4573-bfe4-bc5a741dc753,"new set (Reality Fracture promo pack, 2026-10-02)"
+719602,"Chandra, Torch of Defiance",PPFRA,244,PFRA,244p,a524d0dd-4dc7-5960-8722-5d5081503401,bed0bd7c-b46e-4187-be31-cf4c6664ac82,"new set (Reality Fracture promo pack, 2026-10-02)"
+719603,"Samut, Hazoret's Champion",PPFRA,251,PFRA,251p,7c1f6469-52d4-5971-9b3c-0c22c012828b,8a49f0f6-81d8-4161-a6b8-14d1817af2ca,"new set (Reality Fracture promo pack, 2026-10-02)"
+719604,Carnivorous Cultivator,PPFRA,100,PFRA,100p,e8b28117-5009-53a4-a194-167643e5e2eb,c914af64-4d68-4286-9c7d-d3083da4cb17,"new set (Reality Fracture promo pack, 2026-10-02)"
+719605,Gardenize,PPFRA,103,PFRA,103p,665a2d8b-8a67-5803-97fe-9f489f43eda7,890dc355-4242-4efc-b22f-84edcfd5d3bd,"new set (Reality Fracture promo pack, 2026-10-02)"
+719606,Hexhaven Invigorator,PPFRA,106,PFRA,106p,a149c037-dfd1-5f77-a5f2-8b5473e0ce98,8aa902a7-a361-4207-b32c-45a2a3420eca,"new set (Reality Fracture promo pack, 2026-10-02)"
+719607,Hungering Puppetbeast,PPFRA,107,PFRA,107p,caeb2925-af01-5c0b-aaa8-ba45d26fc6a4,06431087-23a2-4953-bdae-6ec2024057b3,"new set (Reality Fracture promo pack, 2026-10-02)"
+719608,Omnipresence,PPFRA,110,PFRA,110p,c50efecb-c6ce-58ad-8ae7-a303675a9f53,4450cc32-67bf-4fa2-a964-6c773f1e5e46,"new set (Reality Fracture promo pack, 2026-10-02)"
+719609,Puppet Crafting,PPFRA,111,PFRA,111p,98b7ec5c-97df-5476-8e58-43f75890e45b,fdcf1619-e6fa-4d22-a0d1-5895558f2604,"new set (Reality Fracture promo pack, 2026-10-02)"
+719610,Simulacrum Shaper,PPFRA,113,PFRA,113p,f74e204a-d5b4-50a1-852f-fdd31298bbc0,9d9dc5a8-d06b-442f-8670-da867ee018ef,"new set (Reality Fracture promo pack, 2026-10-02)"
+719611,Tarmogoyf,PPFRA,116,PFRA,116p,d51113c0-bb58-59ec-bb5e-d226533ee1ec,99ccf95f-ddd1-4b37-a6ee-f05a9af17349,"new set (Reality Fracture promo pack, 2026-10-02)"
+719612,Verdant Kraken,PPFRA,118,PFRA,118p,ac235b9f-5f9d-54d2-a67d-af7e59dc0b03,3209ea5d-cb05-4221-be7d-78a858edb88b,"new set (Reality Fracture promo pack, 2026-10-02)"
+719613,"Garruk, Curse Breaker",PPFRA,259,PFRA,259p,9401bab0-1ebc-5fef-94e2-2216aeace051,c93b2aef-46e4-4261-a6fe-0accb277370f,"new set (Reality Fracture promo pack, 2026-10-02)"
+719614,Aerid Konstrari,PPFRA,121,PFRA,121p,b1169d64-404d-5a92-8e81-be2fb7c47a9b,11a8a337-bbe3-44e7-98c1-8375a768d71a,"new set (Reality Fracture promo pack, 2026-10-02)"
+719615,Avatar of Burgeoning Echoes,PPFRA,122,PFRA,122p,c7023835-d2fd-514e-9a23-63c1cfd7fde5,e480f7c4-b0fb-4ab3-b8cb-e24e63aee8e5,"new set (Reality Fracture promo pack, 2026-10-02)"
+719616,Denzilore Fatehold,PPFRA,128,PFRA,128p,703fcbbf-9909-53ac-a7b5-554357dda5de,164dfa18-9342-4a88-b51f-b5a4a241252b,"new set (Reality Fracture promo pack, 2026-10-02)"
+719617,Entrust the Spark,PPFRA,131,PFRA,131p,d94029a5-dc6d-556e-b623-051e892d7c74,336274de-da19-4dca-9ff0-71184c9a5d0e,"new set (Reality Fracture promo pack, 2026-10-02)"
+719618,Frostbite Pyromental,PPFRA,135,PFRA,135p,980e0cbe-c9fa-529d-905a-743dd74a6434,82b56e68-cd18-42f5-b71a-2962d1a59967,"new set (Reality Fracture promo pack, 2026-10-02)"
+719619,Ingris Stingerquill,PPFRA,137,PFRA,137p,c63afea6-4110-591f-b016-e9ccfadc435c,351cf161-0408-4409-8368-38f761959f90,"new set (Reality Fracture promo pack, 2026-10-02)"
+719620,Kwia Vigorbloom,PPFRA,140,PFRA,140p,549083bf-d880-5781-8095-5a89406e56f9,662bf0f2-132f-40f0-8abb-922893cf3cf3,"new set (Reality Fracture promo pack, 2026-10-02)"
+719621,Null Summoner,PPFRA,142,PFRA,142p,212128b1-094e-521d-921b-0ff9b30b217c,6365b7a2-9aae-4246-8d3f-033235f9d425,"new set (Reality Fracture promo pack, 2026-10-02)"
+719622,Proctor of Potential,PPFRA,145,PFRA,145p,f7f0c2d1-8c83-5774-87c1-f5f00bfdf6fd,cb4c28a5-83de-49ef-8f85-8dbfe23599e3,"new set (Reality Fracture promo pack, 2026-10-02)"
+719623,Solarium Sentry,PPFRA,148,PFRA,148p,2499f055-45fa-5e1d-9736-c2a57de0f290,95fa2b79-ae2c-4386-b46a-10c4775dcaa7,"new set (Reality Fracture promo pack, 2026-10-02)"
+719624,Solitary Cell,PPFRA,149,PFRA,149p,8fc86ba9-43e9-5a44-bc1f-c22b3435e199,6e64bec3-564b-4400-896c-00cc41c17d36,"new set (Reality Fracture promo pack, 2026-10-02)"
+719625,Stinging Vitriol,PPFRA,152,PFRA,152p,d366b944-21b5-5a4f-b978-eea993db31ab,b6b706e0-746e-406c-9be0-8cb1663ccef5,"new set (Reality Fracture promo pack, 2026-10-02)"
+719626,Tenured Tethermage,PPFRA,154,PFRA,154p,8931a833-4d53-57a8-9c93-4ef693f1399b,2cb06a4f-d39c-4d35-b338-b44bc36aaf09,"new set (Reality Fracture promo pack, 2026-10-02)"
+719627,Uldaros Theorix,PPFRA,159,PFRA,159p,3d2db6be-712d-5990-aa3e-4dc8fd556439,affff524-e64d-4d41-8b52-8b0a68ece2dc,"new set (Reality Fracture promo pack, 2026-10-02)"
+719628,Vindictive Triumph,PPFRA,162,PFRA,162p,0a669a44-5520-5347-9cf4-0a6c2f6a1b06,e2a0c0e3-c693-455c-a489-65c712691378,"new set (Reality Fracture promo pack, 2026-10-02)"
+719629,"Karn, Gilded Guardian",PPFRA,272,PFRA,272p,243f0107-cb0d-5b0d-a94d-4bc233baf1ef,b8ff5dfd-894b-42e8-b658-0c65eb04ecf0,"new set (Reality Fracture promo pack, 2026-10-02)"
+719630,"Tam, the Possibility",PPFRA,276,PFRA,276p,02a890a1-a0f7-5984-b6d9-0932f9da7a30,bbb3e4a3-42ff-40b6-9428-1faa4f1b1fdd,"new set (Reality Fracture promo pack, 2026-10-02)"
+719631,"Vraska, Soul of Stone",PPFRA,277,PFRA,277p,c5d680fb-8da8-518f-a1bf-92f54ecd923a,1d504bb1-d8ed-4be5-be36-3f071c2f88bc,"new set (Reality Fracture promo pack, 2026-10-02)"
+719632,"Vraska, the Cutting Glare",PPFRA,278,PFRA,278p,8e0287a4-328d-5691-9a39-56d592841565,a29d33b2-cabf-4623-8729-576a9a588781,"new set (Reality Fracture promo pack, 2026-10-02)"
+719633,"Emrakul, the Exigent Doom",PPFRA,1,PFRA,1p,16cb604c-3150-5e0d-9220-dfc3fcdc75a3,7dc79a36-4b54-4dfb-9ff0-e4265741efa0,"new set (Reality Fracture promo pack, 2026-10-02)"
+719634,"Codie, Ravenous Codex",PPFRA,168,PFRA,168p,2d3d78e9-1dca-5374-ab41-d4b983ab0969,54cea30a-aa05-40d6-9942-4c52964dbb3a,"new set (Reality Fracture promo pack, 2026-10-02)"
+719635,The Echoverse Fulcrum,PPFRA,169,PFRA,169p,58a75c98-2cac-5aa0-b12b-f462590f1d3d,9dc49504-4287-41de-9f0d-37decf47c178,"new set (Reality Fracture promo pack, 2026-10-02)"
+719636,"Karn, Argent Defender",PPFRA,279,PFRA,279p,4678fe54-54c7-5cc5-b8d6-e4ab4d12bd88,7401018a-068b-42ca-a718-fde107492640,"new set (Reality Fracture promo pack, 2026-10-02)"
+719637,Deserted Beach,PPFRA,176,PFRA,176p,b0e2d79a-32ef-5058-bfd3-eb73e771caa9,913ec23f-02b0-4ccb-804a-2d678d8fb024,"new set (Reality Fracture promo pack, 2026-10-02)"
+719638,Hall of Echoes,PPFRA,179,PFRA,179p,4d82de03-c9f5-501f-969a-c52c5562f821,fbcdea19-8087-4315-8573-66c3dfdb6ee0,"new set (Reality Fracture promo pack, 2026-10-02)"
+719639,Haunted Ridge,PPFRA,180,PFRA,180p,4d98a8e5-d7cf-557d-a8b7-7e25c0f7c3c0,e4ef0a0d-7c65-49dd-901f-e1a3a52abe48,"new set (Reality Fracture promo pack, 2026-10-02)"
+719640,Overgrown Farmland,PPFRA,185,PFRA,185p,07a71b9e-655a-5144-b215-404ee286ef92,de1324eb-e748-485c-a2fc-79af95cfd5ca,"new set (Reality Fracture promo pack, 2026-10-02)"
+719641,Rockfall Vale,PPFRA,186,PFRA,186p,66bef41d-69d1-5151-a7af-a27b9b7405be,68ddd864-ab23-419d-b778-c77104b255ef,"new set (Reality Fracture promo pack, 2026-10-02)"
+719642,Roiling Canopy,PPFRA,187,PFRA,187p,4fb56031-2bdd-55a1-90f8-6c42be2b88f8,c5a14023-d67b-44d6-b830-22a9387af599,"new set (Reality Fracture promo pack, 2026-10-02)"
+719643,Shipwreck Marsh,PPFRA,189,PFRA,189p,60cc6b86-1331-5fab-a36f-b6375923ad50,1aea300d-7ac2-4faa-b9fd-d25a892a31e5,"new set (Reality Fracture promo pack, 2026-10-02)"
+719644,Theorist's Sanctum,PPFRA,191,PFRA,191p,21d96bdd-68a2-5b2a-b55b-ff2bfece7ece,9b4a1b5c-1c7e-454e-ace8-e1a6b9b630b9,"new set (Reality Fracture promo pack, 2026-10-02)"
+721368,Approach of the Second Sun (Q06),LIST,1,PLST,Q06-1,ad2e1d3b-0add-501d-a214-0dc4945b3f7c,245def62-e8f4-4db9-9b0a-c50979c41348,printing carries no tcgplayerProductId
+721370,"Marvo, Deep Operative",LIST,7,PLST,MKC-7,0feb6411-d6f6-5254-8bde-c98a7445a4eb,1356512e-6ec1-4d1a-85dc-681e2c776741,printing carries no tcgplayerProductId
+721371,Claim Jumper,LIST,8,PLST,OTJ-8,2161f1d6-72b8-5e08-a00c-9aa5becb5bfd,7cf06ce6-8bc0-4511-974f-859cedb727ec,printing carries no tcgplayerProductId
+721372,Leadership Vacuum,LIST,9,PLST,C19-9,b4fe732c-d483-5ad8-a1e5-409877b772d2,d1869426-3dad-4ffb-8ddb-e018f02d6d68,printing carries no tcgplayerProductId
+721374,Swift Reconfiguration,LIST,10,PLST,NEC-10,23a06d59-8b03-5a25-8ecb-a32a9469ad3f,e0dc555a-b8cd-45f8-b6af-4860c0e37e8c,printing carries no tcgplayerProductId
+721385,Vesuvan Drifter,LIST,10,PLST,MAT-10,7e99246c-2ee6-5400-8d1c-8da08f5fc75f,98593ef6-6aff-406d-9d35-d4e4e4fd7dc2,printing carries no tcgplayerProductId
+721386,Aerial Extortionist,LIST,11,PLST,NCC-11,754f90a6-4476-51ba-8c9d-62bf61817bca,2d270018-fd57-444b-a58d-9bc993ce1005,printing carries no tcgplayerProductId
+721387,"Inniaz, the Gale Force",LIST,12,PLST,JMP-12,e5a96c36-c45b-53ae-b536-68c50eff14df,01aa7fc8-f9be-485c-bc9c-dc4019d1d1a5,printing carries no tcgplayerProductId
+721389,Smuggler's Share,LIST,21,PLST,NCC-21,837fc0e4-def4-59d1-8571-d16551e5bbf8,b835e0c3-7d63-402e-8752-7e55e974b777,printing carries no tcgplayerProductId
+721390,Planeswalker's Mischief,LIST,29,PLST,PLS-29,936c9cc4-4489-5139-94f2-b3aebafbcb77,7d8cd6d0-deb1-45de-a925-88d4bd53db1e,printing carries no tcgplayerProductId
+721392,Jeskai Infiltrator,LIST,36,PLST,FRF-36,597e1da9-886d-52d1-bb71-7080b17dd57d,b92419ef-f1a2-42b0-9f77-85c5572f62c8,printing carries no tcgplayerProductId
+721393,Fractured Identity,LIST,37,PLST,C17-37,7acba392-82bc-533e-b4eb-c86c7e636778,c2fbca4a-c7a9-4faf-bb4e-d28e66042dc3,printing carries no tcgplayerProductId
+721394,Exchange of Words,LIST,45,PLST,UNF-45,1f007c4f-1152-54b2-938e-a4f129295abc,965976b0-2027-4b31-a295-f414381637f2,printing carries no tcgplayerProductId
+721395,Aeon Engine,LIST,52,PLST,C19-52,52132750-00b4-5e6d-9c82-529078698e3e,a9802aee-912f-438c-a91f-cadeae6e9add,printing carries no tcgplayerProductId
+721397,Master of Predicaments,LIST,67,PLST,M15-67,f8ac3874-98da-57af-a8cd-db627f28c2cc,d62ea584-2b80-4a0d-83ba-fb13c34e4924,printing carries no tcgplayerProductId
+721398,Psychic Battle,LIST,68,PLST,INV-68,189baf71-4725-5f26-bff1-c2eb3480484f,b7188655-508f-4803-9fd8-0dba3d226249,printing carries no tcgplayerProductId
+721399,Imprisoned in the Moon,LIST,69,PLST,INR-69,b5f66d06-cef2-525b-b3d7-51b03acb1333,9da0e2e3-e7bb-409a-a58b-293361595ccc,printing carries no tcgplayerProductId
+721401,Ponder (DSC),LIST,73,PLST,DSC-73,ba18c632-d0d1-5ee1-8538-bea8f485a0f6,b1951e0a-893c-4c89-93c7-601b579acb1d,printing carries no tcgplayerProductId
+721403,Extinction Event,LIST,88,PLST,IKO-88,36a5faf8-2556-5713-8be5-c17484103dd0,b11f0049-41c7-4e9a-bd0c-19cae1ed9e78,printing carries no tcgplayerProductId
+721404,Dazzling Sphinx,LIST,93,PLST,OTC-93,e669979f-7741-5ac5-a22c-7c727998f49a,77629b3c-2bd3-4f42-9bf0-086ec3e9dcce,printing carries no tcgplayerProductId
+721405,Rapid Hybridization (CLU),LIST,93,PLST,CLU-93,9abb1048-c69d-5a15-93a7-bcca7347b1ce,1dd85561-28b9-464c-a1b5-81c3a43a4f38,printing carries no tcgplayerProductId
+721406,Brainstorm (MKC),LIST,96,PLST,MKC-96,e15678b9-5cd4-5fc2-974e-8f45db26f6a1,42a87213-2210-418a-9c48-562c80093a96,printing carries no tcgplayerProductId
+721407,Nadir Kraken,LIST,112,PLST,MKC-112,8b1d8b3f-521d-5263-b783-b3f7f358072f,81690a2f-29a7-4476-a245-e6c8a9d19757,printing carries no tcgplayerProductId
+721408,Arcane Signet (BLC),LIST,127,PLST,BLC-127,af42f1c6-5648-5c83-a3b6-84a5f60f13e4,5a34240b-92fd-4e53-89ef-36cb968ed0bd,printing carries no tcgplayerProductId
+721409,Doom Whisperer,LIST,128,PLST,MKC-128,4e5cd30a-636a-5c63-ac0c-8262edfd45d2,b2d2d1eb-628f-49ba-bb61-ce94a0d98fad,printing carries no tcgplayerProductId
+721415,Command Tower (BLC),LIST,130,PLST,BLC-130,63b03fab-b421-50d3-a095-12e71e3064af,0f4b203f-7df6-47e2-aa52-3a802ab0fb3a,printing carries no tcgplayerProductId
+721416,Exotic Orchard,LIST,131,PLST,BLC-131,2f4545f8-45eb-5955-bc14-656d884e36c7,34140807-3029-46ed-b008-10b0e5c7b9dd,printing carries no tcgplayerProductId
+721417,"Toxrill, the Corrosive",LIST,132,PLST,VOW-132,f492c90c-8f1d-5033-963a-b63179a10b5d,d8f8567a-7fb3-43f5-88c8-f403cc85fc25,printing carries no tcgplayerProductId
+721418,Loran of the Third Path,LIST,143,PLST,BLC-143,f9ef2af6-2368-519b-b205-31dcc2471362,10dc06d8-02bf-4227-b6c3-a2bda8df3878,printing carries no tcgplayerProductId
+721420,Profane Transfusion,LIST,145,PLST,CMR-145,5ef7d9fb-2aae-53f0-a3ab-a80f886d00ed,67d5197d-031d-4b6b-8aa2-be34d6ca2d9c,printing carries no tcgplayerProductId
+721421,Promise of Loyalty,LIST,148,PLST,BLC-148,658a123e-0321-54db-bd2a-9bf2c3ce346b,66ee6102-2490-4469-8237-ac58bf0ede03,printing carries no tcgplayerProductId
+721422,Skyclave Apparition,LIST,154,PLST,BLC-154,b29607f7-1842-5384-ba8b-3bb88e0feddf,5865cede-e19e-4132-8060-862b00c1052a,printing carries no tcgplayerProductId
+721423,Time Stop,LIST,166,PLST,FDN-166,8641c228-b43e-549f-a5cd-61b1fbf6b6a6,7691542e-c92d-4e2c-b3c7-cb340ce6c2aa,printing carries no tcgplayerProductId
+721424,Enigma Sphinx,LIST,178,PLST,C18-178,2a63637e-30ba-5f12-894a-eee1c59f2229,835e569b-93ef-40a8-89fe-6b40c8adb866,printing carries no tcgplayerProductId
+721425,Space Beleren,LIST,178,PLST,UNF-178,c9fb0a7d-70a1-5fc8-8008-d46f92c5d77c,4ddaa8d0-e266-4a9f-a649-0ccc03d4a346,printing carries no tcgplayerProductId
+721426,Ethersworn Sphinx,LIST,195,PLST,MH2-195,49b16a55-2fef-511d-9ca2-934713b7c813,c05ba178-e1dd-4fed-a8f8-44f52902d57b,printing carries no tcgplayerProductId
+721427,"Breena, the Demagogue",LIST,217,PLST,OTC-217,2ef2219b-f70f-554b-aa50-e6c9c3a3f9c9,0cde880b-ecd7-4f1c-a851-c52304b68e85,printing carries no tcgplayerProductId
+721428,Contaminated Landscape,LIST,218,PLST,MH3-218,de6f56cd-7451-5d61-b171-b270c224c387,5f7f2661-b37e-4588-bb48-89f0fbd0ed69,printing carries no tcgplayerProductId
+721429,Chaos Wand,LIST,228,PLST,M19-228,c905980d-3531-57fa-8927-20ccdc947daf,2a9ae558-e6cd-4cf6-b204-8ff6f6914d0a,printing carries no tcgplayerProductId
+721430,Adarkar Wastes (DMU),LIST,243,PLST,DMU-243,df026d7b-379a-558c-a1b8-d39ef37a8ace,7b06c8a8-6e6d-40a2-b843-e3d6aac3f399,printing carries no tcgplayerProductId
+721431,Thief of Sanity,LIST,243,PLST,OTC-243,18e08eb6-8aa7-5400-b598-8e960d1731e6,7709fa8a-82cd-4ffe-a033-731c550c694f,printing carries no tcgplayerProductId
+721432,Caves of Koilos,LIST,244,PLST,DMU-244,ded393d6-ce2d-56e0-ba53-361dafcc7e8b,04936a6a-d032-411e-a18f-ee9ef2293a29,printing carries no tcgplayerProductId
+721433,Commander's Sphere (DSC),LIST,244,PLST,DSC-244,2405b709-b470-5553-83fb-fcc8c4483bdb,9d6fa4ca-8e5c-4f24-8287-88e825ebaceb,printing carries no tcgplayerProductId
+721434,Silent Clearing,LIST,246,PLST,MH1-246,0c91c77c-1751-5d30-b7a0-9c3a93b60f40,ebe3272f-93ad-4042-b782-3d37eac37266,printing carries no tcgplayerProductId
+721435,Fabled Passage (BLB),LIST,252,PLST,BLB-252,fbf01fee-3eed-5189-8886-d81fc53b268e,84d63b9c-d820-4903-a892-16be1141e267,printing carries no tcgplayerProductId
+721436,Arcane Sanctum (DSC),LIST,259,PLST,DSC-259,7b714e38-185f-5717-b0fc-914895418d76,af8c6d4d-8db6-4be6-a496-0743b3530383,printing carries no tcgplayerProductId
+721450,Underground River,LIST,267,PLST,BRO-267,19ac52e9-2003-5c33-9be3-329cac241a40,904f3dc9-8935-4982-be62-6d5d5dd79b97,printing carries no tcgplayerProductId
+721451,Venser's Journal,LIST,273,PLST,C21-273,d6072363-012b-546e-bcf0-4e7a4d5b6e2d,94eceb0c-8c59-45b7-9caa-6f6027733e73,printing carries no tcgplayerProductId
+721452,Command Beacon (OTC),LIST,279,PLST,OTC-279,52e12993-194a-56e9-87ca-95bfb4086874,f0ccfbe0-f0bc-4f1e-bab7-a1fc0e6dcf82,printing carries no tcgplayerProductId
+721453,Prairie Stream,LIST,281,PLST,MKC-281,906af1de-95b2-5cc6-ada7-aaf9a23a8d0c,5158b6ab-15c2-4abb-93ce-e07d7ca74d4b,printing carries no tcgplayerProductId
+721454,Coalition Relic (M3C),LIST,286,PLST,M3C-286,5c742312-e49a-535a-854a-d75460d758e0,3d1b788e-c982-42f8-9076-20fccb820228,printing carries no tcgplayerProductId
+721455,Myriad Landscape (DSC),LIST,289,PLST,DSC-289,a1727b83-a910-5f10-ba9d-204219cffbf7,bafabaa6-7a36-4cb3-81e5-c7bfa87c61e2,printing carries no tcgplayerProductId
+721456,Drowned Catacomb,LIST,290,PLST,OTC-290,9e98ff2f-7d61-5484-accd-d2ed1961e879,af99bfed-6e42-41b8-b57c-f15c2e861d57,printing carries no tcgplayerProductId
+721457,Reliquary Tower (DSC),LIST,295,PLST,DSC-295,0158c3f8-167c-5841-b7d7-deacf2113109,ed0ac581-ec60-42c6-b802-fc4729d50774,printing carries no tcgplayerProductId
+721458,Mirage Mirror,LIST,300,PLST,M3C-300,bfc2fcc3-7ff2-55c0-abd0-58a10c220f45,fc57bd2a-785c-4025-b713-f07c204c68c0,printing carries no tcgplayerProductId
+721459,Isolated Chapel,LIST,301,PLST,OTC-301,99cf9dda-6a88-5882-9d92-d0ce18c99da5,fe5c382c-56a0-4606-9030-3f66e186befd,printing carries no tcgplayerProductId
+721460,Glacial Fortress,LIST,307,PLST,BLC-307,ccd3bea1-22e9-5647-9b60-969ce42decd5,ff07df55-dadf-45ac-bd21-41aa58909c22,printing carries no tcgplayerProductId
+721461,Temple of Deceit,LIST,307,PLST,DSC-307,d19b454f-b134-5a79-a7ea-1e38249d1c6b,646a980c-9226-412a-ba58-c2b52a721c99,printing carries no tcgplayerProductId
+721462,Temple of Enlightenment,LIST,308,PLST,DSC-308,c9a6334b-2a74-5566-bfe4-b738896306dc,6fc87136-b602-4b96-830e-3262998959f0,printing carries no tcgplayerProductId
+721463,Temple of Silence,LIST,312,PLST,DSC-312,5ce72954-6260-53c8-9bbc-ef035261d9db,f87aedfe-b5b6-4f97-b58d-da0144443e28,printing carries no tcgplayerProductId
+721464,Talisman of Progress,LIST,313,PLST,M3C-313,a40f571c-d613-51fb-accb-a2569ba6968e,45e6f929-be9f-4b24-af3b-fae185693a4d,printing carries no tcgplayerProductId
+721465,Wayfarer's Bauble (M3C),LIST,315,PLST,M3C-315,f8970a7c-264d-522c-ba9e-dd8fe05e4ea5,a0eac775-5652-406e-9a06-8d20d693098c,printing carries no tcgplayerProductId
+721466,Path of Ancestry (BLC),LIST,322,PLST,BLC-322,748a5092-b06e-59b9-9a03-564e04282c9a,48e56000-5f03-431a-bc1f-7359aaf439c1,printing carries no tcgplayerProductId
+721477,Sunken Hollow,LIST,325,PLST,OTC-325,b3e393c8-308d-5069-a737-605e8c3d5503,0fb7d469-d01a-4633-b06e-70050a5448bc,printing carries no tcgplayerProductId
+721478,Evolving Wilds (LCC),LIST,328,PLST,LCC-328,9cc9ea1e-c1fd-5bc2-8205-119eed966954,513a97a3-dfdd-4e32-9c4c-3d174d797963,printing carries no tcgplayerProductId
+721479,Terramorphic Expanse (BLC),LIST,345,PLST,BLC-345,515c7530-07a3-5fc3-9c37-fe1b97e965ba,28c2c62c-3767-42b1-bdb7-e8769fe6d543,printing carries no tcgplayerProductId
+721480,Mystic Gate,LIST,359,PLST,M3C-359,bbf0955e-60e5-59c3-ae42-32f1858c57d6,aeede3be-9191-4f74-81d8-f487b5658315,printing carries no tcgplayerProductId
+721481,Skyclave Relic,LIST,380,PLST,MOC-380,ed184b24-7150-5e31-ae94-8a5d46c0ee05,e3160e30-2e25-4ceb-9224-5ddca7342f0d,printing carries no tcgplayerProductId
+721482,"Yavimaya, Cradle of Growth",LIST,409,PLST,M3C-409,c3dea965-e5b5-5d37-ba5f-4ff33b0b7ba2,ef59fa4b-a116-431c-a946-31007f0f034d,printing carries no tcgplayerProductId
+721483,Aboleth Spawn,LIST,662,PLST,CLB-662,9a649be3-f1e3-5da5-9d7c-bd08520116b1,ada4e3fe-366a-42a8-b534-4c8d0d631c50,printing carries no tcgplayerProductId
+722350,Ancient Cornucopia,PPFRA,16,PBIG,16p,a4e0c91a-55ad-5df7-91dc-c2e229b76923,42dd82f0-fc54-4f4e-9278-fa3c02bd27a9,"new set (Reality Fracture promo pack, 2026-10-02)"
+723259,Collector's Cage,PPFRA,1,PBIG,1p,02eb3362-0839-5c44-ae36-a635e18391a5,7aea5c46-0416-4187-8c29-1a1287b45c86,"new set (Reality Fracture promo pack, 2026-10-02)"
+723316,Transmutation Font,PPFRA,28,PBIG,28p,4da6458b-9ff1-5bd5-9f10-c2c540d68eb6,ea6d528b-4d2b-40ed-b15f-04f670d56ab7,"new set (Reality Fracture promo pack, 2026-10-02)"

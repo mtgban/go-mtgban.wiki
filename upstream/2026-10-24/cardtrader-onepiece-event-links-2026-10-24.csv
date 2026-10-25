@@ -1,0 +1,8 @@
+blueprint_id,cardmarket_id,blueprint_name,blueprint_version,field,current,proposed,evidence
+403153,904362,Monkey.D.Luffy,Treasure Cup | May 2026 Top 64,tcg_player_id,0,721297,TCGplayer 721297 'Monkey.D.Luffy (Treasure Cup August 2026)' OP15-092 is the only Treasure Cup printing of the card; datastore op15-092_721297_foil
+403153,904362,Monkey.D.Luffy,Treasure Cup | May 2026 Top 64,version,May 2026,August 2026,TCGplayer names the event August 2026; the May 2026 Treasure Cup cards are OP14-031/OP13-108/OP15-060 (692133-692135)
+403155,901276,Boa Hancock,Treasure Cup | May 2026 Top 8,tcg_player_id,0,721093,TCGplayer 721093 'Boa Hancock (Treasure Cup August 2026)' OP16-032; OP16 released 2026-06-12 so a May 2026 event cannot have handed it out
+403154,904374,Roronoa Zoro,Treasure Cup | May 2026 Top 32,tcg_player_id,0,721296,TCGplayer 721296 'Roronoa Zoro (Treasure Cup August 2026)' OP15-113
+403152,901282,Monkey.D.Luffy,Championship 26-27 | Regionals Season 2,tcg_player_id,0,710742,TCGplayer 710742 'Monkey.D.Luffy (OP15-119)' in One Piece Promotion Cards sits between 710740 (Nami CS26-27 Regionals Season 2 Top 64) and 710741 (Nico Robin CS26-27 Regionals Season 2 Top 16); only OP-PR printing of OP15-119
+413234,912173,Monkey.D.Luffy,Championship 25-26,collector_number,OP13-002,OP11-040,Cardmarket product 'Monkey.D.Luffy (OP11-040) (V.1)'; OP13-002 is Portgas.D.Ace (blueprint 413233)
+406347,902483,Monkey.D.Luffy,OP-17 Release Event,collector_number,P-110,P-161,Cardmarket product 'Monkey.D.Luffy (P-161)'

@@ -1,0 +1,6 @@
+game,cardtrader_blueprint,shelf,name,set_code,number,rarity,cardmarket_id,current_value,correct_value,evidence
+yugioh,66677,GX Card Almanac,Blizzard Dragon,YDB1,YDB1-EN001,Super Rare,102225,no row,"mint YDB1-EN001 (konami 61802346, European English, Limited)",YGOPRODeck card_sets YDB1 'Yu-Gi-Oh! GX Card Almanac promotional cards' tcg_date 2007-11-30; Yugipedia eu_sets
+yugioh,66679,GX Card Almanac,Metal Shooter,YDB1,YDB1-EN002,Super Rare,104545,no row,"mint YDB1-EN002 (konami 7200041, European English, Limited)",YGOPRODeck card_sets YDB1; Yugipedia eu_sets
+yugioh,66678,GX Card Almanac,Des Mosquito,YDB1,YDB1-EN003,Super Rare,102920,no row,"mint YDB1-EN003 (konami 33695750, European English, Limited)",YGOPRODeck card_sets YDB1; Yugipedia eu_sets
+yugioh,169259,World Championship Celebration Promos,Blue-Eyes White Dragon,WCJPP,2015-JPP01,Millennium Rare,502865,no row,"mint WCJPP 2015-JPP01 (Asian English, Limited)","Yugipedia ae_sets '2015-JPP01', World Championship 2015 attendance cards; neither TCGplayer nor YGOPRODeck carries it; hand-authored from cm 502865"
+yugioh,169260,World Championship Celebration Promos,Dark Magician,WCJPP,2015-JPP02,Millennium Rare,502870,no row,"mint WCJPP 2015-JPP02 (Asian English, Limited)",Yugipedia ae_sets '2015-JPP02'; hand-authored from cm 502870; a name-only walk collapses it onto the 2018 row

@@ -1,0 +1,7 @@
+game,cardtrader_blueprint,shelf,name,cardtrader_version,cardtrader_number,cardmarket_id,problem,want
+onepiece,310610,Premium Booster -The Best-,Kouzuki Momonosuke,Reprint,OP01-041,799198,"PRB-01 carries OP01-041 only as jollyrogerfoil/alternateart/fullart; Cardmarket V.1 (799198) is the plain reprint, no TCGplayer row",mint PRB-01 OP01-041 reprint from cardmarket 799198 (as op01-041_mkm768157_foil was)
+onepiece,294212,Magazine Promos,DON!!,Garp and Luffy | Saikyo Jump Promo,,858758,OP-PR DON [anniversarytournament 2nd] (tcg 600706) carries no cardmarketId,add cardmarketId 858758 to don_600706
+onepiece,358981,Extra Booster: One Piece Heroines Edition,DON!!,,EB-03,864647,EB03 DON [heroinesspecialset] (tcg 710745) carries no cardmarketId; 864648 is its V.2,add cardmarketId 864647 (V.1) / 864648 (V.2) to don_710745 / don_710746_foil
+riftbound,400778,Riftbound x T1 2025 Worlds Champion Collection,"Xin Zhao, Vigilant",Showcase,002,904072,"T12025 rows carry no cardmarketId; Cardmarket S00N = T1S00N, S00N* = T1S00N serial numbered",add cardmarketIds 904070-904080 to the T12025 rows
+riftbound,417944,Radiance,"Jarvan IV, Exemplar of Demacia",Showcase | Signed,176s,917619,"TCGplayer 724641 says 179*/167, same number as Aphelios Heartsteel Signature 724664; Jarvan is 176*",number 176* on rad-724641_foil
+yugioh,66677,GX Card Almanac,Blizzard Dragon,Super Rare,001,102225,"no row for the GX Card Almanac promos (Blizzard Dragon, Metal Shooter, Des Mosquito)",mint from cardmarket 102225 / 104545 / 102920

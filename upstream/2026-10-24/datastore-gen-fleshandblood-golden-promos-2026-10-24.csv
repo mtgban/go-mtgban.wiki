@@ -1,0 +1,4 @@
+game,cardtrader_blueprint,name,set_code,number,datastore_id,current_value,correct_value,evidence
+fleshandblood,373050,Pouncing Paws,PR,FAB367,fab367,"Normal, no TCGplayer id",Cold Foil + promoTypes [golden],"Card Trader blueprint 373050 version 'Golden Cold Foil' number FAB367, one listing at 1202.38 USD; sibling golden promos FAB072 and FAB184 are filed Cold Foil + golden with TCGplayer ids"
+fleshandblood,360530,Bunker Beard,PR,FAB369,fab369,"Normal, no TCGplayer id",Cold Foil + promoTypes [golden],"Card Trader blueprint 360530 version 'Golden Cold Foil' number FAB369, one listing at 76.68 USD; same shape as FAB072/FAB184"
+fleshandblood,385503,Two-Faced,PR,FAB414,fab414,"Normal, no TCGplayer id",Cold Foil + promoTypes [golden],"Card Trader blueprint 385503 version 'Golden Cold Foil' number FAB414, one listing at 759.84 USD; same shape as FAB072/FAB184"

@@ -1,0 +1,5 @@
+source,vendor_id,vendor_wording,set,number,name,datastore_finishes,vendor_finish,evidence
+cardkingdom,PLG21-001-JP,Orb of Dragonkind | 001 - Love Your LGS 2021 - Japanese | is_foil=false,PLG21,J1,Orb of Dragonkind,foil,nonfoil,CK scryfall 2c0edd02 names J1; ABU lists the same card nonfoil (card_number J1); no foil SKU at either store
+cardkingdom,PLG21-002-JP,Orb of Dragonkind | 002 - Love Your LGS 2021 - Japanese | is_foil=false,PLG21,J2,Orb of Dragonkind,foil,nonfoil,CK scryfall bc9c39d1; ABU nonfoil J2
+cardkingdom,PLG21-003-JP,Orb of Dragonkind | 003 - Love Your LGS 2021 - Japanese | is_foil=false,PLG21,J3,Orb of Dragonkind,foil,nonfoil,CK scryfall 4a5ae275; ABU nonfoil J3
+cardkingdom,PW26-0022,Tragic Trajectory | Standard Showdown Non-Foil,PW26,22,Tragic Trajectory,foil,nonfoil,CK sells PW26-0022 nonfoil (8 copies) and FPW26-0022 foil; every other PW26 Standard Showdown card has both finishes in the datastore; the nonfoil lands on the foil uuid and raises a duplicate-entry line

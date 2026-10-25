@@ -1,0 +1,22 @@
+game,cardtrader_blueprint,shelf,name,cardtrader_version,cardtrader_number,field,cardtrader_value,correct_value,evidence
+riftbound,400777,Riftbound x T1 2025 Worlds Champion Collection,"Ambessa, The Wolf",Showcase,001,tcg_player_id,0,716012,Cardmarket 904070 S001 = TCGplayer T1S001
+riftbound,400778,Riftbound x T1 2025 Worlds Champion Collection,"Xin Zhao, Vigilant",Showcase,002,tcg_player_id,0,716016,Cardmarket 904072 S002 = TCGplayer T1S002
+riftbound,400779,Riftbound x T1 2025 Worlds Champion Collection,"Galio, Indefatigable",Showcase,003,tcg_player_id,0,716021,Cardmarket 904074 S003
+riftbound,400780,Riftbound x T1 2025 Worlds Champion Collection,"Miss Fortune, Buccaneer",Showcase,004,tcg_player_id,0,716026,Cardmarket 904076 S004
+riftbound,400781,Riftbound x T1 2025 Worlds Champion Collection,"Seraphine, Not Alone",Showcase,005,tcg_player_id,0,716035,Cardmarket 904078 S005
+riftbound,400782,Riftbound x T1 2025 Worlds Champion Collection,"Ambessa, The Wolf",Showcase | Signed Serialized,001s,tcg_player_id,0,716013,Cardmarket 904071 S001* = Serial Numbered
+riftbound,400783,Riftbound x T1 2025 Worlds Champion Collection,"Xin Zhao, Vigilant",Showcase | Signed Serialized,002s,tcg_player_id,0,716018,Cardmarket 904073 S002*
+riftbound,400784,Riftbound x T1 2025 Worlds Champion Collection,"Galio, Indefatigable",Showcase | Signed Serialized,003s,tcg_player_id,0,716022,Cardmarket 904075 S003*
+riftbound,400785,Riftbound x T1 2025 Worlds Champion Collection,"Miss Fortune, Buccaneer",Showcase | Signed Serialized,004s,tcg_player_id,0,716028,Cardmarket 904077 S004*
+riftbound,400786,Riftbound x T1 2025 Worlds Champion Collection,"Seraphine, Not Alone",Showcase | Signed Serialized,005s,tcg_player_id,0,716036,Cardmarket 904080 S005*
+riftbound,400787,Riftbound x T1 2025 Worlds Champion Collection,"Ambessa, The Wolf",Alternate Art,001a,tcg_player_id,0,716010,TCGplayer T1A001 Player Bundle (alternate art)
+riftbound,400788,Riftbound x T1 2025 Worlds Champion Collection,"Xin Zhao, Vigilant",Alternate Art,002a,tcg_player_id,0,716015,TCGplayer T1A002 Player Bundle (alternate art)
+riftbound,400789,Riftbound x T1 2025 Worlds Champion Collection,"Galio, Indefatigable",Alternate Art,003a,tcg_player_id,0,716020,TCGplayer T1A003
+riftbound,400790,Riftbound x T1 2025 Worlds Champion Collection,"Miss Fortune, Buccaneer",Alternate Art,004a,tcg_player_id,0,716024,TCGplayer T1A004
+riftbound,400791,Riftbound x T1 2025 Worlds Champion Collection,"Seraphine, Not Alone",Alternate Art,005a,tcg_player_id,0,716034,TCGplayer T1A005
+riftbound,406631,Championship Promo,"Jayce, Brilliant Inventor",Vendetta Regional Qualifier | Participation Promo,068a,card_market_ids,903066,(none),Cardmarket 903066 is Vendetta V.1 Epic 068 - the set card - not this promo
+riftbound,406632,Championship Promo,"Jayce, Brilliant Inventor",Vendetta Regional Qualifier | Top 128,068a,card_market_ids,903067,(none),Cardmarket 903067 is Vendetta V.2 Showcase 068a - the set card - not this promo
+onepiece,294212,Magazine Promos,DON!!,Garp and Luffy | Saikyo Jump Promo,,tcg_player_id,0,600706,"Cardmarket 858758 Don!! (Garp and Luffy / 2nd Anniversary Tournament) = TCGplayer DON!! Card (2nd Anniversary Tournament), image checked"
+onepiece,358981,Extra Booster: One Piece Heroines Edition,DON!!,,EB-03,tcg_player_id,0,710745,"Cardmarket 864647 Don!! (Heroines EB03) (V.1) = TCGplayer DON!! Card (Heroines Special Set), image checked"
+fleshandblood,296240,Armory Deck: Azalea,Sharp Shooters,,AAZ007,collector_number,AAZ007,AAZ006,tcg 561378 and the name are AAZ006; AAZ007 is Flight Path
+pokemon,(shelf),Stellar Miracle,(all),,/102,expansion,English shelf,Japanese,"tcg ids (567856..567980) are TCGplayer Pokemon Japan SV7: Stellar Miracle; 3,457 listings already marked non-English"

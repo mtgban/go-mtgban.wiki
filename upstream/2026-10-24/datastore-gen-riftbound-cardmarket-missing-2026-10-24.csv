@@ -1,0 +1,84 @@
+cardmarket_id,cardmarket_shelf,cardmarket_name,cardmarket_number,cardmarket_rarity,matcher_error,category,cardtrader_blueprint,cardtrader_version,tcgplayer_id,want
+916878,Origins,"Ahri, Nine-Tailed Fox (V.4 - Showcase)",303a,Showcase,unknown variant,card-row-absent,,,,a promo row for this printing (no TCGplayer product exists)
+855694,Origins: Promos,Buff,,Common,missing necessary variant,token-row-absent,,,,a token row for this Origins promo Buff (no number on Cardmarket)
+866421,Origins: Promos,Altar to Unity,275a,Showcase,unknown variant,card-row-absent,367440,Alternate Art,0,a promo row for this printing (no TCGplayer product exists)
+867775,Origins: Promos,Recruit,271a,Common,unknown card name,token-name-differs,,,,"datastore names it ""Recruit (DE)"" at OGN 271; 271a alt art absent"
+900480,Origins: Promos,"Jinx, Demolitionist",080,Rare,unknown card name,card-row-absent,404412,2026 Fan Festa Promo,0,a promo row for this printing (no TCGplayer product exists)
+900504,Origins: Promos,"Yasuo, Remorseful",076a,Showcase,unknown variant,card-row-absent,,,,a promo row for this printing (no TCGplayer product exists)
+866999,Spiritforged,Mech,T01,Common,unknown card name,token-row-absent,,,,a token row at this number
+873230,Spiritforged: Promos,"Irelia, Blade Dancer",195a,Showcase,unknown variant,card-row-absent,374738,Showcase | Lunar Revel 2026,0,a promo row for this printing (no TCGplayer product exists)
+874096,Spiritforged: Promos,Blade of the Ruined King (V.2 - Epic),178b,Epic,unknown variant,card-row-absent,374953,Top 8,0,a promo row for this printing (no TCGplayer product exists)
+874097,Spiritforged: Promos,Blade of the Ruined King (V.1 - Epic),178a,Epic,unknown variant,card-row-absent,374954,Champion Prize,0,a promo row for this printing (no TCGplayer product exists)
+891137,Spiritforged: Promos,"Rengar, Pouncing",025a,Showcase,unknown card name,card-row-absent,408693,Nexus Night Promo,0,a promo row for this printing (no TCGplayer product exists)
+891138,Spiritforged: Promos,Gold,T03a,Common,unknown variant,token-row-absent,,,,a token row at this number
+914323,Spiritforged: Promos,"Ezreal, Dashing (V.1 - Showcase)",082a,Showcase,unknown variant,card-row-absent,416037,Top 64,0,a promo row for this printing (no TCGplayer product exists)
+914324,Spiritforged: Promos,"Ezreal, Dashing (V.2 - Showcase)",082b,Showcase,unknown card name,card-row-absent,416038,Top 8,0,a promo row for this printing (no TCGplayer product exists)
+914325,Spiritforged: Promos,"Ezreal, Dashing (V.3 - Showcase)",082b,Showcase,unknown card name,card-row-absent,377545,Top 4,0,a promo row for this printing (no TCGplayer product exists)
+914326,Spiritforged: Promos,"Ezreal, Dashing (V.4 - Showcase)",082b,Showcase,unknown card name,card-row-absent,377544,Champion Prize,0,a promo row for this printing (no TCGplayer product exists)
+888482,Unleashed: Promos,Brush // Bird,T02 / T03,Common,unknown card name,token-row-absent,,,,a token row at this number
+890067,Unleashed: Promos,"Poppy, Defender of the Meek (V.3 - Showcase)",178b,Showcase,unknown variant,card-row-absent,394807,Summoner Skirmish | Champion,0,a promo row for this printing (no TCGplayer product exists)
+891913,Unleashed: Promos,Lillia Fae Fawn (V.1 - Showcase),082b,Showcase,unknown card name,card-row-absent,408923,Champion Prize,0,a promo row for this printing (no TCGplayer product exists)
+916668,Unleashed: Promos,Lillia Fae Fawn (V.2 - Showcase),082b,Showcase,unknown card name,card-row-absent,,,,a promo row for this printing (no TCGplayer product exists)
+916669,Unleashed: Promos,Lillia Fae Fawn (V.3 - Showcase),082a,Showcase,unknown card name,card-row-absent,,,,a promo row for this printing (no TCGplayer product exists)
+916670,Unleashed: Promos,Lillia Fae Fawn (V.4 - Showcase),082a,Showcase,unknown card name,card-row-absent,,,,a promo row for this printing (no TCGplayer product exists)
+898150,Vendetta,Empowered,T01,Common,unknown card name,token-row-absent,,,,a token row at this number
+898151,Vendetta,Recruit,T04,Common,unknown card name,token-row-absent,,,,a token row at this number
+898153,Vendetta,Tentacle,T06,Common,unknown card name,token-row-absent,,,,a token row at this number
+898160,Vendetta: Promos,Shadow Clone // Tentacle,T05 / 06,Common,unknown variant,token-row-absent,,,,a token row at this number
+903067,Vendetta: Promos,"Jayce, Brilliant Inventor (V.2 - Showcase)",068a,Showcase,unknown variant,card-row-absent,406632,Vendetta Regional Qualifier | Top 128,0,a promo row for this printing (no TCGplayer product exists)
+914327,Vendetta: Promos,"Akali, Silent",038,Rare,unknown variant,card-row-absent,409206,1st Anniversary Promo,0,a promo row for this printing (no TCGplayer product exists)
+916943,Vendetta: Promos,"Kennen, Heart of the Tempest",155a,Showcase,unknown variant,foreign-exclusive,,,,"none: Chinese-only print, marked foreign in #1288"
+917119,Vendetta: Promos,Fury Rune (V.2 - Common),R01,Common,unknown variant,card-row-absent,417610,VEN | R01,0,a promo row for this printing (no TCGplayer product exists)
+917120,Vendetta: Promos,Calm Rune (V.2 - Common),R02,Common,unknown variant,card-row-absent,417611,VEN | R02,0,a promo row for this printing (no TCGplayer product exists)
+917123,Vendetta: Promos,Mind Rune (V.2 - Common),R03,Common,unknown variant,card-row-absent,417612,VEN | R03,0,a promo row for this printing (no TCGplayer product exists)
+917140,Vendetta: Promos,Body Rune (V.2 - Common),R04,Common,unknown variant,card-row-absent,417613,VEN | R04,0,a promo row for this printing (no TCGplayer product exists)
+917141,Vendetta: Promos,Chaos Rune (V.2 - Common),R05,Common,unknown variant,card-row-absent,417614,VEN | R05,0,a promo row for this printing (no TCGplayer product exists)
+917151,Vendetta: Promos,Order Rune (V.2 - Common),R06,Common,unknown variant,card-row-absent,417615,VEN | R06,0,a promo row for this printing (no TCGplayer product exists)
+917165,Vendetta: Promos,"Akali, Rogue Assassin",139a,Showcase,unknown variant,card-row-absent,,,,a Vendetta promo showcase row 139a (only OPP 139 metal exists)
+917491,Radiance,Bomb,T02,Common,unknown card name,token-row-absent,,,,a token row at this number
+917492,Radiance,Mech,T06,Common,unknown card name,token-row-absent,,,,a token row at this number
+917605,Radiance,"Seraphine, Starry-Eyed Songstress (V.4 - Showcase)",174a,Showcase,unknown variant,foreign-exclusive,,,,"none: Chinese-only print, marked foreign in #1288"
+917606,Radiance,"Seraphine, Starry-Eyed Songstress (V.5 - Signed Showcase)",174a*,Signed Showcase,unknown variant,foreign-exclusive,,,,"none: Chinese-only print, marked foreign in #1288"
+917614,Radiance,Bird,T01,Common,unknown variant,token-row-absent,,,,a token row at this number
+917615,Radiance,Empowered,T04,Common,unknown card name,token-row-absent,,,,a token row at this number
+917616,Radiance,Buff,T03,Common,unknown variant,token-row-absent,,,,a token row at this number
+917617,Radiance,Recruit,T07,Common,unknown card name,token-row-absent,,,,a token row at this number
+917619,Radiance,"Jarvan IV, Exemplar of Demacia (V.3 - Signed Showcase)",176*,Signed Showcase,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+900392,Secret Garden Bundle,Bird // Gold,T01 / T05,Common,unknown variant,token-row-absent,,,,a token row at this number
+900393,Secret Garden Bundle,Bird // Sprite,T02 / T07,Common,unknown card name,token-row-absent,,,,a token row at this number
+900394,Secret Garden Bundle,Brush // Bird,T03 / T01,Common,unknown card name,token-row-absent,,,,a token row at this number
+900395,Secret Garden Bundle,Brush // Gold,T04 / T06,Common,unknown card name,token-row-absent,,,,a token row at this number
+900396,Secret Garden Bundle,Sprite // Bird,T08 / T02,Common,unknown card name,token-row-absent,,,,a token row at this number
+917402,Radiance: Promos,"Ahri, Confident (V.1 - Rare)",038,Rare,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917403,Radiance: Promos,"Ahri, Confident (V.2 - Rare)",038,Rare,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917404,Radiance: Promos,"Akali, Brash (V.1 - Rare)",015,Rare,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917405,Radiance: Promos,"Akali, Brash (V.2 - Rare)",015,Rare,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917406,Radiance: Promos,"Graves, Blasting Through",085,Rare,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917407,Radiance: Promos,"Lulu, Whimsical (V.2 - Rare)",110,Rare,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917607,Radiance: Promos,"Lulu, Whimsical (V.1 - Showcase)",110a,Showcase,unknown card name,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917623,Radiance: Promos,Banner of Conquest,002,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917624,Radiance: Promos,War Scout,008,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917625,Radiance: Promos,Shimmering Swimmer,014,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917626,Radiance: Promos,Firebrand Raider,019,Rare,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917627,Radiance: Promos,Iridescent Avian,027,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917628,Radiance: Promos,Life from Stone,029,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917629,Radiance: Promos,Watchful Curator,037,Uncommon,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917630,Radiance: Promos,Hush,041,Rare,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917631,Radiance: Promos,High Note,048,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917632,Radiance: Promos,Trinket Peddler,054,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917633,Radiance: Promos,Clanging Sentry,0545,Uncommon,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917634,Radiance: Promos,Spirit of the Forge,066,Rare,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917635,Radiance: Promos,Hold 'Em,070,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917636,Radiance: Promos,Sneaky Zeebles,076,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917637,Radiance: Promos,Stalwart Goatherd,083,Uncommon,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917638,Radiance: Promos,Portable Portal,087,Rare,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917639,Radiance: Promos,Explosimian,094,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917640,Radiance: Promos,Satchel Charge,096,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917641,Radiance: Promos,Reckless Innovator,105,Uncommon,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917642,Radiance: Promos,Bedeviling Stranger,107,Rare,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917643,Radiance: Promos,Hunting Dog,119,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917644,Radiance: Promos,Party Crasher,122,Common,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917645,Radiance: Promos,Rousing Display,127,Uncommon,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917646,Radiance: Promos,Battlefield Armorer,130,Rare,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917811,Radiance: Promos,"Orianna, Exquisite",042a,Showcase,unknown variant,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build
+917812,Radiance: Promos,"Ekko, Revolutionary",021b,Showcase,unknown card name,new-set-partial,,,,Radiance released 2026-10-23: the row (or its foil) is not published yet; recheck after the next build

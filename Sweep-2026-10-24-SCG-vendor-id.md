@@ -1,4 +1,6 @@
-# 2026-10-24 sweep: Star City Games reads its vendor id for Magic only
+# 2026-10-24 sweep: Star City Games reads the vendor id in the product's finish
+
+_#1284 was reworked after review: the vendor id stays first for every game, read with MatchIDFinish in the product's finish and taken when its printing carries the sku's number. The per-listing moves below are unchanged by the rework except Fractal Creation OMN2-040 Cold Foil, which now lands on the Extended Art Marvel cold foil (omn040_696803_coldfoil) its id names._
 
 _Evidence for [mtgban/go-mtgban#1284](https://github.com/mtgban/go-mtgban/pull/1284), measured in the 2026-10-24 sweep._
 
