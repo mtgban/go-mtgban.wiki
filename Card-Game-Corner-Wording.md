@@ -2,6 +2,8 @@
 
 _Evidence for [mtgban/go-mtgban#1303](https://github.com/mtgban/go-mtgban/pull/1303), measured in the 2026-10-24 sweep._
 
+_Corrected 2026-10-25: #1303 was rebased over #1305, which pinned old Yu-Gi-Oh ENG shelves for US copies only. The resolution pins every copy: Yu-Gi-Oh replay 13,663 landed / 86 refused (13,644 / 106 with the US-only pin), and 13 US Spell Ruler / Magic Ruler copies move from the 25th Anniversary SRL reprint to MRL. Other games are unchanged._
+
 
 Master vs the PR tip, 2026-10-24 capture, 2026-10-23 datastores, production path (`processEntry`). Rows are listings; counts and every moved listing per game.
 

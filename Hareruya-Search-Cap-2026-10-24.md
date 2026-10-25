@@ -2,6 +2,8 @@
 
 _Evidence for [mtgban/go-mtgban#1297](https://github.com/mtgban/go-mtgban/pull/1297), measured in the 2026-10-24 sweep._
 
+_Corrected 2026-10-25: #1297 merged with a per-color split (`fq.color` 1-6) in place of the per-foil-flag split described here, plus a foil-flag pass only for listings no color holds. The live set-280 replay sends the same 4,136 listings; #1310 fixes the shortfall log's wording._
+
 
 Set 280 (The List) has 4,055 in-stock listings and the search serves 4,000. The scraper now reads the set again per foil flag and sends the listings the first walk missed. Rows gained, from a live `processSet` replay (card id is set|number|name|uuid):
 

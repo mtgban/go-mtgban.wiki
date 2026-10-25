@@ -2,6 +2,8 @@
 
 _Evidence for [mtgban/go-mtgban#1288](https://github.com/mtgban/go-mtgban/pull/1288), measured in the 2026-10-24 sweep._
 
+_Corrected 2026-10-25: the commit that turned wording misses into one-line refusals was removed from #1288 on review. Those products stay logged as errors and are listed for datastore-gen on [[Upstream-2026-10-24]]; only the foreign and promo-rune moves below still apply._
+
 
 Per-product walk of the Cardmarket catalog, master 7644dbf33 against the branch tip, on the 2026-10-23 datastores. Columns: product id, shelf, name, (verdict, set, number, reason) before -> after.
 
