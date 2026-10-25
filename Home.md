@@ -72,3 +72,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Hareruya Search Cap|Hareruya-Search-Cap-2026-10-24]] (mtgban/go-mtgban#1297)
 - [[Cool Stuff Inc Magic preprocess replay|Coolstuffinc-Magic-Preprocess-Replay]] (mtgban/go-mtgban#1301)
 - [[Game Nerdz: resolveProduct refusals (PR #1302)|Game-Nerdz-Resolve-Product]] (mtgban/go-mtgban#1302)
+- [[Card Game Corner wording, per-listing diff|Card-Game-Corner-Wording]] (mtgban/go-mtgban#1303)
