@@ -85,3 +85,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-10-28 sweep
 - [[Cardmarket resolver links and loud misses, per listing|Cardmarket-resolver-links-and-loud-misses-2026-10-28]] (mtgban/go-mtgban#1321)
+- [[Cool Stuff Inc Yu-Gi-Oh: nine products named by id|CSI-Yugioh-nine-products-by-id-2026-10-28]] (mtgban/go-mtgban#1323)
