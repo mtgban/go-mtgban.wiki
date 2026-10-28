@@ -87,3 +87,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Cardmarket resolver links and loud misses, per listing|Cardmarket-resolver-links-and-loud-misses-2026-10-28]] (mtgban/go-mtgban#1321)
 - [[Cool Stuff Inc Yu-Gi-Oh: nine products named by id|CSI-Yugioh-nine-products-by-id-2026-10-28]] (mtgban/go-mtgban#1323)
 - [[Index id table: 76 products gained, 2026-10-28|Index-id-table-2026-10-28]] (mtgban/go-mtgban#1326)
+- [[Cool Stuff Inc Magic image stems, per-listing moves|CSI-Magic-Image-Stems-2026-10-28]] (mtgban/go-mtgban#1329)
