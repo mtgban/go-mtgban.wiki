@@ -9,7 +9,7 @@ Retail: 35106 listings, 35076 -> 35077 landed, 24 -> 23 refused, 6 silent, ids 3
 
 | CSI product | Card | Before | After |
 |---|---|---|---|
-| 264847 | Duza the Meteor Cubic Cannon | refused (aliasing) | MVP1-ENSE1 |
+| 264847 | Duza the Meteor Cubic Vessel | refused (aliasing) | MVP1-ENSE1 |
 | 264848 | Krystal Dragon | MVP1-ENSV2 | MVP1-ENSE2 |
 | 264849 | Dark Magician | MVP1-EN054 | MVP1-ENSE3 |
 | 292910 | Dark Magician | MVP1-EN054 | MVP1-ENSV3 |
