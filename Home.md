@@ -89,3 +89,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Index id table: 76 products gained, 2026-10-28|Index-id-table-2026-10-28]] (mtgban/go-mtgban#1326)
 - [[Cool Stuff Inc Magic image stems, per-listing moves|CSI-Magic-Image-Stems-2026-10-28]] (mtgban/go-mtgban#1329)
 - [[Card Game Corner Magic promo shelves by image id|Sweep-2026-10-28-cgc-magic-image-first]] (mtgban/go-mtgban#1330)
+- [[Sweep 2026-10-28 Game Nerdz retail link guard|Sweep-2026-10-28-GameNerdz-Retail-Link-Guard]] (mtgban/go-mtgban#1338)
