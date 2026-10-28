@@ -82,3 +82,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Card Game Corner Yu-Gi-Oh US copies, per-listing diff|CGC-Yugioh-US-Copies]] (mtgban/go-mtgban#1305)
 - [[Mint Card Magic refusals: finish tiebreak and lumped basics|Mintcard-Refusals-2026-10-24]] (mtgban/go-mtgban#1308)
 - [[Card Game Corner Magic basics by SKU number|Cardgamecorner-Magic-Basics-By-SKU]] (mtgban/go-mtgban#1309)
+
+## 2026-10-28 sweep
+- [[Cardmarket resolver links and loud misses, per listing|Cardmarket-resolver-links-and-loud-misses-2026-10-28]] (mtgban/go-mtgban#1321)
