@@ -1,0 +1,4 @@
+game,tcgplayer_product_id,group,field,current_value,correct_value,evidence
+pokemon,87125,Ruby & Sapphire,name,Makuhita - 56109,Makuhita - 56/109,"RS 56/109; siblings 87126 and 87127 are named Makuhita; the slash is missing from the number"
+yugioh,672304,Chronicles Deck: Spirit Charmers,name,Aussa the Earth Charmer (Starlight Rare,Aussa the Earth Charmer (Starlight Rare),"CH02-EN004 Starlight Rare; the closing parenthesis is missing; sibling products 672298/672300/672302 are well formed"
+fleshandblood,700890,Flesh and Blood: Promo Cards,extendedData.Number,JDG010,JDG082,"product name reads 'Proclamation of Abundance - JDG082' and Star City Games sells it as collector number 082; JDG010 is the rainbow foil 495983; neighbours 700891 is JDG080 and 700814 is JDG084"

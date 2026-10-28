@@ -1,0 +1,6 @@
+game,cardtrader_blueprint,name,shelf,field,current_value,correct_value,evidence
+riftbound,415816,The Exile (149),Radiance,tcg_player_id,722279,723434,"722279 is Blade of the Exile RAD 150 (CardTrader's own 415817); The Exile RAD 149 is 723434; 67 English listings priced as Blade of the Exile"
+riftbound,417516,Seraphine - Inspiring (065a Alternate Art),Radiance,tcg_player_id,723430,723429,"723430 is the plain RAD 65; the 065a alternate art is 723429; 11 English listings priced as the plain card"
+pokemon,285780,Professor Turo's Scenario (Professor Program Stamp | 171/182),Professor Program,tcg_player_id,0,658742,"TCGplayer 658742 is the Professor Program Turo; CardTrader sends no id for it, like Judge 357942"
+pokemon,280947,Roseanne's Backup (Professor Program Stamp | 148/189),Professor Program,version,Professor Program Stamp | 148/189,Professor Program Stamp | 148/172,"Roseanne's Backup is BRS 148/172; TCGplayer 677790 is the PPP 148 (148-172)"
+magic,416464,Aerid Konstrari (121),Reality Fracture Promos,scryfall_id,f17d2792-b075-4c47-ad38-e7a7eaee5f8c,11a8a337-bbe3-44e7-98c1-8375a768d71a,"the current id is the base FRA 121; the promo pack PFRA 121p carries tcg_player_id 719614 on the same blueprint; 19 English listings priced as FRA 121"

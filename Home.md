@@ -84,6 +84,8 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Card Game Corner Magic basics by SKU number|Cardgamecorner-Magic-Basics-By-SKU]] (mtgban/go-mtgban#1309)
 
 ## 2026-10-28 sweep
+
+- **[[Sweep report, 2026-10-28|Sweep-2026-10-28]]** and its [[upstream CSV reports|Upstream-2026-10-28]], and the [[handoff to the next run|Handoff-2026-10-28]]
 - [[Cardmarket resolver links and loud misses, per listing|Cardmarket-resolver-links-and-loud-misses-2026-10-28]] (mtgban/go-mtgban#1321)
 - [[Cool Stuff Inc Yu-Gi-Oh: nine products named by id|CSI-Yugioh-nine-products-by-id-2026-10-28]] (mtgban/go-mtgban#1323)
 - [[Index id table: 76 products gained, 2026-10-28|Index-id-table-2026-10-28]] (mtgban/go-mtgban#1326)
