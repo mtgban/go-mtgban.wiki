@@ -88,3 +88,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Cool Stuff Inc Yu-Gi-Oh: nine products named by id|CSI-Yugioh-nine-products-by-id-2026-10-28]] (mtgban/go-mtgban#1323)
 - [[Index id table: 76 products gained, 2026-10-28|Index-id-table-2026-10-28]] (mtgban/go-mtgban#1326)
 - [[Cool Stuff Inc Magic image stems, per-listing moves|CSI-Magic-Image-Stems-2026-10-28]] (mtgban/go-mtgban#1329)
+- [[Card Game Corner Magic promo shelves by image id|Sweep-2026-10-28-cgc-magic-image-first]] (mtgban/go-mtgban#1330)
