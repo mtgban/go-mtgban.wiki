@@ -98,7 +98,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - **[[Sweep report, 2026-11-01|Sweep-2026-11-01]]** and its [[upstream CSV reports|Upstream-2026-11-01]], and the [[handoff to the next run|Handoff-2026-11-01]]
 - [[SCG World Championship years and promo shelves|SCG-World-Championship-Years]] (mtgban/go-mtgban#1349)
 - [[CardTrader Magic: The List and promo shelves|CardTrader-Magic-List-And-Promo-Shelves]] (mtgban/go-mtgban#1352)
-- [[Sweep 2026-11-01: PLST List Reprints links|Sweep-2026-11-01-PLST-List-Reprints]] (mtgban/go-mtgban#1354)
 - [[Cardmarket magic versions rows|Cardmarket-Versions-Rows]] (mtgban/go-mtgban#1356)
 - [[Cardmarket V.2 foil handover|Cardmarket-V2-foil-handover]] (mtgban/go-mtgban#1358)
 - [[CSI Pokemon: Nidoran(M) and Shining Fates 060 Professor's Research|CSI-Pokemon-Nidoran-And-SHF-060]] (mtgban/go-mtgban#1359)
