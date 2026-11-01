@@ -99,3 +99,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Sweep 2026-11-01: PLST List Reprints links|Sweep-2026-11-01-PLST-List-Reprints]] (mtgban/go-mtgban#1354)
 - [[Cardmarket magic versions rows|Cardmarket-Versions-Rows]] (mtgban/go-mtgban#1356)
 - [[Cardmarket V.2 foil handover|Cardmarket-V2-foil-handover]] (mtgban/go-mtgban#1358)
+- [[CSI Pokemon: Nidoran(M) and Shining Fates 060 Professor's Research|CSI-Pokemon-Nidoran-And-SHF-060]] (mtgban/go-mtgban#1359)
