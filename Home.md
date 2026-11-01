@@ -96,3 +96,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 ## 2026-11-01 sweep
 - [[SCG World Championship years and promo shelves|SCG-World-Championship-Years]] (mtgban/go-mtgban#1349)
 - [[CardTrader Magic: The List and promo shelves|CardTrader-Magic-List-And-Promo-Shelves]] (mtgban/go-mtgban#1352)
+- [[Sweep 2026-11-01: PLST List Reprints links|Sweep-2026-11-01-PLST-List-Reprints]] (mtgban/go-mtgban#1354)
