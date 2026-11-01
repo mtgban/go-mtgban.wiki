@@ -98,3 +98,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[CardTrader Magic: The List and promo shelves|CardTrader-Magic-List-And-Promo-Shelves]] (mtgban/go-mtgban#1352)
 - [[Sweep 2026-11-01: PLST List Reprints links|Sweep-2026-11-01-PLST-List-Reprints]] (mtgban/go-mtgban#1354)
 - [[Cardmarket magic versions rows|Cardmarket-Versions-Rows]] (mtgban/go-mtgban#1356)
+- [[Cardmarket V.2 foil handover|Cardmarket-V2-foil-handover]] (mtgban/go-mtgban#1358)

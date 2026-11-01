@@ -1,0 +1,99 @@
+# Cardmarket V.2 foil handover
+
+_Evidence for [mtgban/go-mtgban#1358](https://github.com/mtgban/go-mtgban/pull/1358), measured in the 2026-11-01 sweep._
+
+
+Index replay over the 2026-10-31 Cardmarket catalog, price list and guide, master against the branch. Every row is a foil listing on XM3C (M3C) or 40K whose price now comes from the (V.2) product instead of the (V.1) one. 90 listings, 45 printings; nothing lost, gained or moved otherwise.
+
+| set | number | finish | seller | V.1 product | V.2 product | V.1 price | V.2 price |
+|---|---|---|---|---|---|---|---|
+| 40K | 106★ | foil | MKM Low | 675720 | 764137 | 2.20 | 0.95 |
+| 40K | 106★ | foil | MKM Trend | 675720 | 764137 | 1.54 | 2.47 |
+| 40K | 10★ | foil | MKM Low | 675703 | 764123 | 85.70 | 43.50 |
+| 40K | 10★ | foil | MKM Trend | 675703 | 764123 | 42.38 | 52.74 |
+| 40K | 112★ | foil | MKM Low | 675781 | 764130 | 50.00 | 32.00 |
+| 40K | 112★ | foil | MKM Trend | 675781 | 764130 | 33.59 | 33.78 |
+| 40K | 115★ | foil | MKM Low | 674652 | 764131 | 0.44 | 1.99 |
+| 40K | 115★ | foil | MKM Trend | 674652 | 764131 | 1.24 | 2.52 |
+| 40K | 124★ | foil | MKM Low | 674727 | 764134 | 89.99 | 71.00 |
+| 40K | 124★ | foil | MKM Trend | 674727 | 764134 | 40.94 | 82.89 |
+| 40K | 127★ | foil | MKM Low | 675729 | 764138 | 1.50 | 7.00 |
+| 40K | 127★ | foil | MKM Trend | 675729 | 764138 | 3.23 | 7.48 |
+| 40K | 130★ | foil | MKM Low | 675249 | 764132 | 0.90 | 1.49 |
+| 40K | 130★ | foil | MKM Trend | 675249 | 764132 | 1.91 | 1.88 |
+| 40K | 131★ | foil | MKM Low | 675250 | 764135 | 29.28 | 22.00 |
+| 40K | 131★ | foil | MKM Trend | 675250 | 764135 | 24.02 | 26.36 |
+| 40K | 135★ | foil | MKM Low | 675730 | 764133 | 0.50 | 0.40 |
+| 40K | 135★ | foil | MKM Trend | 675730 | 764133 | 1.01 | 1.38 |
+| 40K | 28★ | foil | MKM Low | 675341 | 764124 | 5.00 | 6.00 |
+| 40K | 28★ | foil | MKM Trend | 675341 | 764124 | 5.99 | 9.30 |
+| 40K | 37★ | foil | MKM Low | 675347 | 764125 | 9.73 | 10.37 |
+| 40K | 37★ | foil | MKM Trend | 675347 | 764125 | 11.00 | 11.74 |
+| 40K | 41★ | foil | MKM Low | 675253 | 764136 | 4.00 | 4.90 |
+| 40K | 41★ | foil | MKM Trend | 675253 | 764136 | 4.00 | 6.32 |
+| 40K | 65★ | foil | MKM Low | 675365 | 764126 | 6.50 | 16.49 |
+| 40K | 65★ | foil | MKM Trend | 675365 | 764126 | 9.66 | 20.62 |
+| 40K | 79★ | foil | MKM Low | 675244 | 764127 | 18.35 | 16.00 |
+| 40K | 79★ | foil | MKM Trend | 675244 | 764127 | 17.37 | 19.53 |
+| 40K | 83★ | foil | MKM Low | 674743 | 764128 | 7.99 | 8.00 |
+| 40K | 83★ | foil | MKM Trend | 674743 | 764128 | 8.12 | 8.37 |
+| 40K | 96★ | foil | MKM Low | 674650 | 764129 | 4.89 | 4.39 |
+| 40K | 96★ | foil | MKM Trend | 674650 | 764129 | 5.17 | 5.27 |
+| M3C | 40★ | foil | MKM Low | 772517 | 774742 | 3.94 | 1.00 |
+| M3C | 40★ | foil | MKM Trend | 772517 | 774742 | 1.83 | 1.66 |
+| M3C | 41★ | foil | MKM Low | 772518 | 774743 | 3.95 | 0.10 |
+| M3C | 41★ | foil | MKM Trend | 772518 | 774743 | 1.04 | 0.23 |
+| M3C | 42★ | foil | MKM Low | 772519 | 774744 | 1.17 | 0.10 |
+| M3C | 42★ | foil | MKM Trend | 772519 | 774744 | 0.42 | 0.42 |
+| M3C | 43★ | foil | MKM Low | 772521 | 774745 | 3.64 | 0.65 |
+| M3C | 43★ | foil | MKM Trend | 772521 | 774745 | 1.04 | 1.31 |
+| M3C | 44★ | foil | MKM Low | 772523 | 774746 | 3.93 | 0.19 |
+| M3C | 44★ | foil | MKM Trend | 772523 | 774746 | 4.18 | 0.02 |
+| M3C | 45★ | foil | MKM Low | 772524 | 774747 | 3.99 | 0.28 |
+| M3C | 45★ | foil | MKM Trend | 772524 | 774747 | 1.57 | 0.51 |
+| M3C | 47★ | foil | MKM Low | 773156 | 774749 | 10.00 | 1.00 |
+| M3C | 47★ | foil | MKM Trend | 773156 | 774749 | 11.44 | 1.68 |
+| M3C | 48★ | foil | MKM Low | 771321 | 774750 | 3.52 | 0.19 |
+| M3C | 48★ | foil | MKM Trend | 771321 | 774750 | 3.52 | 0.34 |
+| M3C | 49★ | foil | MKM Low | 773158 | 774751 | 3.45 | 0.28 |
+| M3C | 49★ | foil | MKM Trend | 773158 | 774751 | 3.97 | 0.62 |
+| M3C | 50★ | foil | MKM Low | 773244 | 774752 | 85.00 | 47.99 |
+| M3C | 50★ | foil | MKM Trend | 773244 | 774752 | 25.78 | 50.34 |
+| M3C | 52★ | foil | MKM Low | 772526 | 774754 | 6.99 | 1.60 |
+| M3C | 52★ | foil | MKM Trend | 772526 | 774754 | 2.27 | 2.43 |
+| M3C | 54★ | foil | MKM Low | 772527 | 774756 | 1.00 | 0.85 |
+| M3C | 54★ | foil | MKM Trend | 772527 | 774756 | 3.64 | 1.35 |
+| M3C | 55★ | foil | MKM Low | 772529 | 774757 | 3.20 | 0.55 |
+| M3C | 55★ | foil | MKM Trend | 772529 | 774757 | 2.47 | 0.75 |
+| M3C | 56★ | foil | MKM Low | 772530 | 774758 | 1.47 | 0.09 |
+| M3C | 56★ | foil | MKM Trend | 772530 | 774758 | 0.43 | 0.28 |
+| M3C | 58★ | foil | MKM Low | 772531 | 774760 | 1.31 | 0.10 |
+| M3C | 58★ | foil | MKM Trend | 772531 | 774760 | 1.08 | 0.40 |
+| M3C | 59★ | foil | MKM Low | 773245 | 774761 | 21.90 | 17.23 |
+| M3C | 59★ | foil | MKM Trend | 773245 | 774761 | 26.54 | 18.68 |
+| M3C | 61★ | foil | MKM Low | 771322 | 774763 | 8.95 | 2.00 |
+| M3C | 61★ | foil | MKM Trend | 771322 | 774763 | 6.06 | 3.65 |
+| M3C | 64★ | foil | MKM Low | 773161 | 774766 | 2.00 | 0.25 |
+| M3C | 64★ | foil | MKM Trend | 773161 | 774766 | 1.21 | 0.41 |
+| M3C | 65★ | foil | MKM Low | 773248 | 774767 | 4.00 | 0.38 |
+| M3C | 65★ | foil | MKM Trend | 773248 | 774767 | 7.19 | 0.69 |
+| M3C | 66★ | foil | MKM Low | 773164 | 774768 | 1.50 | 0.10 |
+| M3C | 66★ | foil | MKM Trend | 773164 | 774768 | 0.02 | 1.78 |
+| M3C | 67★ | foil | MKM Low | 773166 | 774769 | 8.00 | 0.69 |
+| M3C | 67★ | foil | MKM Trend | 773166 | 774769 | 3.39 | 0.97 |
+| M3C | 68★ | foil | MKM Low | 773249 | 774770 | 2.00 | 0.14 |
+| M3C | 68★ | foil | MKM Trend | 773249 | 774770 | 0.02 | 0.65 |
+| M3C | 69★ | foil | MKM Low | 773168 | 774771 | 2.50 | 0.28 |
+| M3C | 69★ | foil | MKM Trend | 773168 | 774771 | 2.63 | 0.72 |
+| M3C | 70★ | foil | MKM Low | 772533 | 774772 | 3.88 | 0.50 |
+| M3C | 70★ | foil | MKM Trend | 772533 | 774772 | 2.58 | 1.29 |
+| M3C | 73★ | foil | MKM Low | 773252 | 774775 | 7.46 | 0.35 |
+| M3C | 73★ | foil | MKM Trend | 773252 | 774775 | 0.02 | 0.84 |
+| M3C | 75★ | foil | MKM Low | 772534 | 774777 | 5.00 | 1.00 |
+| M3C | 75★ | foil | MKM Trend | 772534 | 774777 | 3.97 | 1.53 |
+| M3C | 76★ | foil | MKM Low | 772536 | 774778 | 14.00 | 0.38 |
+| M3C | 76★ | foil | MKM Trend | 772536 | 774778 | 5.61 | 0.57 |
+| M3C | 77★ | foil | MKM Low | 772537 | 774779 | 0.48 | 0.18 |
+| M3C | 77★ | foil | MKM Trend | 772537 | 774779 | 1.67 | 0.36 |
+| M3C | 78★ | foil | MKM Low | 773169 | 774780 | 13.40 | 11.00 |
+| M3C | 78★ | foil | MKM Trend | 773169 | 774780 | 22.01 | 12.03 |
