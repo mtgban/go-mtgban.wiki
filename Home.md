@@ -102,3 +102,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[CSI Pokemon: Nidoran(M) and Shining Fates 060 Professor's Research|CSI-Pokemon-Nidoran-And-SHF-060]] (mtgban/go-mtgban#1359)
 - [[Card Game Corner: refused listings placed by image, SKU and number|CardGameCorner-Bridge-Routing]] (mtgban/go-mtgban#1362)
 - [[Card Game Corner Magic Promo shelves (go-mtgban#1367)|CGC-Magic-Promo-Shelf]] (mtgban/go-mtgban#1367)
+- [[Game Nerdz Pokemon stated finish and UMP Hobbit moves|Gamenerdz-Pokemon-Stated-Finish]] (mtgban/go-mtgban#1372)
