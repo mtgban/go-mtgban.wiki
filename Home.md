@@ -94,6 +94,8 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Sweep 2026-10-28 Game Nerdz retail link guard|Sweep-2026-10-28-GameNerdz-Retail-Link-Guard]] (mtgban/go-mtgban#1338)
 
 ## 2026-11-01 sweep
+
+- **[[Sweep report, 2026-11-01|Sweep-2026-11-01]]** and its [[upstream CSV reports|Upstream-2026-11-01]], and the [[handoff to the next run|Handoff-2026-11-01]]
 - [[SCG World Championship years and promo shelves|SCG-World-Championship-Years]] (mtgban/go-mtgban#1349)
 - [[CardTrader Magic: The List and promo shelves|CardTrader-Magic-List-And-Promo-Shelves]] (mtgban/go-mtgban#1352)
 - [[Sweep 2026-11-01: PLST List Reprints links|Sweep-2026-11-01-PLST-List-Reprints]] (mtgban/go-mtgban#1354)

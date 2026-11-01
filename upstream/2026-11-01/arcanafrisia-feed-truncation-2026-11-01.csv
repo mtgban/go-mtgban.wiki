@@ -1,0 +1,8 @@
+fetched_at_utc,url_query,http_status,seconds,bytes,rows_parsed,distinct_printings,ends_mid_record,note
+2026-11-01T11:36Z,?v=<unix>,200,~60,10509286,29817,8679,yes,first download
+2026-11-01T11:38Z,?v=<unix>,200,~60,11702799,33002,9585,yes,
+2026-11-01T11:39Z,?v=<unix>,200,60.92,11702799,33002,9585,yes,curl exit 0; x-vercel-cache MISS
+2026-11-01T11:40Z,?v=<unix> (gzip),200,60.39,11703202,33004,9585,yes,compressed transfer: same rows -> server-side cut
+2026-11-01T11:41Z,?set=eld&v=<unix>,200,60.63,15942833,44023,12646,yes,query ignored; longest prefix
+2026-11-01T11:43Z,(none),200,60.25,13106378,36706,10615,no,
+2026-10-31T15:53Z,CI run 41216885271,200,~60,,36698,10618 ids landed,no,"bantool 'loading scraper data took: 1m0.36s'"

@@ -1,0 +1,5 @@
+cardtrader_blueprint,name,version,collector_number,field,cardtrader_value,expected,evidence
+281847,Cintari Saber,Golden Cold Foil | Reverse,FAB184,tcg_player_id,760040,580614,760040 is the Cardmarket id (Cintari Saber (Cold Foil Golden) FAB184) and is also in card_market_ids; TCGplayer 580614 is "Cintari Saber (Left) (Golden) - FAB184"
+281849,Cintari Saber,Golden Cold Foil,FAB185,tcg_player_id,760041,580615,760041 is the Cardmarket id (FAB185); TCGplayer 580615 is "Cintari Saber (Right) (Golden) - FAB185"
+323419,For the Realm,Extended Art | Rainbow Foil,FAB320,tcg_player_id,807482,618262,807482 is the Cardmarket id; TCGplayer 618262 is "For the Realm - FAB320" (lands today by name)
+373070,Intellect Penalty,Cold Foil,JDG037,tcg_player_id,821689,none,821689 is the Cardmarket id; TCGplayer sells no JDG037

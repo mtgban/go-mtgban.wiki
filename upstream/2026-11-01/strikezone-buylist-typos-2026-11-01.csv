@@ -1,0 +1,3 @@
+side,shelf,product_name,current_value,correct_value,evidence,page
+buylist,Reality Fracture,Return to the Light Realms (Borderless) (Facet Foil) (0415),0415,0451,"FRA 415 is The Theorist, Jace Beleren; the borderless facet foil of Return to the Light Realms is FRA 451 (mtgjson and Scryfall). Reported 2026-10-24 and 2026-10-28; still listed on 2026-11-01.",http://shop.strikezoneonline.com/BuyList/Reality_Fracture.html
+buylist,Secret Lair,Forest (690) and Forest 690,two buylist rows for one printing,one row,"Both rows resolve to SLD 690 in Normal and Foil English at the same price; bantool logs 'duplicate entry' for each finish every run (CI run 41280117491). Reported 2026-10-28; still listed on 2026-11-01.",http://shop.strikezoneonline.com/BuyList/Secret_Lair.html

@@ -1,0 +1,328 @@
+cardmarket_id,cgc_sku,cgc_shelf,cgc_name,cgc_rarity,cgc_today,target_row,target_tcgplayer_id,target_set,target_number,target_variant,target_finish
+767961,EB010006V2,EB01 - Memorial Collection,Tony Tony.Chopper (EB01-006) (V.2),Alternate Art,landed,eb01-006_544531_foil,544531,EB01,EB01-006,Alternate Art,Foil
+872229,EB030003V3,EB03 - Heroines Edition,Uta (EB03-003) (V.3),Special Rare,landed,eb03-003_672820_foil,672820,EB03,EB03-003,SP,Foil
+872230,EB030018V3,EB03 - Heroines Edition,Tashigi (EB03-018) (V.3),Special Rare,landed,eb03-018_672821_foil,672821,EB03,EB03-018,SP,Foil
+872183,EB030042V2,EB03 - Heroines Edition,Koala (EB03-042) (V.2),Alternate Art,landed,eb03-042_672792_foil,672792,EB03,EB03-042,Alternate Art,Foil
+872187,EB030045V2,EB03 - Heroines Edition,Perona (EB03-045) (V.2),Alternate Art,landed,eb03-045_672796_foil,672796,EB03,EB03-045,Alternate Art,Foil
+872237,EB030045V3,EB03 - Heroines Edition,Perona (EB03-045) (V.3),Special Rare,landed,eb03-045_672826_foil,672826,EB03,EB03-045,SP,Foil
+872239,EB030053V3,EB03 - Heroines Edition,Nami (EB03-053) (V.3),Special Rare,landed,eb03-053_672827_foil,672827,EB03,EB03-053,SP,Foil
+872242,EB030055V3,EB03 - Heroines Edition,Nico Robin (EB03-055) (V.3),Special Rare,landed,eb03-055_672828_foil,672828,EB03,EB03-055,SP,Foil
+873739,EB03DON01V2,EB03 - Heroines Edition,Don!! (Boa EB03) (V.2),Don!!,refused,don_677571_foil,677571,EB03,DON,Boa Hancock Gold,Foil
+701992,JDGOP01035,Promo Judges,Okiku (OP01-035),Rare,landed,op01-035_499432_foil,499432,OP-PR,OP01-035,Judge,Foil
+729818,JDGOP03008,Promo Judges,Buggy (OP03-008),Uncommon,landed,op03-008_514058_foil,514058,OP-PR,OP03-008,Judge Pack Vol. 2,Foil
+701991,JDGST06010,Promo Judges,Helmeppo (ST06-010),Common,landed,st06-010_499431_foil,499431,OP-PR,ST06-010,Judge,Foil
+693571,OP01000,OP01 - Romance Dawn,DON!!,Don!!,refused,don_456059_foil,456059,OP01,DON,Manga Alternate Art,Foil
+690959,OP01120V3,OP01 - Romance Dawn,Shanks (OP01-120) (V.3),Manga Rare,landed,op01-120_454666_foil,454666,OP01,OP01-120,Parallel Manga Alternate Art,Foil
+700823,OP02013V3,OP02 - Paramount War,Portgas.D.Ace (OP02-013) (V.3),Manga Rare,landed,op02-013_485862_foil,485862,OP02,OP02-013,Parallel Manga Alternate Art,Foil
+720059,OP03122V3,OP03 - Pillars of Strength,Sogeking (OP03-122) (V.3),Manga Rare,landed,op03-122_500118_foil,500118,OP03,OP03-122,Alternate Art Manga,Foil
+732801,OP04083V2,OP04 - Kingdoms of Intrigue,Sabo (OP04-083) (V.2),Alternate Art,landed,op04-083_514544_foil,514544,OP04,OP04-083,Alternate Art,Foil
+732802,OP04083V3,OP04 - Kingdoms of Intrigue,Sabo (OP04-083) (V.3),Manga Rare,landed,op04-083_516558_foil,516558,OP04,OP04-083,Alternate Art Manga,Foil
+747537,OP05074V3,OP05 - Awakening of the New Era,"Eustass ""Captain"" Kid (OP05-074) (V.3)",Manga Rare,landed,op05-074_527020_foil,527020,OP05,OP05-074,Alternate Art Manga,Foil
+747815,OP05100V2,OP05 - Awakening of the New Era,Enel (OP05100) (V.2),Alternate Art,landed,op05-100_527661_foil,527661,OP05,OP05-100,Alternate Art,Foil
+747817,OP05100V3,OP05 - Awakening of the New Era,Enel (OP05100) (V.3),Special Rare,not listed,op05-100_527043_foil,527043,OP05,OP05-100,SP,Foil
+747870,OP05117,OP05 - Awakening of the New Era,Upper Yeard (OP05117),Uncommon,landed,op05-117_528679,528679,OP05,OP05-117,,Normal
+760553,OP060057,OP06 - Wings of The Captain,But I Will Never Doubt a Woman's Tears!!!! (OP06-0,Common,refused,op06-057_541619,541619,OP06,OP06-057,,Normal
+761289,OP06P0059,OP06 - Wings of the Captain: Promo,White Snake (OP06-059),Uncommon,landed,op06-059_541737,541737,OP06-PRE,OP06-059,,Normal
+761291,OP06P0063,OP06 - Wings of the Captain: Promo,Vinsmoke Sora (OP06-063),Uncommon,landed,op06-063_541738,541738,OP06-PRE,OP06-063,,Normal
+761317,OP06P0100,OP06 - Wings of the Captain: Promo,Inuarashi (OP06-100),Uncommon,landed,op06-100_541748,541748,OP06-PRE,OP06-100,,Normal
+761327,OP06P0114,OP06 - Wings of the Captain: Promo,Wyper (OP06-114),Uncommon,landed,op06-114_541751,541751,OP06-PRE,OP06-114,,Normal
+776668,OP07P0007,OP07 - 500 Years into the Future: Promo,Dice (OP07-007),Common,landed,op07-007_552057,552057,OP07-PRE,OP07-007,,Normal
+776676,OP07P0011,OP07 - 500 Years into the Future: Promo,Bluejam (OP07-011),Common,landed,op07-011_552059,552059,OP07-PRE,OP07-011,,Normal
+776704,OP07P0017,OP07 - 500 Years into the Future: Promo,Dragon Breath (OP07-017),Uncommon,landed,op07-017_552104,552104,OP07-PRE,OP07-017,,Normal
+776732,OP07P0040,OP07 - 500 Years into the Future: Promo,Crocodile (OP07-040),Uncommon,landed,op07-040_552110,552110,OP07-PRE,OP07-040,,Normal
+776835,OP07P0100,OP07 - 500 Years into the Future: Promo,Edison (OP07-100),Common,landed,op07-100_552093,552093,OP07-PRE,OP07-100,,Normal
+788029,OP08-0118V2,OP08 - Two Legends,Silvers Rayleigh (OP08-118) (V.2),Alternate Art,landed,op08-118_558161_foil,558161,OP08,OP08-118,Parallel,Foil
+788030,OP08-0118V3,OP08 - Two Legends,Silvers Rayleigh (OP08-118) (V.3),Manga Rare,landed,op08-118_558162_foil,558162,OP08,OP08-118,Parallel Manga,Foil
+804529,OP09-000,OP09 - Emperors in the New World,DON!! (OP09),Don!!,refused,don_604246_foil,604246,OP09,DON,Alternate Art,Foil
+802864,OP09-0004V2,OP09 - Emperors in the New World,Shanks (OP09-004) (V.2),Alternate Art,landed,op09-004_596926_foil,596926,OP09,OP09-004,Alternate Art,Foil
+802865,OP09-0004V3,OP09 - Emperors in the New World,Shanks (OP09-004) (V.3),Special Rare,landed,op09-004_596927_foil,596927,OP09,OP09-004,Wanted Poster,Foil
+802924,OP09-0051V3,OP09 - Emperors in the New World,Buggy (OP09-051) (V.3),Special Rare,landed,op09-051_596986_foil,596986,OP09,OP09-051,Wanted Poster,Foil
+802974,OP09-0093V2,OP09 - Emperors in the New World,Marshall.D.Teach (OP09-093) (V.2),Alternate Art,landed,op09-093_597036_foil,597036,OP09,OP09-093,Alternate Art,Foil
+802975,OP09-0093V3,OP09 - Emperors in the New World,Marshall.D.Teach (OP09-093) (V.3),Special Rare,landed,op09-093_597037_foil,597037,OP09,OP09-093,Wanted Poster,Foil
+802976,OP09-0093V4,OP09 - Emperors in the New World,Marshall.D.Teach (OP09-093) (V.4),Manga Rare,landed,op09-093_597035_foil,597035,OP09,OP09-093,Manga,Foil
+803004,OP09-0118V2,OP09 - Emperors in the New World,Gol.D.Roger (OP09-118) (V.2),Alternate Art,landed,op09-118_597066_foil,597066,OP09,OP09-118,Alternate Art,Foil
+803007,OP09-0119V2,OP09 - Emperors in the New World,Monkey.D.Luffy (OP09-119) (V.2),Alternate Art,landed,op09-119_597069_foil,597069,OP09,OP09-119,Alternate Art,Foil
+803008,OP09-0119V3,OP09 - Emperors in the New World,Monkey.D.Luffy (OP09-119) (V.3),Manga Rare,landed,op09-119_597068_foil,597068,OP09,OP09-119,Manga,Foil
+817145,OP10-119V2,OP10 - Royal Blood,Trafalgar Law (OP10-119) (V.2),Alternate Art,landed,op10-119_617172_foil,617172,OP10,OP10-119,Parallel,Foil
+827258,OP11-118V2,OP11 - A Fist of Divine Speed,Monkey.D.Luffy (OP11-118) (V.2),Alternate Art,landed,op11-118_632498_foil,632498,OP11,OP11-118,Alternate Art,Foil
+827259,OP11-118V3,OP11 - A Fist of Divine Speed,Monkey.D.Luffy (OP11-118) (V.3),Manga Rare,landed,op11-118_632499_foil,632499,OP11,OP11-118,Manga,Foil
+827269,OP11-OP05119V2,OP11 - A Fist of Divine Speed,Monkey.D.Luffy (OP05-119) (V.2) Gold,Special Rare,landed,op05-119_632504_foil,632504,OP11,OP05-119,SP Gold,Foil
+857285,OP13-080V3,OP13 - Carrying on his Will,St. Ethanbaron V. Nusjuro (OP13-080) (V.3),Special Rare,landed,op13-080_657348_foil,657348,OP13,OP13-080,Parallel,Foil
+857291,OP13-083V3,OP13 - Carrying on his Will,St. Jaygarcia Saturn (OP13-083) (V.3),Special Rare,landed,op13-083_657354_foil,657354,OP13,OP13-083,Parallel,Foil
+857294,OP13-084V3,OP13 - Carrying on his Will,St. Shepherd Ju Peter (OP13-084) (V.3),Special Rare,landed,op13-084_657357_foil,657357,OP13,OP13-084,Parallel,Foil
+857301,OP13-089V3,OP13 - Carrying on his Will,St. Topman Warcury (OP13-089) (V.3),Special Rare,landed,op13-089_657364_foil,657364,OP13,OP13-089,Parallel,Foil
+857305,OP13-091V3,OP13 - Carrying on his Will,St. Marcus Mars (OP13-091) (V.3),Special Rare,landed,op13-091_657368_foil,657368,OP13,OP13-091,Parallel,Foil
+857341,OP13-118V3,OP13 - Carrying on his Will,Monkey.D.Luffy (OP13-118) (V.3),Special Rare,landed,op13-118_657404_foil,657404,OP13,OP13-118,Wanted Poster,Foil
+857346,OP13-119V5,OP13 - Carrying on his Will,Portgas.D.Ace (OP13-119) (V.5),Manga Rare,landed,op13-119_657407_foil,657407,OP13,OP13-119,Super Alternate Art,Foil
+857349,OP13-120V2,OP13 - Carrying on his Will,Sabo (OP13-120) (V.2),Alternate Art,landed,op13-120_657413_foil,657413,OP13,OP13-120,Parallel,Foil
+857350,OP13-120V3,OP13 - Carrying on his Will,Sabo (OP13-120) (V.3),Special Rare,landed,op13-120_657414_foil,657414,OP13,OP13-120,Wanted Poster,Foil
+857351,OP13-120V4,OP13 - Carrying on his Will,Sabo (OP13-120) (V.4),Manga Rare,landed,op13-120_657412_foil,657412,OP13,OP13-120,Super Alternate Art,Foil
+857356,OP13-OP09-004V1,OP13 - Carrying on his Will,Shanks (OP09-004) (V.1) Gold,Special Rare,landed,op09-004_657442_foil,657442,OP13,OP09-004,SP Gold,Foil
+865555,OP14-OP09051V2,OP14 - The Azure Sea's Seven,Buggy (OP09-051) (V.2) Silver,Special Rare,landed,op09-051_671453_foil,671453,OP14-EB04,OP09-051,SP Gold,Foil
+865538,OP140112V3,OP14 - The Azure Sea's Seven,Boa Hancock (OP14-112) (V.3),Special Rare,not listed,op14-112_671457_foil,671457,OP14-EB04,OP14-112,SP,Foil
+865547,OP140119V2,OP14 - The Azure Sea's Seven,Dracule Mihawk (OP14-119) (V.2),Alternate Art,landed,op14-119_668643_foil,668643,OP14-EB04,OP14-119,Alternate Art,Foil
+879520,OP15-EB040044V2,OP15 - Adventure on Kami’s Island,Koby (EB04-044) (V.2),Alternate Art,landed,eb04-044_685312_foil,685312,OP15-EB04,EB04-044,Alternate Art,Foil
+879521,OP15-EB040044V3,OP15 - Adventure on Kami’s Island,Koby (EB04-044) (V.3),Manga Rare,landed,eb04-044_685313_foil,685313,OP15-EB04,EB04-044,Manga,Foil
+880062,OP150000V1,OP15 - Adventure on Kami’s Island,Don!! (OP15) (V.1),Don!!,refused,don_686650_foil,686650,OP15-EB04,DON,Luffy,Foil
+890752,OP16063V2,OP16 - The Time of Battle,Kuzan (OP16-063) (V.2),Alternate Art,landed,op16-063_696051_foil,696051,OP16,OP16-063,Alternate Art,Foil
+890756,OP16065V2,OP16 - The Time of Battle,Sakazuki (OP16-065) (V.2),Alternate Art,landed,op16-065_694981_foil,694981,OP16,OP16-065,Alternate Art,Foil
+890757,OP16065V3,OP16 - The Time of Battle,Sakazuki (OP16-065) (V.3),Manga Rare,landed,op16-065_695986_foil,695986,OP16,OP16-065,Manga,Foil
+890766,OP16073V2,OP16 - The Time of Battle,Borsalino (OP16-073) (V.2),Alternate Art,landed,op16-073_694979_foil,694979,OP16,OP16-073,Alternate Art,Foil
+904166,OP17-0000V6,OP17 - The World’s Strongest Warriors,Don!! (OP17 4 Emperors) (V.2),Don!!,refused,don_711421_foil,711421,OP17,DON,Alternate Art The Four Emperors Gold,Foil
+904167,OP17-0000V7,OP17 - The World’s Strongest Warriors,Don!! (OP17 Rocks Pirates),Don!!,refused,don_711420_foil,711420,OP17,DON,Alternate Art Rocks Special Foil,Foil
+903885,OP17-0005V2,OP17 - The World’s Strongest Warriors,Edward.Newgate (OP17-005) (V.2),Alternate Art,landed,op17-005_708077_foil,708077,OP17,OP17-005,Alternate Art,Foil
+904058,OP17-0062V2,OP17 - The World’s Strongest Warriors,Kaido (OP17-062) (V.2),Alternate Art,landed,op17-062_707135_foil,707135,OP17,OP17-062,Alternate Art,Foil
+904060,OP17-0062V4,OP17 - The World’s Strongest Warriors,Kaido (OP17-062) (V.4),Special Rare,landed,op17-062_712091_foil,712091,OP17,OP17-062,Super Alternate Art,Foil
+904137,OP17-0112V2,OP17 - The World’s Strongest Warriors,Charlotte Linlin (OP17-112) (V.2),Alternate Art,landed,op17-112_711324_foil,711324,OP17,OP17-112,Alternate Art,Foil
+692238,P0006V2,Promos,Monkey.D.Luffy (P-006) (V.2),Promo,landed,p-006_457018,457018,OP-PR,P-006,Winner Pack Vol. 1,Normal
+692220,P0022V1,Promos,Monkey.D.Luffy (P-022) (V.1),Promo,landed,p-022_457039,457039,OP-PR,P-022,One Piece Film Red,Normal
+699242,P0025V2,Promos,Smoker (P-025) (V.2),Promo,landed,p-025_482216_foil,482216,OP-PR,P-025,Pre-Release Winner,Foil
+792771,P0031V2,Promos,Uta (P-031) (V.2),Promo,landed,p-031_564141_foil,564141,OP-PR,P-031,Premium Card Collection Uta,Foil
+730036,P0037V2,Promos,Monkey.D.Luffy (P-037) (V.2),Promo,landed,p-037_510578_foil,510578,OP-PR,P-037,Gen Con 2023,Foil
+792749,P0043V2,Promos,Monkey.D.Luffy (P-043) (V.2),Promo,refused,p-043_552131_foil,552131,OP-PR,P-043,Convention Promo 2024,Foil
+818080,P0043V3,Promos,Monkey.D.Luffy (P-043) (V.3),Promo,landed,p-043_603076,603076,OP-PR,P-043,2nd Anniversary Stamped Promo,Normal
+746242,P0049,Promos,Usopp (P-049),Promo,landed,p-049_518696,518696,OP-PR,P-049,Sealed Battle Kit Vol. 1,Normal
+746246,P0053,Promos,Nami (P-053),Promo,landed,p-053_518700,518700,OP-PR,P-053,Sealed Battle Kit Vol. 1,Normal
+823246,P0075V1,Promos,Monkey.D.Luffy (P-075) (V.1),Promo,landed,p-075_627095_foil,627095,OP-PR,P-075,Premium Card Collection Best Selection Vol. 3,Foil
+840731,P0088,Promos,Trafalgar Law (P-088),Promo,landed,p-088_646737_foil,646737,OP-PR,P-088,Event Pack Vol. 7,Foil
+840669,P0089V1,Promos,Tony Tony.Chopper (P-089) (V.1),Promo,landed,p-089_646734_foil,646734,OP-PR,P-089,Offline Regional Participation Pack 2025 Vol. 2,Foil
+878018,P0097,Promos,Shanks (P-097),Promo,landed,p-097_675735_foil,675735,OP-PR,P-097,Event Pack Vol. 8,Foil
+878021,P0100,Promos,Marshall.D.Teach (P-100),Promo,landed,p-100_675738_foil,675738,OP-PR,P-100,Event Pack Vol. 8,Foil
+858533,P0101,Promos,Tony Tony.Chopper (P-101),Promo,refused,p-101_668173,668173,OP-PR,P-101,Store Tournament 2025 Vol. 4,Normal
+858535,P0103,Promos,Portgas.D.Ace (P-103),Promo,refused,p-103_668175,668175,OP-PR,P-103,Store Tournament 2025 Vol. 4,Normal
+858536,P0104,Promos,Shanks (P-104),Promo,refused,p-104_668177,668177,OP-PR,P-104,Store Tournament 2025 Vol. 4,Normal
+858537,P0105,Promos,Sabo (P-105),Promo,refused,p-105_668179,668179,OP-PR,P-105,Store Tournament 2025 Vol. 4,Normal
+858538,P0106,Promos,Monkey.D.Luffy (P-106),Promo,refused,p-106_668181,668181,OP-PR,P-106,Store Tournament 2025 Vol. 4,Normal
+875027,P0111V1,Promos,Nico Robin (P-111) (V.1),Promo,landed,p-111_676843,676843,OP-PR,P-111,Heroines Battle Pack,Normal
+778619,PBXXOP01004V3,Premium Bandai Promo,Usopp (OP01-004) (V.3),Rare,landed,op01-004_557284_foil,557284,OP-PR,OP01-004,English Version 1st Anniversary Set,Foil
+717502,PBXXOP01005,Premium Bandai Promo,Uta (OP01-005),Rare,landed,op01-005_504468_foil,504468,OP-PR,OP01-005,Premium Card Collection ONE PIECE FILM RED Edition,Foil
+778617,PBXXOP01013V2,Premium Bandai Promo,Sanji (OP01-013) (V.2),Rare,landed,op01-013_557285_foil,557285,OP-PR,OP01-013,English Version 1st Anniversary Set,Foil
+698921,PBXXOP01016,Premium Bandai Promo,Nami (OP01-016),Rare,landed,op01-016_485265_foil,485265,OP-PR,OP01-016,Alternate Art,Foil
+778601,PBXXOP01016V2,Premium Bandai Promo,Nami (OP01-016) (V.2),Rare,landed,op01-016_557286_foil,557286,OP-PR,OP01-016,English Version 1st Anniversary Set,Foil
+717504,PBXXOP01017,Premium Bandai Promo,Nico Robin (OP01-017),Rare,landed,op01-017_504470_foil,504470,OP-PR,OP01-017,Premium Card Collection ONE PIECE FILM RED Edition,Foil
+778614,PBXXOP01017V2,Premium Bandai Promo,Nico Robin (OP01-017) (V.2),Rare,landed,op01-017_557291_foil,557291,OP-PR,OP01-017,English Version 1st Anniversary Set,Foil
+717505,PBXXOP01021,Premium Bandai Promo,Franky (OP01-021),Uncommon,landed,op01-021_504471_foil,504471,OP-PR,OP01-021,Premium Card Collection ONE PIECE FILM RED Edition,Foil
+778616,PBXXOP01025,Premium Bandai Promo,Roronoa Zoro (OP01-025),Super Rare,landed,op01-025_557288_foil,557288,OP-PR,OP01-025,English Version 1st Anniversary Set,Foil
+698916,PBXXP001,Premium Bandai Promo,Monkey.D.Luffy (P-001),Promo,landed,p-001_509752_foil,509752,OP-PR,P-001,Alternate Art,Foil
+717507,PBXXP016,Premium Bandai Promo,Shanks (P-016),Promo,landed,p-016_504472_foil,504472,OP-PR,P-016,Premium Card Collection ONE PIECE FILM RED Edition,Foil
+698928,PBXXST01005,Premium Bandai Promo,Jinbe (ST01-005),Common,landed,st01-005_485270_foil,485270,OP-PR,ST01-005,Alternate Art,Foil
+698922,PBXXST01006V01,Premium Bandai Promo,Tony Tony.Chopper (ST01-006) (V.1),Common,landed,st01-006_485267_foil,485267,OP-PR,ST01-006,Alternate Art,Foil
+778618,PBXXST01006V03,Premium Bandai Promo,Tony Tony.Chopper (ST01-006) (V.3),Common,landed,st01-006_557289_foil,557289,OP-PR,ST01-006,English Version 1st Anniversary Set,Foil
+717516,PBXXST01007,Premium Bandai Promo,Nami (ST01-007),Common,landed,st01-007_504477_foil,504477,OP-PR,ST01-007,Premium Card Collection ONE PIECE FILM RED Edition,Foil
+698920,PBXXST01008,Premium Bandai Promo,Nico Robin (ST01-008),Common,landed,st01-008_485266_foil,485266,OP-PR,ST01-008,Alternate Art,Foil
+698923,PBXXST01010,Premium Bandai Promo,Franky (ST01-010),Common,landed,st01-010_485268_foil,485268,OP-PR,ST01-010,Alternate Art,Foil
+778602,PBXXST01010V2,Premium Bandai Promo,Franky (ST01-010) (V.2),Common,landed,st01-010_557292_foil,557292,OP-PR,ST01-010,English Version 1st Anniversary Set,Foil
+778600,PBXXST01011V2,Premium Bandai Promo,Brook (ST01-011) (V.2),Common,landed,st01-011_557287_foil,557287,OP-PR,ST01-011,English Version 1st Anniversary Set,Foil
+717518,PBXXST01013,Premium Bandai Promo,Roronoa Zoro (ST01-013),Super Rare,landed,st01-013_504480_foil,504480,OP-PR,ST01-013,Premium Card Collection ONE PIECE FILM RED Edition,Foil
+778610,PBXXST10006,Premium Bandai Promo,Monkey.D.Luffy (ST10-006),Super Rare,landed,st10-006_557283_foil,557283,OP-PR,ST10-006,English Version 1st Anniversary Set,Foil
+799189,PRB01-OP01-006V3,PRB01 - The Best,Otama (OP01-006) (V.3),Uncommon,landed,op01-006_593270_foil,593270,PRB-01,OP01-006,Full Art,Foil
+799190,PRB01-OP01-006V4,PRB01 - The Best,Otama (OP01-006) (V.4),Alternate Art,landed,op01-006_586187_foil,586187,PRB-01,OP01-006,Alternate Art,Foil
+799197,PRB01-OP01-033V4,PRB01 - The Best,Izo (OP01-033) (V.4),Alternate Art,landed,op01-033_593285_foil,593285,PRB-01,OP01-033,Alternate Art,Foil
+799199,PRB01-OP01-041V2,PRB01 - The Best,Kouzuki Momonosuke (OP01-041) (V.2),Rare,landed,op01-041_586590_foil,586590,PRB-01,OP01-041,Jolly Roger Foil,Foil
+799200,PRB01-OP01-041V3,PRB01 - The Best,Kouzuki Momonosuke (OP01-041) (V.3),Rare,landed,op01-041_593286_foil,593286,PRB-01,OP01-041,Full Art,Foil
+799201,PRB01-OP01-041V4,PRB01 - The Best,Kouzuki Momonosuke (OP01-041) (V.4),Alternate Art,landed,op01-041_586591_foil,586591,PRB-01,OP01-041,Alternate Art,Foil
+799206,PRB01-OP01-052V2,PRB01 - The Best,Raizo (OP01-052) (V.2),Uncommon,landed,op01-052_593291_foil,593291,PRB-01,OP01-052,Jolly Roger Foil,Foil
+799208,PRB01-OP01-070V2,PRB01 - The Best,Dracule Mihawk (OP01-070) (V.2),Alternate Art,landed,op01-070_586549_foil,586549,PRB-01,OP01-070,Alternate Art,Foil
+799211,PRB01-OP01-120V2,PRB01 - The Best,Shanks (OP01-120) (V.2),Alternate Art,landed,op01-120_586194_foil,586194,PRB-01,OP01-120,Alternate Art,Foil
+799214,PRB01-OP01-121V2,PRB01 - The Best,Yamato (OP01-121) (V.2),Alternate Art,landed,op01-121_586891_foil,586891,PRB-01,OP01-121,Alternate Art,Foil
+799220,PRB01-OP02-015V3,PRB01 - The Best,Makino (OP02-015) (V.3),Uncommon,landed,op02-015_593296_foil,593296,PRB-01,OP02-015,Full Art,Foil
+799221,PRB01-OP02-018V2,PRB01 - The Best,Marco (OP02-018) (V.2),Rare,landed,op02-018_586183_foil,586183,PRB-01,OP02-018,Jolly Roger Foil,Foil
+799225,PRB01-OP02-089V3,PRB01 - The Best,Judgment of Hell (OP02-089) (V.3),Rare,landed,op02-089_593884_foil,593884,PRB-01,OP02-089,Textured Foil,Foil
+799226,PRB01-OP02-089V4,PRB01 - The Best,Judgment of Hell (OP02-089) (V.4),Alternate Art,landed,op02-089_587189_foil,587189,PRB-01,OP02-089,Alternate Art,Foil
+799227,PRB01-OP02-096V2,PRB01 - The Best,Kuzan (OP02-096) (V.2),Alternate Art,landed,op02-096_586720_foil,586720,PRB-01,OP02-096,Alternate Art,Foil
+799230,PRB01-OP02-106V3,PRB01 - The Best,Tsuru (OP02-106) (V.3),Uncommon,landed,op02-106_593300_foil,593300,PRB-01,OP02-106,Full Art,Foil
+799233,PRB01-OP02-117V3,PRB01 - The Best,Ice Age (OP02-117) (V.3),Uncommon,landed,op02-117_593885_foil,593885,PRB-01,OP02-117,Textured Foil,Foil
+799235,PRB01-OP02-121V2,PRB01 - The Best,Kuzan (OP02-121) (V.2),Alternate Art,landed,op02-121_593303_foil,593303,PRB-01,OP02-121,Alternate Art,Foil
+799238,PRB01-OP03-003V4,PRB01 - The Best,Izo (OP03-003) (V.4),Alternate Art,landed,op03-003_586186_foil,586186,PRB-01,OP03-003,Alternate Art,Foil
+799240,PRB01-OP03-055V3,PRB01 - The Best,Gum-Gum Giant Gavel (OP03-055) (V.3),Common,landed,op03-055_593886_foil,593886,PRB-01,OP03-055,Textured Foil,Foil
+799242,PRB01-OP03-056V3,PRB01 - The Best,Sanji's Pilaf (OP03-056) (V.3),Uncommon,landed,op03-056_593887_foil,593887,PRB-01,OP03-056,Textured Foil,Foil
+799250,PRB01-OP03-079V3,PRB01 - The Best,Vergo (OP03-079) (V.3),Uncommon,landed,op03-079_593313_foil,593313,PRB-01,OP03-079,Full Art,Foil
+799251,PRB01-OP03-089V2,PRB01 - The Best,Brannew (OP03-089) (V.2),Rare,landed,op03-089_586718_foil,586718,PRB-01,OP03-089,Jolly Roger Foil,Foil
+799254,PRB01-OP03-094V2,PRB01 - The Best,Air Door (OP03-094) (V.2),Uncommon,landed,op03-094_593316_foil,593316,PRB-01,OP03-094,Jolly Roger Foil,Foil
+799257,PRB01-OP03-110V2,PRB01 - The Best,Charlotte Smoothie (OP03-110) (V.1),Rare,landed,op03-110_586595_foil,586595,PRB-01,OP03-110,Jolly Roger Foil,Foil
+799262,PRB01-OP03-116V3,PRB01 - The Best,Shirahoshi (OP03-116) (V.3),Uncommon,landed,op03-116_593474_foil,593474,PRB-01,OP03-116,Full Art,Foil
+799268,PRB01-OP04-029V2,PRB01 - The Best,Dellinger (OP04-029) (V.2),Common,landed,op04-029_593361_foil,593361,PRB-01,OP04-029,Jolly Roger Foil,Foil
+799271,PRB01-OP04-031V2,PRB01 - The Best,Donquixote Doflamingo (OP04-031) (V.2),Alternate Art,landed,op04-031_586897_foil,586897,PRB-01,OP04-031,Alternate Art,Foil
+799272,PRB01-OP04-032V2,PRB01 - The Best,Baby 5 (OP04-032) (V.2),Uncommon,landed,op04-032_593438_foil,593438,PRB-01,OP04-032,Jolly Roger Foil,Foil
+799275,PRB01-OP04-036V3,PRB01 - The Best,Donquixote Family (OP04-036) (V.3),Common,landed,op04-036_593891_foil,593891,PRB-01,OP04-036,Textured Foil,Foil
+799278,PRB01-OP04-056V2,PRB01 - The Best,Gum-Gum Red Roc (OP04-056) (V.2),Rare,landed,op04-056_586198_foil,586198,PRB-01,OP04-056,Jolly Roger Foil,Foil
+799284,PRB01-OP04-089V2,PRB01 - The Best,Bartolomeo (OP04-089) (V.2),Rare,landed,op04-089_586603_foil,586603,PRB-01,OP04-089,Jolly Roger Foil,Foil
+799289,PRB01-OP04-100V2,PRB01 - The Best,"Capone""Gang""Bege (OP04-100) (V.2)",Rare,landed,op04-100_586483_foil,586483,PRB-01,OP04-100,Jolly Roger Foil,Foil
+799291,PRB01-OP04-100V4,PRB01 - The Best,"Capone""Gang""Bege (OP04-100) (V.4)",Alternate Art,landed,op04-100_586484_foil,586484,PRB-01,OP04-100,Alternate Art,Foil
+799298,PRB01-OP05-007V2,PRB01 - The Best,Sabo (OP05-007) (V.2),Alternate Art,landed,op05-007_586190_foil,586190,PRB-01,OP05-007,Alternate Art,Foil
+799300,PRB01-OP05-010V2,PRB01 - The Best,Nico Robin (OP05-010) (V.2),Uncommon,landed,op05-010_593434_foil,593434,PRB-01,OP05-010,Jolly Roger Foil,Foil
+799301,PRB01-OP05-010V3,PRB01 - The Best,Nico Robin (OP05-010) (V.3),Uncommon,landed,op05-010_593435_foil,593435,PRB-01,OP05-010,Full Art,Foil
+799310,PRB01-OP05-015V4,PRB01 - The Best,Belo Betty (OP05-015) (V.4),Alternate Art,landed,op05-015_586193_foil,586193,PRB-01,OP05-015,Alternate Art,Foil
+799312,PRB01-OP05-034V2,PRB01 - The Best,Baby 5 (OP05-034) (V.2),Rare,landed,op05-034_586899_foil,586899,PRB-01,OP05-034,Jolly Roger Foil,Foil
+799313,PRB01-OP05-034V3,PRB01 - The Best,Baby 5 (OP05-034) (V.3),Rare,landed,op05-034_586898_foil,586898,PRB-01,OP05-034,Full Art,Foil
+799316,PRB01-OP05-043V2,PRB01 - The Best,Ulti (OP05-043) (V.2),Alternate Art,landed,op05-043_586545_foil,586545,PRB-01,OP05-043,Alternate Art,Foil
+799318,PRB01-OP05-057V1,PRB01 - The Best,Hound Blaze (OP05-057) (V.1),Rare,landed,op05-057_593894_foil,593894,PRB-01,OP05-057,Textured Foil,Foil
+799317,PRB01-OP05-057V2,PRB01 - The Best,Hound Blaze (OP05-057) (V.2),Rare,landed,op05-057_586601_foil,586601,PRB-01,OP05-057,Jolly Roger Foil,Foil
+799327,PRB01-OP05-081V2,PRB01 - The Best,One-Legged Toy Soldier (OP05-081) (V.2),Uncommon,landed,op05-081_586592_foil,586592,PRB-01,OP05-081,Jolly Roger Foil,Foil
+799332,PRB01-OP05-082V3,PRB01 - The Best,Shirahoshi (OP05-082) (V.3),Rare,landed,op05-082_586604_foil,586604,PRB-01,OP05-082,Full Art,Foil
+799333,PRB01-OP05-082V4,PRB01 - The Best,Shirahoshi (OP05-082) (V.4),Alternate Art,landed,op05-082_593472_foil,593472,PRB-01,OP05-082,Alternate Art,Foil
+799335,PRB01-OP05-105V2,PRB01 - The Best,Satori (OP05-105) (V.2),Rare,landed,op05-105_586805_foil,586805,PRB-01,OP05-105,Jolly Roger Foil,Foil
+799336,PRB01-OP05-105V3,PRB01 - The Best,Satori (OP05-105) (V.3),Rare,landed,op05-105_593476_foil,593476,PRB-01,OP05-105,Full Art,Foil
+799338,PRB01-OP05-114V2,PRB01 - The Best,El Thor (OP05-114) (V.2),Uncommon,landed,op05-114_593477_foil,593477,PRB-01,OP05-114,Jolly Roger Foil,Foil
+799349,PRB01-OP05-119V2,PRB01 - The Best,Monkey.D.Luffy (OP05-119) (V.2),Alternate Art,landed,op05-119_586960_foil,586960,PRB-01,OP05-119,Alternate Art,Foil
+799351,PRB01-OP06-003V2,PRB01 - The Best,Emporio.Ivankov (OP06-003) (V.2),Uncommon,landed,op06-003_593482_foil,593482,PRB-01,OP06-003,Jolly Roger Foil,Foil
+799354,PRB01-OP06-023V2,PRB01 - The Best,Arlong (OP06-023) (V.2),Rare,landed,op06-023_586889_foil,586889,PRB-01,OP06-023,Jolly Roger Foil,Foil
+818045,PRB01-OP06-035V1,PRB01 - The Best,Hody Jones (OP06-035) (V.1),Super Rare,landed,op06-035_539772_foil,539772,OP06,OP06-035,,Foil
+799360,PRB01-OP06-036V4,PRB01 - The Best,Ryuma (OP06-036) (V.4),Alternate Art,landed,op06-036_593490_foil,593490,PRB-01,OP06-036,Alternate Art,Foil
+799361,PRB01-OP06-038V2,PRB01 - The Best,The Billion-fold World Trichiliocosm (OP06-038) (V.2),Uncommon,landed,op06-038_593491_foil,593491,PRB-01,OP06-038,Jolly Roger Foil,Foil
+799365,PRB01-OP06-060V2,PRB01 - The Best,Vinsmoke Ichiji (OP06-060) (V.2),Common,landed,op06-060_593500_foil,593500,PRB-01,OP06-060,Jolly Roger Foil,Foil
+799368,PRB01-OP06-064V3,PRB01 - The Best,Vinsmoke Niji (OP06-064) (V.3),Common,landed,op06-064_593507_foil,593507,PRB-01,OP06-064,Full Art,Foil
+799369,PRB01-OP06-065V2,PRB01 - The Best,Vinsmoke Niji (OP06-065) (V.2),Rare,landed,op06-065_587233_foil,587233,PRB-01,OP06-065,Jolly Roger Foil,Foil
+799373,PRB01-OP06-066V3,PRB01 - The Best,Vinsmoke Yonji (OP06-066) (V.3),Common,landed,op06-066_593554_foil,593554,PRB-01,OP06-066,Full Art,Foil
+799377,PRB01-OP06-068V2,PRB01 - The Best,Vinsmoke Reiju (OP06-068) (V.2),Common,landed,op06-068_593558_foil,593558,PRB-01,OP06-068,Jolly Roger Foil,Foil
+799380,PRB01-OP06-079V2,PRB01 - The Best,Kingdom of GERMA (OP06-079) (V.2),Common,landed,op06-079_587575_foil,587575,PRB-01,OP06-079,Jolly Roger Foil,Foil
+799387,PRB01-OP06-100V3,PRB01 - The Best,Inuarashi (OP06-100) (V.3),Uncommon,landed,op06-100_593565_foil,593565,PRB-01,OP06-100,Full Art,Foil
+799389,PRB01-OP06-110V2,PRB01 - The Best,Nekomamushi (OP06-110) (V.2),Uncommon,landed,op06-110_593567_foil,593567,PRB-01,OP06-110,Jolly Roger Foil,Foil
+799392,PRB01-OP06-114V3,PRB01 - The Best,Wyper (OP06-114) (V.3),Uncommon,landed,op06-114_593570_foil,593570,PRB-01,OP06-114,Full Art,Foil
+799394,PRB01-P014V2,PRB01 - The Best,Koby (P-014) (V.2),Promo,landed,p-014_586195_foil,586195,PRB-01,P-014,Jolly Roger Foil,Foil
+799397,PRB01-P029V2,PRB01 - The Best,Bartolomeo (P-029) (V.2),Promo,landed,p-029_586560_foil,586560,PRB-01,P-029,Jolly Roger Foil,Foil
+799416,PRB01-ST01-006V2,PRB01 - The Best,Tony Tony.Chopper (ST01-006) (V.2),Common,landed,st01-006_586180_foil,586180,PRB-01,ST01-006,Jolly Roger Foil,Foil
+799417,PRB01-ST01-006V3,PRB01 - The Best,Tony Tony.Chopper (ST01-006) (V.3),Common,landed,st01-006_593574_foil,593574,PRB-01,ST01-006,Full Art,Foil
+799418,PRB01-ST01-006V4,PRB01 - The Best,Tony Tony.Chopper (ST01-006) (V.4),Alternate Art,landed,st01-006_593575_foil,593575,PRB-01,ST01-006,Alternate Art,Foil
+799419,PRB01-ST01-014V2,PRB01 - The Best,Guard Point (ST01-014) (V.2),Common,landed,st01-014_593576_foil,593576,PRB-01,ST01-014,Jolly Roger Foil,Foil
+799421,PRB01-ST02-004V2,PRB01 - The Best,"Capone""Gang""Bege (ST02-004) (V.2)",Common,landed,st02-004_586894_foil,586894,PRB-01,ST02-004,Jolly Roger Foil,Foil
+799422,PRB01-ST02-004V3,PRB01 - The Best,"Capone""Gang""Bege (ST02-004) (V.3)",Common,landed,st02-004_593578_foil,593578,PRB-01,ST02-004,Full Art,Foil
+799425,PRB01-ST03-005V1,PRB01 - The Best,Dracule Mihawk (ST03-005) (V.3),Common,landed,st03-005_593581_foil,593581,PRB-01,ST03-005,Full Art,Foil
+799424,PRB01-ST03-005V3,PRB01 - The Best,Dracule Mihawk (ST03-005) (V.2),Common,landed,st03-005_593580_foil,593580,PRB-01,ST03-005,Jolly Roger Foil,Foil
+799429,PRB01-ST03-013V3,PRB01 - The Best,Boa Hancock (ST03-013) (V.3),Common,landed,st03-013_593585_foil,593585,PRB-01,ST03-013,Full Art,Foil
+799437,PRB01-ST06-010V2,PRB01 - The Best,Helmeppo (ST06-010) (V.2),Common,landed,st06-010_593673_foil,593673,PRB-01,ST06-010,Jolly Roger Foil,Foil
+799438,PRB01-ST06-010V3,PRB01 - The Best,Helmeppo (ST06-010) (V.3),Common,landed,st06-010_593674_foil,593674,PRB-01,ST06-010,Full Art,Foil
+799439,PRB01-ST06-014V2,PRB01 - The Best,Shockwave (ST06-014) (V.2),Common,landed,st06-014_593675_foil,593675,PRB-01,ST06-014,Jolly Roger Foil,Foil
+799442,PRB01-ST07-007V3,PRB01 - The Best,Charlotte Brulee (ST07-007) (V.3),Common,landed,st07-007_593677_foil,593677,PRB-01,ST07-007,Full Art,Foil
+799448,PRB01-ST12-014V3,PRB01 - The Best,Duval (ST12-014) (V.3),Common,landed,st12-014_593681_foil,593681,PRB-01,ST12-014,Full Art,Foil
+799488,PRB01DON12V3,PRB01 - The Best,Don!! (PRB Kid) (V.3),Don!!,refused,don_586557_foil,586557,PRB-01,DON,"Eustass ""Captain"" Kid Gold",Foil
+799503,PRB01DON27V3,PRB01 - The Best,Don!! (PRB Magellan) (V.3),Don!!,refused,don_586482_foil,586482,PRB-01,DON,Magellan Gold,Foil
+799533,PRB01DON29V3,PRB01 - The Best,Don!! (PRB Vivi) (V.3),Don!!,refused,don_586554_foil,586554,PRB-01,DON,Vivi Gold,Foil
+799518,PRB01DON7V3,PRB01 - The Best,Don!! (PRB Rebecca) (V.3),Don!!,refused,don_586550_foil,586550,PRB-01,DON,Rebecca Gold,Foil
+852306,PRB02-EB01015V2,PRB02 - The Best Vol.2,Scratchmen Apoo (EB01-015) (V.2),Alternate Art,landed,eb01-015_653917_foil,653917,PRB-02,EB01-015,Alternate Art,Foil
+852330,PRB02-OP03008V2,PRB02 - The Best Vol.2,Buggy (OP03-008) (V.2),Uncommon,landed,op03-008_656010_foil,656010,PRB-02,OP03-008,Pirate Foil,Foil
+852338,PRB02-OP04016V2,PRB02 - The Best Vol.2,Bad Manners Kick Course (OP04-016) (V.2),Alternate Art,landed,op04-016_656022_foil,656022,PRB-02,OP04-016,Alternate Art,Foil
+852404,PRB02-OP07040V3,PRB02 - The Best Vol.2,Crocodile (OP07-040) (V.3),Alternate Art,landed,op07-040_656200_foil,656200,PRB-02,OP07-040,Alternate Art,Foil
+852433,PRB02-OP09014V3,PRB02 - The Best Vol.2,Limejuice (OP09-014) (V.3),Alternate Art,landed,op09-014_656038_foil,656038,PRB-02,OP09-014,Alternate Art,Foil
+852483,PRB02-OP10109V2,PRB02 - The Best Vol.2,Basil Hawkins (OP10-109) (V.2),Alternate Art,landed,op10-109_654093_foil,654093,PRB-02,OP10-109,Alternate Art,Foil
+852487,PRB02-OP10114V3,PRB02 - The Best Vol.2,X.Drake (OP10-114) (V.3),Alternate Art,landed,op10-114_656151_foil,656151,PRB-02,OP10-114,Alternate Art,Foil
+852491,PRB02-P044V2,PRB02 - The Best Vol.2,Sabo (P-044) (V.2),Promo,landed,p-044_656163_foil,656163,PRB-02,P-044,Pirate Foil,Foil
+852494,PRB02-P063V3,PRB02 - The Best Vol.2,Jinbe (P-063) (V.3),Promo,landed,p-063_654101_foil,654101,PRB-02,P-063,Alternate Art,Foil
+852520,PRB02-P088V2,PRB02 - The Best Vol.2,Trafalgar Law (P-088) (V.2),Promo,landed,p-088_656226_foil,656226,PRB-02,P-088,Pirate Foil,Foil
+852558,PRB02-ST01011V2,PRB02 - The Best Vol.2,Brook (ST01-011) (V.2),Common,not listed,st01-011_656205_foil,656205,PRB-02,ST01-011,Pirate Foil,Foil
+852572,PRB02-ST13004V2,PRB02 - The Best Vol.2,Edward.Newgate (ST13-004) (V.2),Common,landed,st13-004_656156_foil,656156,PRB-02,ST13-004,Pirate Foil,Foil
+852574,PRB02-ST13007V2,PRB02 - The Best Vol.2,Sabo (ST13-007) (V.2),Common,landed,st13-007_656148_foil,656148,PRB-02,ST13-007,Pirate Foil,Foil
+852576,PRB02-ST13010V2,PRB02 - The Best Vol.2,Portgas.D.Ace (ST13-010) (V.2),Common,landed,st13-010_656140_foil,656140,PRB-02,ST13-010,Pirate Foil,Foil
+852592,PRB02-ST15002V2,PRB02 - The Best Vol.2,Edward.Newgate (ST15-002) (V.2),Alternate Art,landed,st15-002_653838_foil,653838,PRB-02,ST15-002,Alternate Art,Foil
+852596,PRB02-ST16004V2,PRB02 - The Best Vol.2,Shanks (ST16-004) (V.2),Alternate Art,landed,st16-004_653839_foil,653839,PRB-02,ST16-004,Alternate Art,Foil
+852607,PRB02-ST18001V3,PRB02 - The Best Vol.2,Uso-Hachi (ST18-001) (V.3),Alternate Art,landed,st18-001_656031_foil,656031,PRB-02,ST18-001,Alternate Art,Foil
+852617,PRB02-ST21003V2,PRB02 - The Best Vol.2,Sanji (ST21-003) (V.2),Common,landed,st21-003_656000_foil,656000,PRB-02,ST21-003,Pirate Foil,Foil
+852232,PRB02DON-006V3,PRB02 - The Best Vol.2,DON!! (PRB02 - Carrot) (V.3),Don!!,refused,don_655138_foil,655138,PRB-02,DON,Carrot Gold,Foil
+852247,PRB02DON-012V3,PRB02 - The Best Vol.2,DON!! (PRB02 - Kalgara) (V.3),Don!!,refused,don_655740_foil,655740,PRB-02,DON,Kalgara Gold,Foil
+852255,PRB02DON-015V2,PRB02 - The Best Vol.2,DON!! (PRB02 - Lim) (V.2),Don!!,landed,don_655482_foil,655482,PRB-02,DON,Lim,Foil
+852256,PRB02DON-015V3,PRB02 - The Best Vol.2,DON!! (PRB02 - Lim) (V.3),Don!!,refused,don_655483_foil,655483,PRB-02,DON,Lim Gold,Foil
+852261,PRB02DON-017V2,PRB02 - The Best Vol.2,DON!! (PRB02 - Marco) (V.2),Don!!,landed,don_655110_foil,655110,PRB-02,DON,Marco,Foil
+852264,PRB02DON-018V2,PRB02 - The Best Vol.2,DON!! (PRB02 - Nami) (V.2),Don!!,landed,don_655898_foil,655898,PRB-02,DON,Nami,Foil
+852273,PRB02DON-021V2,PRB02 - The Best Vol.2,DON!! (PRB02 - Pudding) (V.2),Don!!,landed,don_655140_foil,655140,PRB-02,DON,Pudding,Foil
+852285,PRB02DON-025V2,PRB02 - The Best Vol.2,DON!! (PRB02 - Smoker) (V.2),Don!!,landed,don_655133_foil,655133,PRB-02,DON,Smoker,Foil
+852286,PRB02DON-025V3,PRB02 - The Best Vol.2,DON!! (PRB02 - Smoker) (V.3),Don!!,refused,don_655132_foil,655132,PRB-02,DON,Smoker Gold,Foil
+852288,PRB02DON-026V2,PRB02 - The Best Vol.2,DON!! (PRB02 - Snakeman) (V.2),Don!!,refused,don_655895_foil,655895,PRB-02,DON,Gear 4 Luffy,Foil
+852295,PRB02DON-028V3,PRB02 - The Best Vol.2,DON!! (PRB02 - Usopp) (V.3),Don!!,refused,don_655911_foil,655911,PRB-02,DON,Usopp Gold,Foil
+701385,RST04014,Reprints,"""Lead Performer """"Disaster"""" (ST04-014)""",Common,landed,st04-014_599796,599796,OP-RP,ST04-014,,Normal
+701386,RST04015,Reprints,Brachio Bomber (ST04-015),Common,refused,st04-015_599785,599785,OP-RP,ST04-015,,Normal
+690966,ST01001V2,ST01 - Starter Deck: Straw Hat Crew,Monkey.D.Luffy (ST01-001) (V.2),Leader,landed,st01-001_412113_foil,412113,ST-01-PRE,ST01-001,,Foil
+864285,ST01001V3,ST01 - Starter Deck: Straw Hat Crew,Monkey.D.Luffy (ST01-001) Pre Errata (V.3),Leader,landed,st01-001_288228_foil,288228,ST-01,ST01-001,,Foil
+690975,ST01006V2,ST01 - Starter Deck: Straw Hat Crew,Tony Tony.Chopper (ST01-006) (V.2),Common,landed,st01-006_416671,416671,ST-01-PRE,ST01-006,,Normal
+690982,ST01009V2,ST01 - Starter Deck: Straw Hat Crew,Nefeltari Vivi (ST01-009) (V.2),Common,landed,st01-009_418080,418080,ST-01-PRE,ST01-009,,Normal
+747879,ST01012V3,ST01 - Starter Deck: Straw Hat Crew,Monkey.D.Luffy (ST01-001) (V.3) (OP05),Super Rare,refused,st01-012_527027_foil,527027,OP05,ST01-012,Alternate Art,Foil
+691014,ST01017V2,ST01 - Starter Deck: Straw Hat Crew,Thousand Sunny (ST01-017) (V.2),Common,landed,st01-017_421107,421107,ST-01-PRE,ST01-017,,Normal
+691015,ST02001V1,ST02 - Starter Deck: Worst Generation,"""Eustass""""Captain""""Kid (ST02-001) (V.1)""",Leader,landed,st02-001_415183_foil,415183,ST-02-PRE,ST02-001,,Foil
+691028,ST02006V2,ST02 - Starter Deck: Worst Generation,Koby (ST02-006) (V.2),Common,landed,st02-006_418354,418354,ST-02-PRE,ST02-006,,Normal
+691033,ST02008V2,ST02 - Starter Deck: Worst Generation,Scratchmen Apoo (ST02-008) (V.2),Common,landed,st02-008_417462,417462,ST-02-PRE,ST02-008,,Normal
+691034,ST02009V2,ST02 - Starter Deck: Worst Generation,Trafalgar Law (ST02-009) (V.2),Super Rare,landed,st02-009_415805_foil,415805,ST-02-PRE,ST02-009,,Foil
+691042,ST02013V2,ST02 - Starter Deck: Worst Generation,"""Eustass""""Captain""""Kid (ST02-013) (V.2)""",Super Rare,landed,st02-013_415523_foil,415523,ST-02-PRE,ST02-013,,Foil
+691099,ST04003V2,ST04 - Starter Deck: Animal Kingdom Pirates,Kaido (ST04-003) (V.2),Super Rare,landed,st04-003_423447_foil,423447,ST-04-PRE,ST04-003,,Foil
+795690,ST16-P-061,ST16 - Starter Deck: Green Uta,Monkey.D.Luffy (P-061),Promo,landed,p-061_580996,580996,ST-16,P-061,,Normal
+891044,ST300015,ST30 - Starter Deck: EX Luffy & Ace,"""The Name of This Era Is """"Whitebeard""""!! (ST30-015) (V.2)""",Common,landed,st30-015_695442_foil,695442,ST-30,ST30-015,,Foil
+787461,STP--041,Special Tournaments Promos,Monkey.D.Luffy (P-041),Promo,landed,p-041_580055_foil,580055,OP-PR,P-041,CS 2024 Participation,Foil
+773423,STP0OP03112,Special Tournaments Promos,Charlotte Pudding (OP03-112),Rare,landed,op03-112_561184_foil,561184,OP-PR,OP03-112,Championship 2024,Foil
+859005,STP0OP13120V1,Special Tournaments Promos,Sabo (OP13-120) (V.1),Secret Rare,landed,op13-120_657113_foil,657113,OP-PR,OP13-120,Store Treasure Cup 2025,Foil
+752054,STP0P008,Special Tournaments Promos,Yamato (P-008),Promo,landed,p-008_525317_foil,525317,OP-PR,P-008,CS 2023 Celebration Pack,Foil
+748121,STP0P037,Special Tournaments Promos,Monkey.D.Luffy (P-037),Alternate Art,landed,p-037_520772_foil,520772,OP-PR,P-037,1st Anniversary Tournament,Foil
+787443,STP0P038V1,Special Tournaments Promos,Trafalgar Law (P-038) (V.1),Promo,landed,p-038_579984_foil,579984,OP-PR,P-038,CS 2024 Event Pack,Foil
+748120,STP0P041,Special Tournaments Promos,Monkey.D.Luffy (P-041),Promo,landed,p-041_520773_foil,520773,OP-PR,P-041,1st Anniversary Tournament,Foil
+787453,STP0P046V1,Special Tournaments Promos,Yamato (P-046) (V.1),Promo,landed,p-046_579987_foil,579987,OP-PR,P-046,CS 2024 Event Pack,Foil
+787456,STP0P064V1,Special Tournaments Promos,Kouzuki Momonosuke (P-064) (V.1),Promo,landed,p-064_579989_foil,579989,OP-PR,P-064,CS 2024 Event Pack,Foil
+828307,STP0P081,Special Tournaments Promos,Dracule Mihawk (P-081),Promo,landed,p-081_634530_foil,634530,OP-PR,P-081,OP11 Release Event Winner,Foil
+817503,STP0P084,Special Tournaments Promos,Buggy (P-084),Promo,landed,p-084_620829_foil,620829,OP-PR,P-084,OP10 Release Event Winner,Foil
+840667,STP0P085V1,Special Tournaments Promos,Jewelry Bonney (P-085) (V.1),Promo,landed,p-085_649736_foil,649736,OP-PR,P-085,Online Regional Finalist Card Set 2025 Vol. 2,Foil
+884252,STP0P104V1,Special Tournaments Promos,Shanks (P-104) (V.1),Promo,landed,p-104_684305_foil,684305,OP-PR,P-104,Winner Pack 2026 Vol. 2,Foil
+884256,STP0P106V1,Special Tournaments Promos,Monkey.D.Luffy (P-106) (V.1),Promo,landed,p-106_684307_foil,684307,OP-PR,P-106,Winner Pack 2026 Vol. 2,Foil
+857363,STP0ST01012V1,Special Tournaments Promos,Monkey.D.Luffy (ST01-012) (V.1),Super Rare,landed,st01-012_657798_foil,657798,OP-PR,ST01-012,3rd Anniversary Winner,Foil
+787459,STP0ST03008V7,Special Tournaments Promos,Trafalgar Law (ST03-008) (V.7),Common,landed,st03-008_579990_foil,579990,OP-PR,ST03-008,CS 2024 Event Pack,Foil
+698864,STP0ST04008V5,Special Tournaments Promos,Jack (ST04-008) (V.5),Common,landed,st04-008_483192_foil,483192,OP-PR,ST04-008,Offline Regional 2023 Finalist,Foil
+752059,STPST01-007,Special Tournaments Promos,Nami (ST01-007),Promo,landed,st01-007_525324_foil,525324,OP-PR,ST01-007,CS 2023 Celebration Pack,Foil
+901347,UP--017,Unnumbered Promos,Gum-Gum Mole Pistol (ST21-017) (V.2),Common,refused,st21-017_712851,712851,OP-PR,ST21-017,Beginners Deck Party [ST-31] - [ST-36],Normal
+828317,UP0EB02019V2,Unnumbered Promos,Roronoa Zoro (EB02-019) (V.2),Rare,landed,eb02-019_641203_foil,641203,OP-PR,EB02-019,Winner Pack 2025 Vol. 3,Foil
+740394,UP0OP01005,Unnumbered Promos,Uta (OP01-005) (V.1),Rare,landed,op01-005_523802_foil,523802,OP-PR,OP01-005,Gift Collection 2023,Foil
+792769,UP0OP01005V2,Unnumbered Promos,Uta (OP01-005) (V.2),Rare,landed,op01-005_564142_foil,564142,OP-PR,OP01-005,Premium Card Collection Uta,Foil
+729803,UP0OP01006,Unnumbered Promos,Otama (OP01-006),Uncommon,landed,op01-006_536170_foil,536170,OP-PR,OP01-006,Japanese 1st Anniversary Set,Foil
+740391,UP0OP01013V1,Unnumbered Promos,Sanji (OP01-013) (V.1),Rare,landed,op01-013_523811_foil,523811,OP-PR,OP01-013,Gift Collection 2023,Foil
+740389,UP0OP01016,Unnumbered Promos,Nami (OP01-016) (V.1),Rare,landed,op01-016_523775_foil,523775,OP-PR,OP01-016,Gift Collection 2023,Foil
+704112,UP0OP01035V1,Unnumbered Promos,Okiku (OP01-035) (V.1),Rare,landed,op01-035_503243,503243,OP-PR,OP01-035,Tournament Pack Vol. 4,Normal
+696708,UP0OP02018,Unnumbered Promos,Marco (OP02-018),Rare,landed,op02-018_483105,483105,OP-PR,OP02-018,Promotion Pack 2023,Normal
+740384,UP0OP02059V3,Unnumbered Promos,Boa Hancock (OP02-059) (V.3),Uncommon,landed,op02-059_523761_foil,523761,OP-PR,OP02-059,Gift Collection 2023,Foil
+729802,UP0OP03013,Unnumbered Promos,Marco (OP03-013),Super Rare,landed,op03-013_536168_foil,536168,OP-PR,OP03-013,Japanese 1st Anniversary Set,Foil
+754932,UP0OP03033V1,Unnumbered Promos,Hatchan (OP03-033) (V.1),Uncommon,landed,op03-033_537440,537440,OP-PR,OP03-033,Tournament Pack Vol. 6,Normal
+754935,UP0OP03044V2,Unnumbered Promos,Kaya (OP03-044) (V.2),Rare,landed,op03-044_537443_foil,537443,OP-PR,OP03-044,Winner Pack Vol. 6,Foil
+737460,UP0OP03070,Unnumbered Promos,Monkey.D.Luffy (OP03-070),Rare,landed,op03-070_517219_foil,517219,OP04,OP03-070,Dash Pack,Foil
+737461,UP0OP03081,Unnumbered Promos,Kalifa (OP03-081),Rare,landed,op03-081_517223_foil,517223,OP04,OP03-081,Dash Pack,Foil
+754936,UP0OP03088V1,Unnumbered Promos,Fukurou (OP03-088) (V.1),Uncommon,landed,op03-088_537444,537444,OP-PR,OP03-088,Tournament Pack Vol. 6,Normal
+762640,UP0OP03089,Unnumbered Promos,Brannew (OP03-089)(V.1),Rare,landed,op03-089_539180_foil,539180,OP-PR,OP03-089,Online Regional 2024 Participant,Foil
+794885,UP0OP03112V1,Unnumbered Promos,Charlotte Pudding (OP03-112) (V.1),Rare,landed,op03-112_583735,583735,OP-PR,OP03-112,Tournament Pack 2024 Oct.-Dec.,Normal
+754938,UP0OP03116V1,Unnumbered Promos,Shirahoshi (OP03-116) (V.1),Uncommon,landed,op03-116_537446,537446,OP-PR,OP03-116,Tournament Pack Vol. 6,Normal
+817581,UP0OP04092V1,Unnumbered Promos,Rebecca (OP04-092) (V.1),Rare,landed,op04-092_622591,622591,OP-PR,OP04-092,Tournament Pack 2025 Vol. 2,Normal
+817582,UP0OP04092V2,Unnumbered Promos,Rebecca (OP04-092) (V.2),Rare,landed,op04-092_622598_foil,622598,OP-PR,OP04-092,Winner Pack 2025 Vol. 2,Foil
+804806,UP0OP05004V1,Unnumbered Promos,Emporio.Ivankov (OP05-004) (V.1),Uncommon,landed,op05-004_599737,599737,OP-PR,OP05-004,Welcome Pack Vol. 1,Normal
+804808,UP0OP05042V1,Unnumbered Promos,Issho (OP05-042) (V.1),Rare,landed,op05-042_599748,599748,OP-PR,OP05-042,Welcome Pack Vol. 1,Normal
+777160,UP0OP05106V1,Unnumbered Promos,Shura (OP05-106) (V.1),Rare,landed,op05-106_548434,548434,OP-PR,OP05-106,Tournament Pack Vol. 7,Normal
+847938,UP0OP07047V2,Unnumbered Promos,Trafalgar Law (OP07-047) (V.2),Rare,landed,op07-047_652236,652236,OP-PR,OP07-047,Welcome Pack Vol. 2,Normal
+848336,UP0OP07048V1,Unnumbered Promos,Donquixote Doflamingo (OP07-048) (V.1),Uncommon,landed,op07-048_648096_foil,648096,OP-PR,OP07-048,Seven Warlords of the Sea Binder Set,Foil
+858772,UP0OP07053V5,Unnumbered Promos,Portgas.D.Ace (OP07-053) (V.5),Rare,landed,op07-053_661701_foil,661701,OP-PR,OP07-053,3rd Anniversary Treasure Campaign Pack,Foil
+806200,UP0OP07080V1,Unnumbered Promos,Kaku (OP07-080) (V.1),Rare,refused,op07-080_607979,607979,OP-PR,OP07-080,Tournament Pack 2025 Vol. 1,Normal
+844363,UP0OP07109V1,Unnumbered Promos,Monkey.D.Luffy (OP07-109) (V.1),Super Rare,landed,op07-109_650706_foil,650706,OP-PR,OP07-109,Illustration Box Vol. 3,Foil
+844366,UP0OP07113V2,Unnumbered Promos,Roronoa Zoro (OP07-113) (V.2),Uncommon,landed,op07-113_650704_foil,650704,OP-PR,OP07-113,Illustration Box Vol. 3,Foil
+828311,UP0OP08062V2,Unnumbered Promos,Charlotte Katakuri (OP08-062) (V.2),Uncommon,landed,op08-062_641198_foil,641198,OP-PR,OP08-062,Winner Pack 2025 Vol. 3,Foil
+844364,UP0OP09034V1,Unnumbered Promos,Perona (OP09-034) (V.1),Rare,landed,op09-034_650727_foil,650727,OP-PR,OP09-034,Illustration Box Vol. 4,Foil
+858773,UP0OP10049V2,Unnumbered Promos,Sabo (OP10-049) (V.2),Rare,refused,op10-049_661702_foil,661702,OP-PR,OP10-049,3rd Anniversary Treasure Campaign Pack,Foil
+854473,UP0OP10111V1,Unnumbered Promos,Monkey.D.Luffy (OP10-111) (V.1),Rare,refused,op10-111_656608,656608,OP-PR,OP10-111,Learn Together Deck Set - Set Sail Event,Normal
+884695,UP0OP10111V2,Unnumbered Promos,Monkey.D.Luffy (OP10-111) (V.2),Rare,landed,op10-111_693122,693122,OP-PR,OP10-111,Welcome Pack 2026 Vol. 1,Normal
+882456,UP0OP120089V1,Unnumbered Promos,Hack (OP12-089) (V.1),Rare,landed,op12-089_686284_foil,686284,OP-PR,OP12-089,Regional Participation Pack 2026 Vol. 1,Foil
+874868,UP0OP120112V3,Unnumbered Promos,Baby 5 (OP12-112) (V.3),Rare,landed,op12-112_657825_foil,657825,OP-PR,OP12-112,Premium Card Collection Best Selection Vol. 5,Foil
+858768,UP0OP13040V1,Unnumbered Promos,I Know You're Strong... So I'll Go All Out from the Very Start!!! (OP13-040) (V.1),Rare,refused,op13-040_661693_foil,661693,OP-PR,OP13-040,3rd Anniversary Treasure Campaign Pack,Foil
+867182,UP0OP14014V1,Unnumbered Promos,"""Eustass""""Captain""""Kid (OP14-014) (V.1)""",Rare,refused,op14-014_672373_foil,672373,OP14-EB04,OP14-014,Dash Pack,Foil
+867184,UP0OP14043V1,Unnumbered Promos,Aladine (OP14-043) (V.1),Rare,landed,op14-043_672375_foil,672375,OP14-EB04,OP14-043,Dash Pack,Foil
+867187,UP0OP14108V1,Unnumbered Promos,Silvers Rayleigh (OP14-108) (V.1),Rare,landed,op14-108_672378_foil,672378,OP14-EB04,OP14-108,Dash Pack,Foil
+883931,UP0OP150023,Unnumbered Promos,Arlong (OP15-023),Rare,landed,op15-023_686291_foil,686291,OP15-EB04,OP15-023,Dash Pack,Foil
+883932,UP0OP150042,Unnumbered Promos,Kyros (OP15-042),Rare,landed,op15-042_686293_foil,686293,OP15-EB04,OP15-042,Dash Pack,Foil
+883934,UP0OP150094,Unnumbered Promos,Roronoa Zoro (OP15-094),Uncommon,landed,op15-094_686295_foil,686295,OP15-EB04,OP15-094,Dash Pack,Foil
+883935,UP0OP150108,Unnumbered Promos,Nami (OP15-108),Rare,landed,op15-108_686296_foil,686296,OP15-EB04,OP15-108,Dash Pack,Foil
+740387,UP0ST01005V1,Unnumbered Promos,Jinbe (ST01-005) (V.1),Common,landed,st01-005_523792_foil,523792,OP-PR,ST01-005,Gift Collection 2023,Foil
+740385,UP0ST01006V2,Unnumbered Promos,Tony Tony.Chopper (ST01-006) (V.2),Common,landed,st01-006_523819_foil,523819,OP-PR,ST01-006,Gift Collection 2023,Foil
+696715,UP0ST01007V1,Unnumbered Promos,Nami (ST01-007) (V.1),Common,landed,st01-007_496999,496999,OP-PR,ST01-007,Tournament Pack Vol. 3 Participant,Normal
+704116,UP0ST01011V1,Unnumbered Promos,Brook (ST01-011) (V.1),Common,landed,st01-011_503244,503244,OP-PR,ST01-011,Tournament Pack Vol. 4,Normal
+740393,UP0ST01013V1,Unnumbered Promos,Roronoa Zoro (ST01-013) (V.1),Super Rare,landed,st01-013_523812_foil,523812,OP-PR,ST01-013,Gift Collection 2023,Foil
+749432,UP0ST02013V1,Unnumbered Promos,Eustass”Captain”Kid (ST02-013) (V.1),Super Rare,landed,st02-013_519816,519816,OP-PR,ST02-013,Tournament Pack Vol. 5,Normal
+743383,UP0ST03003V1,Unnumbered Promos,Crocodile (ST03-003) (V.1),Super Rare,landed,st03-003_519821,519821,OP-PR,ST03-003,Tournament Pack Vol. 5,Normal
+696719,UP0ST03007V1,Unnumbered Promos,Sentomaru (ST03-007) (V.1),Common,landed,st03-007_497003,497003,OP-PR,ST03-007,Tournament Pack Vol. 3 Participant,Normal
+740392,UP0ST03008V1,Unnumbered Promos,Trafalgar Law (ST03-008) (V.1),Common,landed,st03-008_523776_foil,523776,OP-PR,ST03-008,Gift Collection 2023,Foil
+749430,UP0ST04003V1,Unnumbered Promos,Kaido (ST04-003) (V1),Super Rare,landed,st04-003_519823,519823,OP-PR,ST04-003,Tournament Pack Vol. 5,Normal
+696720,UP0ST04010V1,Unnumbered Promos,Who's.Who (ST04-010) (V.1),Common,landed,st04-010_497005,497005,OP-PR,ST04-010,Tournament Pack Vol. 3 Participant,Normal
+823241,UP0ST05002V1,Unnumbered Promos,Ain (ST05-002) (V.1),Promo,landed,st05-002_627320_foil,627320,OP-PR,ST05-002,Premium Card Collection Best Selection Vol. 3,Foil
+704119,UP0ST06006V1,Unnumbered Promos,Tashigi (ST06-006) (V.1),Common,landed,st06-006_503246,503246,OP-PR,ST06-006,Tournament Pack Vol. 4,Normal
+786110,UP0ST10006V1,Unnumbered Promos,Monkey.D.Luffy (ST10-006) (V.1),Super Rare,landed,st10-006_565288_foil,565288,OP-PR,ST10-006,Treasure Booster Set,Foil
+858769,UP0ST10006V3,Unnumbered Promos,Monkey.D.Luffy (ST10-006) (V.3),Super Rare,refused,st10-006_661694_foil,661694,OP-PR,ST10-006,3rd Anniversary Treasure Campaign Pack,Foil
+754826,UP0ST11003,Unnumbered Promos,Backlight (ST11-003),Common,landed,st11-003_532110,532110,OP-PR,ST11-003,Starter Deck 11: Uta Deck Battle,Normal
+823247,UP0ST13012V1,Unnumbered Promos,Makino (ST13-012) (V.1),Common,landed,st13-012_627456_foil,627456,OP-PR,ST13-012,Premium Card Collection Best Selection Vol. 3,Foil
+866568,UP0ST15005V3,Unnumbered Promos,Portgas.D.Ace (ST15-005) (V.3),Super Rare,refused,st15-005_671735_foil,671735,OP-PR,ST15-005,Illustration Box Vol. 5,Foil
+873874,UP0ST180002V1,Unnumbered Promos,O-Nami (ST18-002) (V.1),Common,landed,st18-002_675748_foil,675748,EB03,ST18-002,Dash Pack,Foil

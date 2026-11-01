@@ -1,0 +1,71 @@
+scryfall_id,set,number,name,mtgjson_tcgplayer_product_id,tcgplayer_product_id,cardtrader_blueprint
+245def62-e8f4-4db9-9b0a-c50979c41348,plst,Q06-1,Approach of the Second Sun,,721368,415414
+1356512e-6ec1-4d1a-85dc-681e2c776741,plst,MKC-7,"Marvo, Deep Operative",,721370,415415
+7cf06ce6-8bc0-4511-974f-859cedb727ec,plst,OTJ-8,Claim Jumper,,721371,415416
+d1869426-3dad-4ffb-8ddb-e018f02d6d68,plst,C19-9,Leadership Vacuum,,721372,415417
+e0dc555a-b8cd-45f8-b6af-4860c0e37e8c,plst,NEC-10,Swift Reconfiguration,,721374,415418
+98593ef6-6aff-406d-9d35-d4e4e4fd7dc2,plst,MAT-10,Vesuvan Drifter,,721385,415419
+2d270018-fd57-444b-a58d-9bc993ce1005,plst,NCC-11,Aerial Extortionist,,721386,415420
+01aa7fc8-f9be-485c-bc9c-dc4019d1d1a5,plst,JMP-12,"Inniaz, the Gale Force",,721387,415421
+b835e0c3-7d63-402e-8752-7e55e974b777,plst,NCC-21,Smuggler's Share,,721389,415422
+7d8cd6d0-deb1-45de-a925-88d4bd53db1e,plst,PLS-29,Planeswalker's Mischief,,721390,415423
+33bd5541-0ffb-4e82-ab17-f64ad555ddb6,plst,MRD-36,Fatespinner,210392,721391,415424
+b92419ef-f1a2-42b0-9f77-85c5572f62c8,plst,FRF-36,Jeskai Infiltrator,,721392,415425
+c2fbca4a-c7a9-4faf-bb4e-d28e66042dc3,plst,C17-37,Fractured Identity,,721393,415426
+965976b0-2027-4b31-a295-f414381637f2,plst,UNF-45,Exchange of Words,,721394,415427
+59ae6feb-6456-4a5b-9bfe-fcc56bdde574,plst,MRD-49,Shared Fate,492689,721395,415428
+a9802aee-912f-438c-a91f-cadeae6e9add,plst,C19-52,Aeon Engine,,721396,415429
+d62ea584-2b80-4a0d-83ba-fb13c34e4924,plst,M15-67,Master of Predicaments,,721397,415430
+b7188655-508f-4803-9fd8-0dba3d226249,plst,INV-68,Psychic Battle,,721398,415431
+9da0e2e3-e7bb-409a-a58b-293361595ccc,plst,INR-69,Imprisoned in the Moon,,721399,415432
+b1951e0a-893c-4c89-93c7-601b579acb1d,plst,DSC-73,Ponder,,721401,415433
+b11f0049-41c7-4e9a-bd0c-19cae1ed9e78,plst,IKO-88,Extinction Event,,721403,415434
+77629b3c-2bd3-4f42-9bf0-086ec3e9dcce,plst,OTC-93,Dazzling Sphinx,,721404,415435
+1dd85561-28b9-464c-a1b5-81c3a43a4f38,plst,CLU-93,Rapid Hybridization,,721405,415436
+42a87213-2210-418a-9c48-562c80093a96,plst,MKC-96,Brainstorm,,721406,415437
+81690a2f-29a7-4476-a245-e6c8a9d19757,plst,MKC-112,Nadir Kraken,,721407,415440
+5a34240b-92fd-4e53-89ef-36cb968ed0bd,plst,BLC-127,Arcane Signet,,721408,415441
+b2d2d1eb-628f-49ba-bb61-ce94a0d98fad,plst,MKC-128,Doom Whisperer,,721409,415442
+0f4b203f-7df6-47e2-aa52-3a802ab0fb3a,plst,BLC-130,Command Tower,,721415,415443
+34140807-3029-46ed-b008-10b0e5c7b9dd,plst,BLC-131,Exotic Orchard,,721416,415444
+d8f8567a-7fb3-43f5-88c8-f403cc85fc25,plst,VOW-132,"Toxrill, the Corrosive",,721417,415445
+10dc06d8-02bf-4227-b6c3-a2bda8df3878,plst,BLC-143,Loran of the Third Path,,721418,415446
+67d5197d-031d-4b6b-8aa2-be34d6ca2d9c,plst,CMR-145,Profane Transfusion,,721420,415447
+66ee6102-2490-4469-8237-ac58bf0ede03,plst,BLC-148,Promise of Loyalty,,721421,415448
+5865cede-e19e-4132-8060-862b00c1052a,plst,BLC-154,Skyclave Apparition,,721422,415449
+7691542e-c92d-4e2c-b3c7-cb340ce6c2aa,plst,FDN-166,Time Stop,,721423,415450
+835e569b-93ef-40a8-89fe-6b40c8adb866,plst,C18-178,Enigma Sphinx,,721424,415452
+4ddaa8d0-e266-4a9f-a649-0ccc03d4a346,plst,UNF-178,Space Beleren,,721425,415453
+c05ba178-e1dd-4fed-a8f8-44f52902d57b,plst,MH2-195,Ethersworn Sphinx,,721426,415454
+0cde880b-ecd7-4f1c-a851-c52304b68e85,plst,OTC-217,"Breena, the Demagogue",,721427,415455
+5f7f2661-b37e-4588-bb48-89f0fbd0ed69,plst,MH3-218,Contaminated Landscape,,721428,415456
+2a9ae558-e6cd-4cf6-b204-8ff6f6914d0a,plst,M19-228,Chaos Wand,,721429,415457
+7b06c8a8-6e6d-40a2-b843-e3d6aac3f399,plst,DMU-243,Adarkar Wastes,,721430,415459
+7709fa8a-82cd-4ffe-a033-731c550c694f,plst,OTC-243,Thief of Sanity,,721431,415460
+04936a6a-d032-411e-a18f-ee9ef2293a29,plst,DMU-244,Caves of Koilos,,721432,415461
+9d6fa4ca-8e5c-4f24-8287-88e825ebaceb,plst,DSC-244,Commander's Sphere,,721433,415462
+ebe3272f-93ad-4042-b782-3d37eac37266,plst,MH1-246,Silent Clearing,,721434,415463
+af8c6d4d-8db6-4be6-a496-0743b3530383,plst,DSC-259,Arcane Sanctum,,721436,415465
+904f3dc9-8935-4982-be62-6d5d5dd79b97,plst,BRO-267,Underground River,,721450,415466
+94eceb0c-8c59-45b7-9caa-6f6027733e73,plst,C21-273,Venser's Journal,,721451,415467
+f0ccfbe0-f0bc-4f1e-bab7-a1fc0e6dcf82,plst,OTC-279,Command Beacon,,721452,415468
+5158b6ab-15c2-4abb-93ce-e07d7ca74d4b,plst,MKC-281,Prairie Stream,,721453,415469
+3d1b788e-c982-42f8-9076-20fccb820228,plst,M3C-286,Coalition Relic,,721454,415470
+bafabaa6-7a36-4cb3-81e5-c7bfa87c61e2,plst,DSC-289,Myriad Landscape,,721455,415471
+af99bfed-6e42-41b8-b57c-f15c2e861d57,plst,OTC-290,Drowned Catacomb,,721456,415472
+ed0ac581-ec60-42c6-b802-fc4729d50774,plst,DSC-295,Reliquary Tower,,721457,415473
+fc57bd2a-785c-4025-b713-f07c204c68c0,plst,M3C-300,Mirage Mirror,,721458,415474
+fe5c382c-56a0-4606-9030-3f66e186befd,plst,OTC-301,Isolated Chapel,,721459,415475
+ff07df55-dadf-45ac-bd21-41aa58909c22,plst,BLC-307,Glacial Fortress,,721460,415476
+646a980c-9226-412a-ba58-c2b52a721c99,plst,DSC-307,Temple of Deceit,,721461,415477
+6fc87136-b602-4b96-830e-3262998959f0,plst,DSC-308,Temple of Enlightenment,,721462,415478
+f87aedfe-b5b6-4f97-b58d-da0144443e28,plst,DSC-312,Temple of Silence,,721463,415479
+45e6f929-be9f-4b24-af3b-fae185693a4d,plst,M3C-313,Talisman of Progress,,721464,415480
+a0eac775-5652-406e-9a06-8d20d693098c,plst,M3C-315,Wayfarer's Bauble,,721465,415481
+48e56000-5f03-431a-bc1f-7359aaf439c1,plst,BLC-322,Path of Ancestry,,721466,415482
+0fb7d469-d01a-4633-b06e-70050a5448bc,plst,OTC-325,Sunken Hollow,,721477,415483
+28c2c62c-3767-42b1-bdb7-e8769fe6d543,plst,BLC-345,Terramorphic Expanse,,721479,415485
+aeede3be-9191-4f74-81d8-f487b5658315,plst,M3C-359,Mystic Gate,,721480,415486
+e3160e30-2e25-4ceb-9224-5ddca7342f0d,plst,MOC-380,Skyclave Relic,,721481,415487
+ef59fa4b-a116-431c-a946-31007f0f034d,plst,M3C-409,"Yavimaya, Cradle of Growth",,721482,415488
+513a97a3-dfdd-4e32-9c4c-3d174d797963,plst,LCC-328,Evolving Wilds,,721478,415484

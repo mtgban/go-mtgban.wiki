@@ -1,0 +1,2 @@
+game,tcgplayer_product_id,tcgplayer_name,datastore_set,datastore_number_now,number_should_be,finish,evidence,affects
+fleshandblood,701474,"Reya, the Unyielding (Marvel) - JDG070",PR,SMP005,JDG070,coldfoil,"TCGplayer product name says JDG070 while its Number field says SMP005; Cardmarket files it as 'Reya, the Unyielding (Marvel)' number 070 in the judge promo expansion (5207); SMP005 is the Smash Palace majestic (TCGplayer 648166)","SCG sell list SGL-FAB-PRM-JDG_070-ENC refuses 'unknown variant'"

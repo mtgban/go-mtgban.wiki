@@ -1,0 +1,59 @@
+game,cardmarket_id,cardmarket_name,cardmarket_number,cardmarket_expansion,cardtrader_blueprint,cardtrader_version,guide_trend,guide_low,want,evidence
+lorcana,906561,The Headless Horseman - Cursed Rider (V.1),13,Lorcana Challenge Promos Year 3,410430,13/C2 | Foil,0,5000,C2 #13 foil; TCGplayer has no product (siblings 714566/715979/715981 exist),no backend row by name/number/set/promoType; no TCGplayer catalog product
+lorcana,891468,Maleficent - Monstrous Dragon (V.3),61,Promos Year 3,,,27.2,30,"P3 #61; no TCGplayer product, DLPC has no 61",no backend row by name/number/set/promoType; no TCGplayer catalog product
+lorcana,891469,Maleficent - Monstrous Dragon (V.4),62,Promos Year 3,,,0,300,"P3 #62; no TCGplayer product, DLPC has no 62",no backend row by name/number/set/promoType; no TCGplayer catalog product
+lorcana,891472,Elsa - Exploring the Unknown (V.2),59,Promos Year 3,395329,59/P3,0,26,"P3 #59; no TCGplayer product, DLPC has no 59",no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,898221,Reaping Blade (Cold Foil Golden),407,FAB Promos,392143,Golden Cold Foil,0,0,FAB407,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,899323,Glyph Power Spell (Extended Art Rainbow Foil),277,FAB Promos,403197,Extended Art | Rainbow Foil,53.33,50,FAB441 per CardTrader; Cardmarket numbers it 277 (FAB277 is Glyph Overlay),no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,906893,Starworld Warning (Extended Art Cold Foil),468,FAB Promos,395328,Extended Art | Cold Foil,0,0,FAB468,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,906896,Unbound by Shadow (Extended Art Cold Foil),508,FAB Promos,412601,Extended Art | Cold Foil,0,0,FAB508,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,913888,Circlet of Eternal End (Marvel),491,FAB Promos,401972,Calling Champion | Marvel Promo,0,0,FAB491,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,897551,Gauntlet of Sword and Sorcery (Cold Foil Golden),448,FAB Promos,401926,Golden Cold Foil,0,1269.69,FAB448,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,900359,Obsidian Fire Vein (Cold Foil Golden),452,FAB Promos,404572,Golden Cold Foil | FAB452,0,0,FAB452,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,901907,Plutonic Starplate (Cold Foil Golden),447,FAB Promos,,,0,2469.69,FAB447,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,901908,Paragon Plate (Cold Foil Golden),444,FAB Promos,,,0,0,FAB444,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,901910,Fortitude of Anvilheim (Cold Foil Golden),445,FAB Promos,,,250,0,FAB445,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,901911,Third Eye of the Sphinx (Cold Foil Golden),446,FAB Promos,,,0,2469.69,FAB446,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,917186,"Hammerhead, Harpoon Cannon (Cold Foil Golden)",453,FAB Promos,404573,Golden Cold Foil,0,0,FAB453,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,917187,Aphrodias (Cold Foil Golden),454,FAB Promos,404574,Golden Cold Foil,0,0,FAB454,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,917188,"Scorpio, Comet Tail (Cold Foil Golden)",455,FAB Promos,404575,Golden Cold Foil,0,450,FAB455,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,917189,"Volzar, Meteor Storm (Cold Foil Golden)",456,FAB Promos,404576,Golden Cold Foil,0,499,FAB456,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,917190,Steelbraid Buckler (Cold Foil Golden),457,FAB Promos,417580,Golden Cold Foil,0,250,FAB457,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,917191,Calming Gesture (Cold Foil Golden),458,FAB Promos,417579,Golden Cold Foil,0,610,FAB458,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,917192,Hooves of the Shadowbeast (Cold Foil Golden),459,FAB Promos,404577,Golden Cold Foil,0,400,FAB459,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,917193,Sutcliffe's Suede Hides (Cold Foil Golden),460,FAB Promos,404578,Golden Cold Foil,0,0,FAB460,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,917194,Unicycle (Cold Foil Golden),461,FAB Promos,404579,Golden Cold Foil,0,0,FAB461,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,917195,Carrion Crown (Cold Foil Golden),462,FAB Promos,417577,Golden Cold Foil,0,299,FAB462,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,917196,Embraforged Gauntlet (Cold Foil Golden),463,FAB Promos,417578,Golden Cold Foil,0,0,FAB463,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,890997,"Taipanis, Dracai of Judgement (Regular)",079,Judge Promos,394799,,0,0,JDG079,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,890999,"Theryon, Magister of Justice (Regular)",081,Judge Promos,394801,,0,10,JDG081,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,891001,Brush of Heavenly Rites (Regular),083,Judge Promos,394803,,0,4.99,JDG083,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,804341,Shock Charmers (Regular),258,Rosetta,,,0,69.69,"ROS258 (no CardTrader, no TCGplayer)",no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,804342,Arcanite Skullcap (Regular),259,Rosetta,,,20,0,"ROS259 (no CardTrader, no TCGplayer)",no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,722686,Placeholder Equipment (Rainbow Foil),010,XXX Promos,284725,Rainbow Foil,0,49.99,XXX010,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,764332,Iris of Reality // Galaxxi Black (Regular),016/017,XXX Promos,284731,,1.77,0.46,XXX016//XXX017,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,766950,Prism // Soul Shackle (Regular),012/022,XXX Promos,314647,,0.9,0.46,XXX012//XXX022,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,766951,Boltyn // Spectral Shield (Regular),013/021,XXX Promos,284728,,1,0.46,XXX013//XXX021,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,766952,Levia // Hatchet of Mind (Regular),014/020,XXX Promos,284729,,2.2,0.46,XXX014//XXX020,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,766953,Chane // Hatchet of Body (Regular),015/019,XXX Promos,284730,,0.5,0.46,XXX015//XXX019,no backend row by name/number/set/promoType; no TCGplayer catalog product
+fleshandblood,766954,Ravenous Meataxe // Spectral Shield (Regular),018/021,XXX Promos,284732,,1.04,0.46,XXX018//XXX021,no backend row by name/number/set/promoType; no TCGplayer catalog product
+pokemon,868064,Exp. Share,NXD 87,WCD 2012,321623,WCD 2012 | Shuto Itagaki | 093/105,0,2.95,WCD 2012 Shuto Itagaki 093/105 per CardTrader; no WCD2012 Exp. Share row or TCGplayer product,no backend row by name/number/set/promoType; no TCGplayer catalog product
+pokemon,912746,AZ's Tranquility,CRI 076,Promos,,,0,3.8,CRI 076 promo stamp,no backend row by name/number/set/promoType; no TCGplayer catalog product
+pokemon,912747,AZ's Tranquility,CRI 076,Promos,,,0,226.99,CRI 076 promo stamp,no backend row by name/number/set/promoType; no TCGplayer catalog product
+pokemon,913947,Misty's Vitality,PBL 080,Promos,,,0,6.49,PBL 080 promo stamp,no backend row by name/number/set/promoType; no TCGplayer catalog product
+pokemon,913948,Misty's Vitality,PBL 080,Promos,,,0,67,PBL 080 promo stamp,no backend row by name/number/set/promoType; no TCGplayer catalog product
+pokemon,903004,Celebratory Fanfare,120,MEP Black Star Promos,417422,MEP 120 | Ace Trainer,0,0,MEP 120 Ace Trainer per CardTrader,no backend row by name/number/set/promoType; no TCGplayer catalog product
+pokemon,914431,Celebratory Fanfare,120,MEP Black Star Promos,417424,MEP 120 | Pokémon Game On!,0,0,MEP 120 Pokemon Game On! per CardTrader,no backend row by name/number/set/promoType; no TCGplayer catalog product
+pokemon,728280,Vitality Band,,Play! Pokémon Prize Pack Series Three,259213,SVI 197,0,0,Prize Pack Series Three SVI 197,no backend row by name/number/set/promoType; no TCGplayer catalog product
+yugioh,829739,Anotherverse Stratios (V.1 - Super Rare),001,Yu-Gi-Oh! Championship Prize Cards 2025,341987,Super Rare,302.89,400,25YC-EN001 Super Rare,no backend row by name/number/set/promoType; no TCGplayer catalog product
+yugioh,829740,Anotherverse Stratios (V.2 - Ultra Rare),001,Yu-Gi-Oh! Championship Prize Cards 2025,341990,Ultra Rare,0,3499.99,25YC-EN001 Ultra Rare,no backend row by name/number/set/promoType; no TCGplayer catalog product
+yugioh,903010,Mystical Space Typhoon,,Yu-Gi-Oh! Championship Prize Cards 2025,,,0,80,"25YC prize, no number",no backend row by name/number/set/promoType; no TCGplayer catalog product
+yugioh,903011,Enemy Controller,,Yu-Gi-Oh! Championship Prize Cards 2025,,,0,50,"25YC prize, no number",no backend row by name/number/set/promoType; no TCGplayer catalog product
+yugioh,903933,The Black Goat Laughs,,Yu-Gi-Oh! Championship Prize Cards 2025,,,0,80,25YC prize,no backend row by name/number/set/promoType; no TCGplayer catalog product
+yugioh,903934,Ultimate Slayer,,Yu-Gi-Oh! Championship Prize Cards 2025,,,0,37.99,25YC prize,no backend row by name/number/set/promoType; no TCGplayer catalog product
+yugioh,903935,Branded Fusion,,Yu-Gi-Oh! Championship Prize Cards 2025,,,40,70,25YC prize,no backend row by name/number/set/promoType; no TCGplayer catalog product
+yugioh,903936,Pot of Prosperity,,Yu-Gi-Oh! Championship Prize Cards 2025,,,0,115,25YC prize,no backend row by name/number/set/promoType; no TCGplayer catalog product
+yugioh,903937,Gold Sarcophagus,,Yu-Gi-Oh! Championship Prize Cards 2025,,,0,50,25YC prize,no backend row by name/number/set/promoType; no TCGplayer catalog product
+yugioh,903938,Galaxy-Eyes Photon Dragon,,Yu-Gi-Oh! Championship Prize Cards 2025,,,40,45,25YC prize,no backend row by name/number/set/promoType; no TCGplayer catalog product
+yugioh,903939,Stardust Dragon,,Yu-Gi-Oh! Championship Prize Cards 2025,,,0,120,25YC prize,no backend row by name/number/set/promoType; no TCGplayer catalog product
+yugioh,903940,Zalen the Shackled Dragon,,Yu-Gi-Oh! Championship Prize Cards 2025,,,4.99,40,25YC prize,no backend row by name/number/set/promoType; no TCGplayer catalog product

@@ -1,0 +1,14 @@
+cardtrader_blueprint,name,version,field,cardtrader_value,expected,evidence
+266511,Usopp,Non-Foil | Revision Pack,tcg_player_id,602792,none (602792 is One Piece Demo Deck Cards Usopp OP01-004),Cardmarket sells the Demo Deck copy as 874428 and the Revision Pack copy as 743063
+250488,Charlotte Linlin,,card_market_ids,818081,the ST-07 product (818081 is Unnumbered Promos (V.1)),tcg_player_id 500145 is the ST-07 starter deck printing
+406347,Monkey.D.Luffy,OP-17 Release Event,collector_number,P-110,P-161 (Cardmarket 902483 names P-161),P-110 is the 4th Anniversary print TCGplayer 712742
+406348,Monkey.D.Luffy,OP-17 Release Event | Winner,collector_number,P-110,P-161 (Cardmarket 902485 names P-161),P-110 Winner is TCGplayer 712743
+305534,Overheat,ST-17,tcg_player_id,581008,454617,"TCGplayer deleted 581008 and folded it into 454617 (booster Overheat OP01-086, SKUs Normal and Foil); Cardmarket 794650 is the ST-17 copy"
+305565,Streusen,ST-20,tcg_player_id,581056,500094,"TCGplayer deleted 581056 and folded it into 500094 (booster Streusen OP03-115, SKUs Normal and Foil); Cardmarket 794676 is the ST-20 copy"
+305529,,ST-17,tcg_player_id,581012-581015,deleted TCGplayer product,link to a product absent from tcgcsv group 23492 and mp-search-api (400); the deck copy was folded into the booster product
+305524,,ST-17,tcg_player_id,581012-581015,deleted TCGplayer product,link to a product absent from tcgcsv group 23492 and mp-search-api (400); the deck copy was folded into the booster product
+305528,,ST-17,tcg_player_id,581012-581015,deleted TCGplayer product,link to a product absent from tcgcsv group 23492 and mp-search-api (400); the deck copy was folded into the booster product
+305520,,ST-17,tcg_player_id,581012-581015,deleted TCGplayer product,link to a product absent from tcgcsv group 23492 and mp-search-api (400); the deck copy was folded into the booster product
+305569,,ST-20,tcg_player_id,581057/581058/581060,deleted TCGplayer product,link to a product absent from tcgcsv group 23495 and mp-search-api (400); the deck copy was folded into the booster product
+305566,,ST-20,tcg_player_id,581057/581058/581060,deleted TCGplayer product,link to a product absent from tcgcsv group 23495 and mp-search-api (400); the deck copy was folded into the booster product
+305579,,ST-20,tcg_player_id,581057/581058/581060,deleted TCGplayer product,link to a product absent from tcgcsv group 23495 and mp-search-api (400); the deck copy was folded into the booster product

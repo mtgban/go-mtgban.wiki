@@ -1,0 +1,6 @@
+cardtrader_blueprint,expansion,name,field,cardtrader_value,correct_value,evidence
+415424,Secret Lair Commander Deck: Odds and Ends,Fatespinner,tcg_player_id,721391,210392,"721391 is the sealed 'Secret Lair Drop: The Oddlands: Swamps - Non-Foil Edition'; Scryfall plst MRD-36 maps 210392"
+415428,Secret Lair Commander Deck: Odds and Ends,Shared Fate,tcg_player_id,721395,492689,"721395 is Aeon Engine (The List Reprints #52); Scryfall plst MRD-49 maps 492689"
+415429,Secret Lair Commander Deck: Odds and Ends,Aeon Engine,tcg_player_id,721396,721395,"721396 is the sealed 'Secret Lair Drop: The Oddlands: Swamps - Traditional Foil Edition'; Scryfall plst C19-52 maps 721395"
+415484,Secret Lair Commander Deck: Odds and Ends,Evolving Wilds,collector_number,329,328,"its own tcg_player_id 721478 is 'Evolving Wilds (LCC)' #328; Scryfall plst LCC-328 maps 721478"
+418766,The List - Mystery Booster Commander Edition,Tempt with Bunnies,collector_number,015,13,"its own card_market_id 918072 is Scryfall plst BLC-13's cardmarket_id"
