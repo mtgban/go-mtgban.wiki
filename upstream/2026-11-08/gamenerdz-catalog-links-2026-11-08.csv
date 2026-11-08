@@ -1,0 +1,40 @@
+storefront_id,display_name,feed,problem,linked_record,tcgplayer_id_carried,correct_tcgplayer_id,evidence
+F7wXSTHy4A,Library of Leng - Revised Edition (HP),buylist,product body/link belongs to another card,"body Coldsnap Theme Decks 142 (Legions of Lim-Dul, tcg 82397); sku MTG-3ED-261-HP",,1475,HP price 0.125 vs NM sibling 3.10
+TF5a9nPG5I,Sunglasses of Urza - Unlimited Edition (HP),buylist,product body/link belongs to another card,body FMB1 92 (Yore-Tiller Nephilim); sku MTG-2ED-272-HP,,9218,HP price 0.185 vs NM sibling 28.05
+DXmCWHOa95,Defiler of Vigor - Dominaria United (LP),retail+buylist,product body/link belongs to another card,"Ureni, the Song Unending (PTDM 233s); sku MTG-DMU-160-LP",625796,282804,LP price 8.53 above NM sibling 3.72
+zLr8TApC2a,Pawmot - 076/198 (Line Holo) 76 - SV Scarlet  Violet Promo Cards Holofoil (LP),retail+buylist,product body/link belongs to another card,Sprigatito - 076 (SVP),537971,505050,LP price 12.60 above NM sibling 9.93
+7daFzolNpk,Squirtle 170 - SV Scarlet and Violet 151 Holofoil (HP),buylist,product body/link belongs to another card,body SM - Unbroken Bonds; retail name Gardevoir & Sylveon GX (Secret),189317,502549,HP price 107.25 above NM sibling 84.97
+EngBxi9wWw,Seel 41 - Base Set Shadowless Unlimited(DMG),buylist,product body/link belongs to another card,body Platinum; retail name Ludicolo,86900,107038,DMG price 0.744 vs NM sibling 7.51
+0VlXCwFSJJ,The Weatherseed Treaty - Dominaria United Foil(LP),retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+sIKD0B8doT,Joint Exploration - Dominaria United Foil(LP),retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+z0uaLVBYAV,Arboreal Alliance (LTC-497) - Tales of Middle-earth Commander (Borderless),retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+XqndYB6aR5,Bloodhall Priest (C19-188) - Commander 2019,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+WGMx1BkcDe,Cosi's Trickster (ZEN-045) - Zendikar,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+37SpaQLo4W,Errand-Rider of Gondor (LTR-462) - The Lord of the Rings: Tales of Middle-earth: (Showcase),retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+q8WFGwdzAc,Tranquil Cove (M21-258) - Core Set 2021,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+orzvF2xDrQ,Toadstool Admirer (WOE-192) - Wilds of Eldraine,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+1TzwW4bTNo,Three Wishes (VIS-045) - Visions,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+MBHGVlQmDh,The Ninth Doctor (WHO-432) - Doctor Who: (Extended Art),retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+BGq5v0Da9N,Stockpiling Celebrant (WOE-032) - Wilds of Eldraine,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+1rBycix6Ca,Spit Flame (M19-160) - Core Set 2019,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+jAhkrnE95M,Spellscorn Coven // Take It Back (WOE-237) - Wilds of Eldraine,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+dVKu0eE3G7,Silent Dart (M21-237) - Core Set 2021,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+SlYfRmdGBB,Serra Angel (DMR-271) - Dominaria Remastered,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+GnOZJz6eJp,Gimli's Fury (LTR-582) - The Lord of the Rings: Tales of Middle-earth: (Showcase),retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+FgTUdzsTGo,Gruul Guildgate (RNA-249) - Ravnica Allegiance,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+AHmkbg3rfR,Horizon Canopy (WHO-503) - Doctor Who: (Extended Art),retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+s0c6ROcUqW,Hooded Blightfang (M21-104) - Core Set 2021,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+GOKRocAwhy,"Rakdos, the Showstopper (RNA-199) - Ravnica Allegiance",retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+XBWDOrM1jY,Ranger's Guile (M21-199) - Core Set 2021,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+Fx6v0GBHxH,Reality Shift (WOC-104) - Wilds of Eldraine Commander,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+85HRWl1TGc,Root Snare (M19-199) - Core Set 2019,retail,retail tcgplayer_productId names another card than the display and sku,,,,dropped by the scraper each run
+q4aZCev6lt,Sabo (2nd Anniversary Tournament Winner) (ST13-001) One Piece Promotion Cards Foil,retail,tcgplayer_productId no longer exists on TCGplayer (mp-search-api 400),,600708,,
+y1bv8ZJZCj,Streusen (OP03-115) Starter Deck 20: YELLOW Charlotte Katakuri,retail,tcgplayer_productId no longer exists on TCGplayer (mp-search-api 400),,581056,,
+8Dkc63JRqW,Mimikyu - 081/189 81 - Miscellaneous Cards  Products Holofoil,retail,tcgplayer_productId no longer exists on TCGplayer (mp-search-api 400),,260710,,
+08W3KqIXTj,Eevee SM184/248 - SM Black Star Promos Holofoil,retail,tcgplayer_productId no longer exists on TCGplayer (mp-search-api 400),,189757,,
+6YPPTkQXfd,Jolteon - 169 (Cosmo Holo) - SV Scarlet  Violet Promo Cards Holofoil,retail,tcgplayer_productId no longer exists on TCGplayer (mp-search-api 400),,611828,,
+KxeSHdeeUG,Rayquaza - SWSH029 (Pixel Cosmos Holo) SWSH029 - Miscellaneous Cards  Products Holofoil,retail,tcgplayer_productId no longer exists on TCGplayer (mp-search-api 400),,619563,,
+NB16AWIwJC,N's Reshiram - 116/159 116 - Prize Pack Series Cards Holofoil,retail+buylist,Holofoil product linked to the Normal-only TCGplayer product,,648698,"703846 (Cosmos Holo), if that is the card",Holofoil buys 1.59/3.31 vs Normal 0.01/0.16; both land on the Normal id
+nAZ3GZzuZx,Hop's Snorlax 117 - Prize Pack Series Cards Holofoil,retail+buylist,Holofoil product linked to the Normal-only TCGplayer product,,648657,"703844 (Cosmos Holo), if that is the card",Holofoil buys 1.59/3.31 vs Normal 0.01/0.16; both land on the Normal id
+AORg0uG4uX,Austere Command (PLIST-1015) - The List,buylist,old Scryfall plist number; body scryfall_id deleted on Scryfall (404),scryfall 43f39af2-5bbe-4300-8ac3-1d7be94ab779,,,every PLST origin of the card already has its own product
+u3HcWyD9KE,Swiftfoot Boots (PLIST-271) - The List,buylist,old Scryfall plist number; body scryfall_id deleted on Scryfall (404),scryfall 86c8f973-aff7-4440-83e9-189ff4ea4f4c,,,every PLST origin of the card already has its own product

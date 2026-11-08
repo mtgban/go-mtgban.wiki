@@ -1,0 +1,21 @@
+game,blueprint_id,expansion,name,version,ct_collector_number,ct_tcg_player_id,proposed_tcg_player_id,proposed_collector_number,proposed_name,evidence
+onepiece,408729,Championships Promo,Shachi & Penguin,Championship 26-27 | Celebration Pack,OP14-006,0,710245,ST10-008,,TCGplayer 710245 "Shachi & Penguin (CS 26-27 Celebration Pack)" ST10-008; Cardmarket 904401 (on the blueprint) is ST10-008 V.1
+onepiece,358980,EB-03: Heroines Edition,DON!!,Gold Foil,EB-03-G,0,710746,,,TCGplayer 710746 "DON!! Card (Heroines Special Set) (Gold)"; sibling 358981 (no version) already maps to 710745 (Heroines Special Set); Cardmarket 864647/864648 are its V.1/V.2
+onepiece,419003,Store Tournaments Promos,Nami,Participation,EB03-006,0,727951,,,TCGplayer 727951 "Nami (Heroines Battle Vol.2)"; sibling 419004 Winner lands on 727952 "(Heroines Battle Vol.2 Winner)"
+riftbound,400777,Riftbound x T1 2025 Worlds Champion Collection,Ambessa - The Wolf,Showcase,001,0,716012,T1S001,,Cardmarket 904070 V.1 Showcase S001; Xin Zhao 400778 already maps to T1S002 716016
+riftbound,400779,Riftbound x T1 2025 Worlds Champion Collection,Galio - Indefatigable,Showcase,003,0,716021,T1S003,,same shape as 400778
+riftbound,400780,Riftbound x T1 2025 Worlds Champion Collection,Miss Fortune - Buccaneer,Showcase,004,0,716026,T1S004,,same shape as 400778
+riftbound,400781,Riftbound x T1 2025 Worlds Champion Collection,Seraphine - Not Alone,Showcase,005,0,716035,T1S005,,same shape as 400778
+riftbound,400782,Riftbound x T1 2025 Worlds Champion Collection,Ambessa - The Wolf,Showcase | Signed Serialized,001s,0,716013,T1S001,,Cardmarket 904071 V.2 Signed Showcase S001*; Xin Zhao 400783 already maps to 716018
+riftbound,400784,Riftbound x T1 2025 Worlds Champion Collection,Galio - Indefatigable,Showcase | Signed Serialized,003s,0,716022,T1S003,,same shape as 400783
+riftbound,400785,Riftbound x T1 2025 Worlds Champion Collection,Miss Fortune - Buccaneer,Showcase | Signed Serialized,004s,0,716028,T1S004,,same shape as 400783
+riftbound,400786,Riftbound x T1 2025 Worlds Champion Collection,Seraphine - Not Alone,Showcase | Signed Serialized,005s,0,716036,T1S005,,same shape as 400783
+riftbound,400787,Riftbound x T1 2025 Worlds Champion Collection,Ambessa - The Wolf,Alternate Art,001a,0,716010,T1A001,,TCGplayer 716010 "(T1 Worlds Champion Player Bundle)" T1A 001/005; the only T1 printing left once Showcase and Signed take the T1S pair
+riftbound,400788,Riftbound x T1 2025 Worlds Champion Collection,Xin Zhao - Vigilant,Alternate Art,002a,0,716015,T1A002,,as 400787
+riftbound,400789,Riftbound x T1 2025 Worlds Champion Collection,Galio - Indefatigable,Alternate Art,003a,0,716020,T1A003,,as 400787
+riftbound,400790,Riftbound x T1 2025 Worlds Champion Collection,Miss Fortune - Buccaneer,Alternate Art,004a,0,716024,T1A004,,as 400787
+riftbound,400791,Riftbound x T1 2025 Worlds Champion Collection,Seraphine - Not Alone,Alternate Art,005a,0,716034,T1A005,,as 400787
+pokemon,302130,BW Black Star Promos,Zoroark,Jumbo Oversized | 019,019,0,180717,BW19,,TCGplayer 180717 "Zoroark BW - BW19" (Jumbo Cards PR); Cardmarket 363651 is the Oversized Zoroark 19
+pokemon,396496,League Promos,Rayquaza,053/217 | PXP Stamp,053,0,,153,,Cardmarket 894886 numbers it 153 (Rayquaza 153/217 Ascended Heroes); 053 is a typo. No TCGplayer product yet
+gundam,413906,Newtype Challenge,Sazaby,,GD05-049,0,,,Sazabi,TCGplayer and the datastore spell it Sazabi (GD05-049); no TCGplayer product for the Newtype Challenge print yet
+riftbound,417936,(expansion_id 4522),Ekko - Boy Who Shattered Time,Showcase | Signed,168s,722856,724638,168*,,"TCGplayer 722856 is the unsigned Overnumbered Ekko; 724638 is ""Ekko, Boy Who Shattered Time (Signature)"" 168*; Cardmarket 917486 on the blueprint is the signed row"

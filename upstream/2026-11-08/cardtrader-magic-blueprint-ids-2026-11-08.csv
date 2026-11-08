@@ -1,0 +1,11 @@
+blueprint_id,expansion,name,version,collector_number,field,sent,should_be,evidence
+33476,Portal,Monstrous Growth,1,173a,scryfall_id,d1ec154e-05a1-4309-9cc4-5df9bd05e8ef,0523c816-dddf-4b63-8db8-5e41dc673e5f,retired Scryfall id; card_market_ids 10083 (V.1) is POR 173† on Scryfall/MTGJSON (tcgplayer 720)
+33487,Portal,Elite Cat Warrior,1,163a,scryfall_id,ba8f6096-06c0-4157-bddf-1060df63a595,70a4d16b-5bfc-4e35-8a8e-16cf84f54586,retired Scryfall id; card_market_ids 10072 (V.1) is POR 163† (tcgplayer 21583)
+33507,Portal,Raging Goblin,1,145a,scryfall_id,86508e58-01d5-41d0-885a-2a31c07557ba,6c0fa444-5534-4476-8bfa-78b2364f2dd3,retired Scryfall id; card_market_ids 10135 (V.1) is POR 145† (tcgplayer 21598)
+33534,Portal,Blaze,2,118b,scryfall_id,bdadf141-5d27-42d9-b232-e32aedb9b44a,5ab9da23-624e-4c33-ab5d-82a30015b0e7,retired Scryfall id; card_market_ids 10107 (V.1) is POR 118† (tcgplayer 21582); version/number letter disagree with the Cardmarket V.N
+33558,Portal,Hand of Death,1,96a,scryfall_id,d1261e2d-794d-4205-a644-80fcceef6a9e,64afd70a-cde2-4980-9ec9-275e6198b40f,retired Scryfall id; card_market_ids 10003 (V.1) is POR 96† (tcgplayer 690)
+415428,Secret Lair Commander Deck: Odds and Ends,Shared Fate,,049,tcg_player_id,721395,(none),721395 is Aeon Engine (The List Reprints C19-52); no TCGplayer product sells the deck's Shared Fate; card_market_ids 914141 is right
+415424,Secret Lair Commander Deck: Odds and Ends,Fatespinner,,036,tcg_player_id,721391,(none),721391 is the sealed Secret Lair Drop: The Oddlands: Swamps - Non-Foil Edition
+415424,Secret Lair Commander Deck: Odds and Ends,Fatespinner,,036,card_market_ids,914137,914138,914137 is Jeskai Infiltrator (FRF 36); 914138 is Fatespinner (MRD 36) in the same expansion
+268034,The Lost Caverns of Ixalan Prerelease,Treasure Map // Treasure Cove,,267,blueprint,tcg_player_id 526736,(no such printing),no LCI prerelease Treasure Map on Scryfall (plci/267s) or TCGplayer (526736 deleted); the reprint slot is LCI 267
+415429,Secret Lair Commander Deck: Odds and Ends,Aeon Engine,,,tcg_player_id,721396,721395,721396 is a sealed Secret Lair product; 721395 is Aeon Engine (The List Reprints C19-52)

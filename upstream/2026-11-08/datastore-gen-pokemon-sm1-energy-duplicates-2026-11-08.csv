@@ -1,0 +1,3 @@
+datastore_id,name,set,number,duplicate_of_tcgplayer_product,tcgplayer_name,note
+sm1-168,Psychic Energy,SM01,168,127388,Psychic Energy (2017 Unnumbered),"numbered row has no tcgPlayerId and only Normal; the unnumbered row 127388 carries Normal+Reverse; GN ""168/149 ... Reverse Holofoil"" lands on the Normal-only duplicate"
+sm1-171,Metal Energy,SM01,171,127387,Metal Energy (2017 Unnumbered),same shape
