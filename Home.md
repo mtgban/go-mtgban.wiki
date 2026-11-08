@@ -107,3 +107,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-11-08 sweep
 - [[2026-11-08 I-05 Yu-Gi-Oh Cardmarket links|Sweep-2026-11-08-I-05-Yugioh-Cardmarket-Links]] (mtgban/go-mtgban#1432)
+- [[Card Game Corner evidence (I-08)|Sweep-2026-11-08-I-08]] (mtgban/go-mtgban#1434)
