@@ -104,3 +104,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Card Game Corner: refused listings placed by image, SKU and number|CardGameCorner-Bridge-Routing]] (mtgban/go-mtgban#1362)
 - [[Card Game Corner Magic Promo shelves (go-mtgban#1367)|CGC-Magic-Promo-Shelf]] (mtgban/go-mtgban#1367)
 - [[Game Nerdz Pokemon stated finish and UMP Hobbit moves|Gamenerdz-Pokemon-Stated-Finish]] (mtgban/go-mtgban#1372)
+
+## 2026-11-08 sweep
+- [[2026-11-08 I-05 Yu-Gi-Oh Cardmarket links|Sweep-2026-11-08-I-05-Yugioh-Cardmarket-Links]] (mtgban/go-mtgban#1432)
