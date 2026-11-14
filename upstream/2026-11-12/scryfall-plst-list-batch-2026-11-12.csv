@@ -1,0 +1,4 @@
+target,set,collector_number,card,scryfall_tcgplayer_id,tcgplayer_product,tcgplayer_name,tcgplayer_number,second_witness,issue,send
+scryfall,plst,(missing) J25-231,Nyx-Fleece Ram,,730004,Nyx-Fleece Ram (J25),231,Card Kingdom sku MJ25-0231 (Mystery Booster/The List),no plst row for the Foundations Jumpstart reprint; Card Kingdom's listing falls back to plst A25-26,hold (TCGplayer created 2026-11-03)
+scryfall,plst,2XM-40,Apprentice Wizard,726499,726499,Apprentice Wizard (DRK),,TCGplayer also lists 729983 Apprentice Wizard (2XM) #40; Card Kingdom sku MDRK-021,the plst row carries the DRK product's id while TCGplayer sells a DRK and a 2XM copy; one of the two has no row,yes
+scryfall,plst,TD2-62,Plaguemaw Beast,727098,727098,Plaguemaw Beast,87,Card Kingdom sku MMBS-087,TCGplayer and Card Kingdom number the List copy MBS-87; Scryfall files it TD2-62,yes
