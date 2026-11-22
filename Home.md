@@ -122,3 +122,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Cardmarket tables 2026-11-22: per-product evidence|Sweep-2026-11-22-Cardmarket-Tables]] (mtgban/go-mtgban#1499)
 - [[Manaleak: promo land shelves and emblem titles (2026-11-22)|Sweep-2026-11-22-Manaleak]] (mtgban/go-mtgban#1500)
 - [[Card Trader 2026-11-22: per-listing moves|Sweep-2026-11-22-Card-Trader]] (mtgban/go-mtgban#1501)
+- [[MBC paper foils filed as Arena: per-listing replay|Sweep-2026-11-22-MBC-paper-foils]] (mtgban/go-mtgban#1503)
