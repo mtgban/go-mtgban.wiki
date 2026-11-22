@@ -32,7 +32,7 @@ bantool also merges `onePieceEventLinks` into Card Game Corner's One Piece
 bridge. None of today's 3,956 captured Card Game Corner One Piece listings
 names 708380, 762653, 867186 or 902492, so nothing moves there.
 
-**Pokemon.** For each of the 22 witnessed rows, three sources agree: the
+**Pokemon.** For each of the 22 linked rows, three sources agree: the
 CardTrader version, exactly one free row the CardTrader version names, and the
 TCGplayer product name. Every target printing is held by exactly one product.
 
@@ -87,12 +87,12 @@ counts the other two Ultra Ball MEG 131 products as twins:
 - 861240, the LAIC 2025 copy (added 2025-11-27)
 - 887449, avg7 EUR 900, likely the EUIC Top 8
 
-Both were held back pending a witness. TCGMarket has no price for 710547, the
+Both were held back until another source confirms them. TCGMarket has no price for 710547, the
 EUIC Top 8 row. The shelf line still counts them among its twins, but the
 named "no printing for 861240 ... Promos+++" line goes away. Named refusal
 lines go from 5 to 3.
 TCGplayer has no Latin America Ultra Ball 131 product, so 861240 has nothing to
-link to, and 887449 -> 710547 has no price witness; neither is linked.
+link to, and 887449 -> 710547 has no price to confirm it; neither is linked.
 
 Heads-up for the next spread audit: 854291 Yveltal lands on 659592, where
 TCGMarket says 38.30 USD against Cardmarket's 2.46 EUR trend. CardTrader
