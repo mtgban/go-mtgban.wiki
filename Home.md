@@ -120,3 +120,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Vegas Singles: Hippolink finishes and Art Series (2026-11-22)|Sweep-2026-11-22-Vegas-Singles]] (mtgban/go-mtgban#1495)
 - [[Hareruya replay 2026-11-22|Hareruya-Replay-2026-11-22]] (mtgban/go-mtgban#1497)
 - [[Cardmarket tables 2026-11-22: per-product evidence|Sweep-2026-11-22-Cardmarket-Tables]] (mtgban/go-mtgban#1499)
+- [[Manaleak: promo land shelves and emblem titles (2026-11-22)|Sweep-2026-11-22-Manaleak]] (mtgban/go-mtgban#1500)
