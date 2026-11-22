@@ -1,0 +1,2 @@
+source,set_code,number,uuid,scryfall_id_prefix,name,field,current,proposed,evidence
+mtgjson/scryfall,SLD,681,f3ea40cd-c702-560d-a7a6-6dbe3a5b7751,,Shadowborn Apostle,mcmId,760228,708378,"Cardmarket SLD has Shadowborn Apostle V.7 (708378, #681) and V.8 (760228, #681); both SLD 681 and SLD 681Phi (2c28317d, stepandcompleat) carry mcmId 760228, so an id lookup cannot tell them apart"

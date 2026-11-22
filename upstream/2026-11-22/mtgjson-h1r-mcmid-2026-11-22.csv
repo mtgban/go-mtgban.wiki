@@ -1,0 +1,3 @@
+source,set,number,name,field,current,proposed,evidence
+scryfall/mtgjson,H1R,21,Force of Vigor,cardmarket_id (mcmId),567757,566871,"567757 is Cardmarket's 'Force of Vigor (V.2)', the foil-etched product of Modern Horizons: Retro Frame Cards; the other 38 H1R cards carry their (V.1) product, and 566871 'Force of Vigor (V.1)' is the plain foil"
+scryfall/mtgjson,H1R,31,Sword of Sinew and Steel,cardmarket_id (mcmId),567767,566792,"567767 is 'Sword of Sinew and Steel (V.2)', the foil-etched product; 566792 '(V.1)' is the plain foil, matching the other 38 H1R cards"

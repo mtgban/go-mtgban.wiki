@@ -1,0 +1,6 @@
+vendor,product_id,vendor_wording,problem,catalog_printing,evidence
+mintcard,885557,"Jhoira of the Ghitu (Duel Decks: Speed vs. Cunning) [Mystery Booster/The List]","origin deck misnamed: Jhoira is in Duel Decks: Mind vs. Might (DDS 1), never in Speed vs. Cunning (DDN)",PLST DDS-1,"backend: DDS|1 and PLST|DDS-1 hold Jhoira; DDN holds none"
+hareruya,30644,"【Foil】《アゾリウスのギルド魔道士/Azorius Guildmage》(プレリリース)[DIS-P]","called a prerelease promo; the only Dissension promo printing is the launch/release foil",PDIS 141★,"TCGplayer 38417 'Launch Party & Release Event Promos'; PDIS 141★ promoTypes=[release]"
+hareruya,196425,"【EN】【Foil】(7124)■ボーダーレス■《加工/Fabricate》[SLD]","foil listing of a printing made only in nonfoil",SLD 7124 nonfoil,"TCGplayer 704195 has only Normal SKUs; datastore SLD|7124 nonfoil only"
+hareruya,155949,"【EN】《多彩なるサルマン/Saruman of Many Colors》(Store Championship)[LTR-P] (buylist)","nonfoil wording on a foil-only store championship promo already bought as 135134 【Foil】",LTR 300 foil,"same uuid bought twice; TCGplayer 527249 '(Winner)' nonfoil is a separate product MTGJSON does not carry"
+mtgseattle,-,"Mirage ~ Mountain (304); Swamp (312); Forest (293); Portal 1 ~ Mountain (213); Plains (217)","store index in place of collector number",none,"Mirage basics are 331-350, Portal Mountains 207-211 and Plains 196-199; 213 is a Portal Forest"

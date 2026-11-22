@@ -1,0 +1,28 @@
+cardmarket_id,cardmarket_expansion,cardmarket_name,cardmarket_number,cardtrader_blueprint,cardtrader_name,cardtrader_version,printing_id,in_fab_cube_develop,in_tcgplayer_2026_11_21,verdict
+804341,Rosetta,Shock Charmers (Regular),258,,,,,no,no,"cardmarket only (no CardTrader, the-fab-cube or TCGplayer printing): do not mint"
+804342,Rosetta,Arcanite Skullcap (Regular),259,,,,,no,no,"cardmarket only (no CardTrader, the-fab-cube or TCGplayer printing): do not mint"
+901910,FAB Promos,Fortitude of Anvilheim (Cold Foil Golden),445,,,,,no,no,"cardmarket only; fits the Golden Cold Foil run FAB444-447, confirm before minting"
+899323,FAB Promos,Glyph Power Spell (Extended Art Rainbow Foil),277,403197,Glyph Power Spell,Extended Art | Rainbow Foil,FAB441,no,no,real printing per CardTrader; add row (Cardmarket number 277 is wrong)
+890997,Judge Promos,"Taipanis, Dracai of Judgement (Regular)",079,394799,"Taipanis, Dracai of Judgement",,JDG079,no,no,real printing per CardTrader; add row
+890999,Judge Promos,"Theryon, Magister of Justice (Regular)",081,394801,"Theryon, Magister of Justice",,JDG081,no,no,real printing per CardTrader; add row
+891001,Judge Promos,Brush of Heavenly Rites (Regular),083,394803,Brush of Heavenly Rites,,JDG083,no,no,real printing per CardTrader; add row
+897551,FAB Promos,Gauntlet of Sword and Sorcery (Cold Foil Golden),448,401926,Gauntlet of Sword and Sorcery,Golden Cold Foil,FAB448,no,no,real printing per CardTrader; add row
+898221,FAB Promos,Reaping Blade (Cold Foil Golden),407,392143,Reaping Blade,Golden Cold Foil,FAB407,no,no,real printing per CardTrader; add row
+900359,FAB Promos,Obsidian Fire Vein (Cold Foil Golden),452,404572,Obsidian Fire Vein,Golden Cold Foil | FAB452,FAB452,no,no,real printing per CardTrader; add row
+901907,FAB Promos,Plutonic Starplate (Cold Foil Golden),447,,,,,no,no,"cardmarket only; fits the Golden Cold Foil run FAB444-447, confirm before minting"
+901908,FAB Promos,Paragon Plate (Cold Foil Golden),444,,,,,no,no,"cardmarket only; fits the Golden Cold Foil run FAB444-447, confirm before minting"
+901911,FAB Promos,Third Eye of the Sphinx (Cold Foil Golden),446,,,,,no,no,"cardmarket only; fits the Golden Cold Foil run FAB444-447, confirm before minting"
+906893,FAB Promos,Starworld Warning (Extended Art Cold Foil),468,395328,Starworld Warning,Extended Art | Cold Foil,FAB468,no,no,real printing per CardTrader; add row
+906896,FAB Promos,Unbound by Shadow (Extended Art Cold Foil),508,412601,Unbound by Shadow,Extended Art | Cold Foil,FAB508,no,no,real printing per CardTrader; add row
+917186,FAB Promos,"Hammerhead, Harpoon Cannon (Cold Foil Golden)",453,404573,"Hammerhead, Harpoon Cannon",Golden Cold Foil,FAB453,no,no,real printing per CardTrader; add row
+917187,FAB Promos,Aphrodias (Cold Foil Golden),454,404574,Aphrodias,Golden Cold Foil,FAB454,no,no,real printing per CardTrader; add row
+917188,FAB Promos,"Scorpio, Comet Tail (Cold Foil Golden)",455,404575,"Scorpio, Comet Tail",Golden Cold Foil,FAB455,no,no,real printing per CardTrader; add row
+917189,FAB Promos,"Volzar, Meteor Storm (Cold Foil Golden)",456,404576,"Volzar, Meteor Storm",Golden Cold Foil,FAB456,no,no,real printing per CardTrader; add row
+917190,FAB Promos,Steelbraid Buckler (Cold Foil Golden),457,417580,Steelbraid Buckler,Golden Cold Foil,FAB457,no,no,real printing per CardTrader; add row
+917191,FAB Promos,Calming Gesture (Cold Foil Golden),458,417579,Calming Gesture,Golden Cold Foil,FAB458,no,no,real printing per CardTrader; add row
+917192,FAB Promos,Hooves of the Shadowbeast (Cold Foil Golden),459,404577,Hooves of the Shadowbeast,Golden Cold Foil,FAB459,no,no,real printing per CardTrader; add row
+917193,FAB Promos,Sutcliffe's Suede Hides (Cold Foil Golden),460,404578,Sutcliffe’s Suede Hides,Golden Cold Foil,FAB460,no,no,real printing per CardTrader; add row
+917194,FAB Promos,Unicycle (Cold Foil Golden),461,404579,Unicycle,Golden Cold Foil,FAB461,no,no,real printing per CardTrader; add row
+917195,FAB Promos,Carrion Crown (Cold Foil Golden),462,417577,Carrion Crown,Golden Cold Foil,FAB462,no,no,real printing per CardTrader; add row
+917196,FAB Promos,Embraforged Gauntlet (Cold Foil Golden),463,417578,Embraforged Gauntlet,Golden Cold Foil,FAB463,no,no,real printing per CardTrader; add row
+,FAB Promos,Obsidian Fire Vein (Cold Foil Golden) second number,,404571,Obsidian Fire Vein,Golden Cold Foil | FAB451,FAB451,no,no,"real printing per CardTrader, no Cardmarket product; add row"

@@ -1,0 +1,4 @@
+tcgplayer_id,tcgplayer_name,published_number,printed_number,datastore_uuid,cardmarket_id,cardtrader_blueprint,cardtrader_collector_number,cm_low_eur,evidence
+710248,Sanji (CS 26-27 Top Player Pack Vol. 1),EB04-052,EB02-054,eb04-052_710248_foil,912177,408762,EB02-054,1800,"TCGplayer image 710248 prints EB02-054 (cost 5, 6000, Blocker); Cardmarket and CardTrader number it EB02-054"
+710268,Sanji (CS 26-27 Finalist Card Set Vol. 1),EB04-052,EB02-054,eb04-052_710268_foil,912178,408750,EB02-054,3000,same card as 710248 (Finalist stamp); Cardmarket and CardTrader number it EB02-054
+710269,Sanji (CS 26-27 Winner Card Set Vol. 1),EB04-052,EB02-054,eb04-052_710269_foil,912179,408756,EB02-054w,0,same card as 710248 (Winner stamp); Cardmarket and CardTrader number it EB02-054
