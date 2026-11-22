@@ -124,3 +124,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Card Trader 2026-11-22: per-listing moves|Sweep-2026-11-22-Card-Trader]] (mtgban/go-mtgban#1501)
 - [[MBC paper foils filed as Arena: per-listing replay|Sweep-2026-11-22-MBC-paper-foils]] (mtgban/go-mtgban#1503)
 - [[One Piece set DON!! vs Double Pack DON!! (2026-11-22)|Sweep-2026-11-22-One-Piece-DON-Double-Pack]] (mtgban/go-mtgban#1505)
+- [[Yu-Gi-Oh European 1st Edition prints (2026-11-22 sweep)|Sweep-2026-11-22-Yu-Gi-Oh-European-First-Edition]] (mtgban/go-mtgban#1508)
