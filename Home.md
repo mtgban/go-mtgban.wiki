@@ -116,3 +116,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Card Game Corner: MagicFest, M3C Extras, TRK typo and promo runes|Sweep-2026-11-22-CGC-Magic-Riftbound]] (mtgban/go-mtgban#1491)
 - [[Cardmarket M3C/TMC star foils and T1 Worlds shelf, 2026-11-22|Sweep-2026-11-22-Cardmarket-Star-Foils-T1]] (mtgban/go-mtgban#1492)
 - [[Game Nerdz 2026-11-22: per-listing moves|Sweep-2026-11-22-Game-Nerdz]] (mtgban/go-mtgban#1493)
+- [[Cool Stuff Inc: Riftbound rune promos and Villainous Wrath (2026-11-22)|Sweep-2026-11-22-Cool-Stuff-Inc]] (mtgban/go-mtgban#1494)
