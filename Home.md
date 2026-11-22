@@ -121,3 +121,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Hareruya replay 2026-11-22|Hareruya-Replay-2026-11-22]] (mtgban/go-mtgban#1497)
 - [[Cardmarket tables 2026-11-22: per-product evidence|Sweep-2026-11-22-Cardmarket-Tables]] (mtgban/go-mtgban#1499)
 - [[Manaleak: promo land shelves and emblem titles (2026-11-22)|Sweep-2026-11-22-Manaleak]] (mtgban/go-mtgban#1500)
+- [[Card Trader 2026-11-22: per-listing moves|Sweep-2026-11-22-Card-Trader]] (mtgban/go-mtgban#1501)
