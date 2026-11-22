@@ -111,3 +111,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Sweep 2026-11-08 I-07 Card Game Corner Yu-Gi-Oh and One Piece by image|Sweep-2026-11-08-I-07-CGC-Image]] (mtgban/go-mtgban#1435)
 - [[AbuGames I-16 per-listing moves|AbuGames-I-16-Moves]] (mtgban/go-mtgban#1441)
 - [[Hareruya Magic: per-listing landing changes (PR #1444)|Sweep-2026-11-08-I-14-Hareruya]] (mtgban/go-mtgban#1444)
+
+## 2026-11-22 sweep
+- [[Card Game Corner: MagicFest, M3C Extras, TRK typo and promo runes|Sweep-2026-11-22-CGC-Magic-Riftbound]] (mtgban/go-mtgban#1491)
