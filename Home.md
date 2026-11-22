@@ -119,3 +119,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Cool Stuff Inc: Riftbound rune promos and Villainous Wrath (2026-11-22)|Sweep-2026-11-22-Cool-Stuff-Inc]] (mtgban/go-mtgban#1494)
 - [[Vegas Singles: Hippolink finishes and Art Series (2026-11-22)|Sweep-2026-11-22-Vegas-Singles]] (mtgban/go-mtgban#1495)
 - [[Hareruya replay 2026-11-22|Hareruya-Replay-2026-11-22]] (mtgban/go-mtgban#1497)
+- [[Cardmarket tables 2026-11-22: per-product evidence|Sweep-2026-11-22-Cardmarket-Tables]] (mtgban/go-mtgban#1499)
