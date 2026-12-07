@@ -132,3 +132,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-12-06 sweep
 - [[Cardmarket Magic promo codes, per-product moves|Sweep-2026-12-06-cm-magic-promo-codes]] (mtgban/go-mtgban#1663)
+- [[McDonald's Collection 2026 alias, per-listing landings|Sweep-2026-12-06-pokemon-mcdonalds-2026]] (mtgban/go-mtgban#1665)
