@@ -135,3 +135,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[McDonald's Collection 2026 alias, per-listing landings|Sweep-2026-12-06-pokemon-mcdonalds-2026]] (mtgban/go-mtgban#1665)
 - [[Game Nerdz EB05 ids and Pokemon cross-linked products|Gamenerdz-EB05-Pokemon-Links]] (mtgban/go-mtgban#1668)
 - [[Cardmarket Pokemon promo rows: per-listing moves|Cardmarket-Pokemon-Promo-Rows]] (mtgban/go-mtgban#1670)
+- [[CardTrader promo overrides and graded-slab wording: per-listing moves|CardTrader-Slabs-And-Promo-Overrides]] (mtgban/go-mtgban#1672)
