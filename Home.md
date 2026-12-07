@@ -131,6 +131,7 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Sealed price warning: why some sealed prices are red|Sealed-price-warning]]
 
 ## 2026-12-06 sweep
+- **[[Sweep report, 2026-12-06|Sweep-2026-12-06]]** and its [[upstream CSV reports|Upstream-2026-12-06]], and the [[handoff to the next run|Handoff-2026-12-06]]
 - [[Cardmarket Magic promo codes, per-product moves|Sweep-2026-12-06-cm-magic-promo-codes]] (mtgban/go-mtgban#1663)
 - [[McDonald's Collection 2026 alias, per-listing landings|Sweep-2026-12-06-pokemon-mcdonalds-2026]] (mtgban/go-mtgban#1665)
 - [[Game Nerdz EB05 ids and Pokemon cross-linked products|Gamenerdz-EB05-Pokemon-Links]] (mtgban/go-mtgban#1668)

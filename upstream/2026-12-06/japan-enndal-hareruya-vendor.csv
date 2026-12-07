@@ -1,0 +1,19 @@
+vendor,side,product,vendor_wording,vendor_code,catalog_printing,issue,price_yen
+enndal,buylist,Cyclonic Rift,"【ダブルレインボウ・Foil】【Serial Number】【旧枠】(RVR-MU)Cyclonic Rift",RVR-MU-0312z,RVR 313z,collector number off by one (catalog 313z),160000
+enndal,buylist,Birds of Paradise,"【ダブルレインボウ・Foil】【Serial Number】【旧枠】(RVR-RG)Birds of Paradise",RVR-RG-0333z,RVR 344z,collector number wrong (catalog 344z),180000
+enndal,buylist,Life from the Loam,"【ダブルレインボウ・Foil】【Serial Number】【旧枠】(RVR-RG)Life from the Loam",RVR-RG-0349z,RVR 350z,collector number off by one (catalog 350z),80000
+enndal,buylist,The One Ring,"【ダブルレインボウ・Foil】(LTC-MA)The One Ring/一つの指輪【No.0748】【英語】",LTC-ML-0748,LTR 748z,set named LTC; the serialized poster is LTR 748z,6000000
+enndal,buylist,Tendrils of Agony,"(Promo-PEWK)Tendrils of Agony/苦悶の触手【英語】",Promo-PEWK-2024a-EN,PEWK 2025a,year-number 2024a not in catalog (2025a),600000
+enndal,buylist,Lion's Eye Diamond,"(MIR-RA)Lion's Eye Diamond/ライオンの瞳のダイアモンド【英語】",MIR-RA-307-JP-NM-normal-NM-EN,MIR 307,sku repeats grade and language (JP then EN),110000
+enndal,buylist,Polluted Delta,"【Foil】(ONS-RL)Polluted Delta/汚染された三角州",ONS-RL-321-en-NM-foil,ONS 321,lowercase language en,200000
+enndal,buylist,Counterspell,"【Foil】(SLD-RU)Counterspell/対抗呪文【No.7010】【英語】",SLD-RM-1510-EN-NM-foil,SLD 7010,sku number 1510 disagrees with title No.7010,10000
+enndal,buylist,Goblin Warchief,"(SLD-RR)Goblin Warchief/ゴブリンの戦長【No.1615】【英語】",SLD-RR-1615-EN,none,no SLD 1615 Goblin Warchief in the catalog or on TCGplayer,100
+enndal,buylist,Phyrexian Tower,"(SLD-RL)Dracula's Tomb Phyrexian Tower/ファイレクシアの塔【No.208】【英語】",SLD-RL-208-EN,SLD 208,flavor and card name run together without a separator,6000
+enndal,buylist,Rhystic Study,"(SLD-RU)Unstable Harmonics【No.478】【英語】Rhystic Study/リスティックの研究",SLD-RU-478-EN,SLD 478,flavor name placed before the card name,6000
+enndal,buylist,Pithing Needle,"(SLD-RA)真髄の針/Pithing Needle【英語】",SLD-RA-044-EN,SLD 44,Japanese and English names swapped,50
+enndal,store,Prosper,"(PLIST-MM)秘本に縛られし者、プロスパー",PLIST-MM-0002-EN,PLST,no English name in the title,1999
+enndal,store,Snapdax / Vadrok,"【ショーケース】(IKO-MM)Snapdax, Apex of the Hunt",IKO-alternate-MM-304 / -306,IKO 306 / 308,showcase numbers off by two,299
+enndal,store,Archon of Sun's Grace,"【拡張アート】(THB-RW)Archon of Sun's Grace",THB-alternate-RW-295,THB 298,extended-art number off by three,99
+enndal,buylist,CMM/LTR/MSC/MOM/BLC/SLD foils (32),"【Foil】(CMM-RG)Brood Sliver/繁殖スリヴァー【No.887】【英語】",CMM-RG-887-EN-NM-foil,CMM 887 nonfoil,buys a foil of a printing TCGplayer sells Normal only,
+hareruya,buylist,Void Beckoner,"【EN】【Foil】(373a)■ゴジラ■《虚空の侵略者、スペースゴジラ/Spacegodzilla, Void Invader》//《虚空を招くもの/Void Beckoner》[IKO-BF]",85334,IKO 373A nonfoil Japanese,"English foil of a Japanese-only nonfoil printing",
+enndal,store,Tendrils of Agony,"(Promo-PEWK)Tendrils of Agony【英語】",Promo-PEWK-2024a-EN-NM-foil,PEWK nonfoil,nonfoil offer coded foil beside the real foil at 600000 (finish should be normal),120000

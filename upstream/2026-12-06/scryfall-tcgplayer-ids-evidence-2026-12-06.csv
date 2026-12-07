@@ -1,0 +1,20 @@
+scryfall_id,set,cn,new_tcgplayer_id,evidence
+ec1503bc-b144-4a63-8144-afa3140685db,sld,2734,730221,"TCGplayer ""Demand Answers"" #2734, group ""Secret Lair Drop Series"", product 730221; Klingon reversible card, both faces take the id; TCGplayer products are presale (2026-12-19) but Scryfall already carries ids for siblings 2730-2733, 2739 and 2740 of the same drop"
+37f88e40-2856-41ed-ad38-bef2ce8c46b5,sld,2735,730222,"TCGplayer ""Relentless Assault"" #2735, product 730222; TCGplayer products are presale (2026-12-19) but Scryfall already carries ids for siblings 2730-2733, 2739 and 2740 of the same drop"
+d98867cd-da4c-423f-bfc5-5b2902b0aeaf,sld,2736,730223,"TCGplayer ""Seething Song"" #2736, product 730223; TCGplayer products are presale (2026-12-19) but Scryfall already carries ids for siblings 2730-2733, 2739 and 2740 of the same drop"
+4e5db87d-b0bf-49cf-a30e-3375ea6d4cda,sld,2737,730224,"TCGplayer ""War's Toll"" #2737, product 730224; TCGplayer products are presale (2026-12-19) but Scryfall already carries ids for siblings 2730-2733, 2739 and 2740 of the same drop"
+e547e0fe-b274-4609-a596-d64c9dc46c1c,sld,2738,730225,"TCGplayer ""Warstorm Surge"" #2738, product 730225; TCGplayer products are presale (2026-12-19) but Scryfall already carries ids for siblings 2730-2733, 2739 and 2740 of the same drop"
+8d239a23-9575-4202-804a-cab7c08a546d,lmar,5,725279,"TCGplayer ""Invisible Woman (Borderless)"" #1, group ""Unique and Miscellaneous Promos""; its siblings 725301/725296/725286 are LMAR 6/7/8"
+fb754457-7411-4e12-98a1-a3775a854bec,pmei,2026-30,736111,"TCGplayer ""Archmage of Runes"" #2, group ""Media Promos"", foil sku only"
+f4a5276a-cd4e-4e23-9490-5a3b7e086816,pw26,24,730409,"TCGplayer ""Deep Space Scan (Extended Art)"" #1, group ""Standard Showdown Promos"""
+3cd456d7-a4a1-46e4-bb3f-731debba260c,pf26,12,735423,"TCGplayer ""Fact or Fiction (Extended Art)"" #2, group ""MagicFest Cards"""
+5c8c9efe-8a52-4323-a139-e9f722c2a2ad,pf26,18,730411,"TCGplayer ""Encounter the Unknown (Extended Art)"", group ""MagicFest Cards"", product 730411 (MTGJSON carries it); live Scryfall pf26 18 has no tcgplayer_id; /cards/tcgplayer/730411 is 404"
+2f13f65f-7322-4716-8394-c2ab65713557,pf26,13,735422,"TCGplayer ""Explore (Extended Art)"" #8, group ""MagicFest Cards"", foil sku only"
+37a9336b-c9ac-4548-9b40-28b218722732,trk,566,726438,"729670 is not in the 2026-12-06 TCGplayer catalog; TCGplayer ""Mountain (0566) (Surge Foil)"" #566, group ""Star Trek"", is product 726438"
+9b699da6-abcb-4658-88ed-1eb4304aeb16,unk,20230753,548352,"TCGplayer spells it ""Enole, Perfect Clone"" (product 548352, same oracle text and rarity)"
+1739604c-9fa5-4fea-8add-1516630a46bb,unk,20250638,640239,"TCGplayer spells it ""New Magic Game Plan"" (product 640239); its OracleText reads ""New Magic Game Plus"""
+b167d4d1-e3ce-4bff-be4e-e184ffb99f7f,plst,M21-303,735782,638134 carries the regular-frame number on TCGplayer; TCGplayer added a '(Showcase)' product 735782 (see catalog) for the showcase print Scryfall lists as plst M21-303
+110dd279-0aa1-43a7-a2de-42abde34220f,plst,MID-301,731806,638135 carries the regular-frame number on TCGplayer; TCGplayer added a '(Showcase)' product 731806 (see catalog) for the showcase print Scryfall lists as plst MID-301
+91ae4a21-e22b-4c35-958a-722389e862d8,plst,MAT-67,731812,638176 carries the regular-frame number on TCGplayer; TCGplayer added a '(Showcase)' product 731812 (see catalog) for the showcase print Scryfall lists as plst MAT-67
+e126e30c-c770-4eea-a25d-758f120b6b1a,plst,ONE-287,732639,638178 carries the regular-frame number on TCGplayer; TCGplayer added a '(Showcase)' product 732639 (see catalog) for the showcase print Scryfall lists as plst ONE-287
+b387ece0-8db7-482e-b41b-6c1af74aa136,plst,DMR-24,735784,"TCGplayer ""Savannah Lions (DMR)"", The List Reprints, product 735784; the row has no id"

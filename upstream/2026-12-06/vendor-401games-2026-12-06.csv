@@ -1,0 +1,4 @@
+game,vendor_sku,name,field,current,proposed,evidence
+pokemon,PKM-000-EXK1A-08,Potion (Latias) - 08/10 - Common,tcgplayer_id,85239,88335,TCGplayer 88335 'Potion (Latias)' in EX Trainer Kit 1: Latias & Latios; vendor sends 85239 'Energy Search (Latias)'
+pokemon,PKM-000-EXK1O-008,Potion (Latios) - 08/10 - Common,tcgplayer_id,85239,88336,"TCGplayer 88336 'Potion (Latios)' in EX Trainer Kit 1: Latias & Latios; vendor sends 85239, Energy Search (Latias), the Latias id"
+pokemon,PKM-092-BRI-132TD,Boss's Orders - 132/172 - Rare - Theme Deck Exclusive,tcgplayer_id,219155,279155,"TCGplayer 279155 'Boss's Orders [Cyrus] - 132/172' (Deck Exclusives); vendor sends 219155, one digit off, which is Pikachu 19/68"

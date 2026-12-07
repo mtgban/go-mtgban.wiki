@@ -1,0 +1,14 @@
+number,name,finish,tcgplayer_product,set,cardmarket_product,cardtrader_blueprint,evidence
+JDG079,"Taipanis, Dracai of Judgement",Normal,,Judge Promos,890997,394799,"no TCGplayer product; JDG077/078/080/082/084 exist, 079/081/083 do not"
+JDG081,"Theryon, Magister of Justice",Normal,,Judge Promos,890999,394801,"no TCGplayer product; JDG077/078/080/082/084 exist, 079/081/083 do not"
+JDG083,Brush of Heavenly Rites,Normal,,Judge Promos,891001,394803,"no TCGplayer product; JDG077/078/080/082/084 exist, 079/081/083 do not"
+XXX013 // XXX021,Boltyn // Spectral Shield,Normal,,XXX Promos,766951,284728,"fab-cube and TCGplayer stop at XXX012; numbering per CardTrader (Cardmarket and CardTrader give Prism XXX012, which fab-cube gives to Briar, Warden of Thorns)"
+XXX014 // XXX020,Levia // Hatchet of Mind,Normal,,XXX Promos,766952,284729,"fab-cube and TCGplayer stop at XXX012; numbering per CardTrader (Cardmarket and CardTrader give Prism XXX012, which fab-cube gives to Briar, Warden of Thorns)"
+XXX015 // XXX019,Chane // Hatchet of Body,Normal,,XXX Promos,766953,284730,"fab-cube and TCGplayer stop at XXX012; numbering per CardTrader (Cardmarket and CardTrader give Prism XXX012, which fab-cube gives to Briar, Warden of Thorns)"
+XXX016 // XXX017,Iris of Reality // Galaxxi Black,Normal,,XXX Promos,764332,284731,"fab-cube and TCGplayer stop at XXX012; numbering per CardTrader (Cardmarket and CardTrader give Prism XXX012, which fab-cube gives to Briar, Warden of Thorns)"
+XXX018 // XXX021,Ravenous Meataxe // Spectral Shield,Normal,,XXX Promos,766954,284732,"fab-cube and TCGplayer stop at XXX012; numbering per CardTrader (Cardmarket and CardTrader give Prism XXX012, which fab-cube gives to Briar, Warden of Thorns)"
+XXX022 // XXX012,Soul Shackle // Prism,Normal,,XXX Promos,766950,314647,"fab-cube and TCGplayer stop at XXX012; numbering per CardTrader (Cardmarket and CardTrader give Prism XXX012, which fab-cube gives to Briar, Warden of Thorns)"
+SEA012,Palantir Aeronought,Rainbow Foil,,High Seas,829858,352508,plain Rainbow Foil printing (fab-cube lists only the Normal and the Extended Art Rainbow Foil); prices differ from the extended art
+SEA049,Give No Quarter,Rainbow Foil,,High Seas,829859,352506,plain Rainbow Foil printing (fab-cube lists only the Normal and the Extended Art Rainbow Foil); prices differ from the extended art
+SEA085,King Kraken Harpoon,Rainbow Foil,,High Seas,829860,352510,plain Rainbow Foil printing (fab-cube lists only the Normal and the Extended Art Rainbow Foil); prices differ from the extended art
+SEA086,King Shark Harpoon,Rainbow Foil,,High Seas,829861,352512,plain Rainbow Foil printing (fab-cube lists only the Normal and the Extended Art Rainbow Foil); prices differ from the extended art
