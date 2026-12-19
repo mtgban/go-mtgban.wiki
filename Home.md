@@ -138,3 +138,6 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Cardmarket Pokemon promo rows: per-listing moves|Cardmarket-Pokemon-Promo-Rows]] (mtgban/go-mtgban#1670)
 - [[CardTrader promo overrides and graded-slab wording: per-listing moves|CardTrader-Slabs-And-Promo-Overrides]] (mtgban/go-mtgban#1672)
 - [[Cardmarket One Piece: event promos and foreign promos (2026-12-06)|Cardmarket-OnePiece-Event-Promos]] (mtgban/go-mtgban#1674)
+
+## 2026-12-19 sweep
+- [[CardTrader singles: per-listing moves, 2026-12-19|Sweep-2026-12-19-cardtrader-singles]] (mtgban/go-mtgban#1833)
