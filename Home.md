@@ -142,3 +142,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 ## 2026-12-19 sweep
 - [[CardTrader singles: per-listing moves, 2026-12-19|Sweep-2026-12-19-cardtrader-singles]] (mtgban/go-mtgban#1833)
 - [[Sweep 2026-12-19: enndal singles per-listing moves|Sweep-2026-12-19-enndal-singles]] (mtgban/go-mtgban#1836)
+- [[Mana Pool sealed: rows with id 0 placed by set and name (PR #1845)|Sweep-2026-12-19-manapool-sealed-zero-id]] (mtgban/go-mtgban#1845)
