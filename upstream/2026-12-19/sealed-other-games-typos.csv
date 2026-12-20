@@ -1,0 +1,26 @@
+vendor,game,vendor id,vendor name,problem,should be,evidence
+TCGplayer,fleshandblood,495223,Historic Pack 1 Blitz Deck - Bravo,name typo,History Pack 1 Blitz Deck - Bravo,the set is History Pack 1; every other store writes History
+TCGplayer,fleshandblood,495222,Historic Pack 1 Blitz Deck - Dorinthea,name typo,History Pack 1 Blitz Deck - Dorinthea,the set is History Pack 1; every other store writes History
+TCGplayer,fleshandblood,495227,Historic Pack 1 Blitz Deck - Kano,name typo,History Pack 1 Blitz Deck - Kano,the set is History Pack 1; every other store writes History
+TCGplayer,fleshandblood,495225,Historic Pack 1 Blitz Deck - Rhinar,name typo,History Pack 1 Blitz Deck - Rhinar,the set is History Pack 1; every other store writes History
+TCGplayer,fleshandblood,495224,Historic Pack 1 Blitz Deck - Viserai,name typo,History Pack 1 Blitz Deck - Viserai,the set is History Pack 1; every other store writes History
+TCGplayer,fleshandblood,477988,Outsider Blitz Deck - Arakni,name typo,Outsiders Blitz Deck - Arakni,the set is Outsiders
+TCGplayer,fleshandblood,477989,Outsider Blitz Deck - Azalea,name typo,Outsiders Blitz Deck - Azalea,the set is Outsiders
+TCGplayer,fleshandblood,477990,Outsider Blitz Deck - Benji,name typo,Outsiders Blitz Deck - Benji,the set is Outsiders
+TCGplayer,fleshandblood,477991,Outsider Blitz Deck - Katsu,name typo,Outsiders Blitz Deck - Katsu,the set is Outsiders
+TCGplayer,fleshandblood,477992,Outsider Blitz Deck - Riptide,name typo,Outsiders Blitz Deck - Riptide,the set is Outsiders
+TCGplayer,fleshandblood,477993,Outsider Blitz Deck - Uzuri,name typo,Outsiders Blitz Deck - Uzuri,the set is Outsiders
+TCGplayer,onepiece,717407,First Anniversary Event Pack,duplicate product,713275 1st Anniversary Event Pack,same art on both
+CardTrader,onepiece,244177,Romance Dawn Booster Box,wrong tcg_player_id 450086,557280 Romance Dawn - Booster Box (Wave 2 - White),"the blueprint links Cardmarket 691244, the Wave 2 box; 277277 is the Wave 1 box"
+CardTrader,onepiece,423275,The Dominance of God | 4th Anniversary Tournament Pack,duplicate blueprint,424341 4th Anniversary Tournament Pack,same art; 424341 carries the TCGplayer id
+CardTrader,gundam,341522,Starter Deck 02: Wings of Advance Display,wrong tcg_player_id 619114,619112 Starter Deck 02: Wings of Advance Display,"version ""x6 Starter Decks"" is the display; the case holds twelve"
+CardTrader,onepiece,360492,EB-03: Heroines Edition Booster Box Case,wrong card_market_ids 858372,867332,"858372 is the ""(Asia Region Legal)"" case; 867332 is the English one"
+Face to Face Games,riftbound,,Riftbound: League of Legends TCG: Spiritforged - Pre-Rift Kit,wrong tcg_player_id 678690,679041 Spiritforged - Pre-Rift Kit,"its own mkm_id 871891 is the kit; 678690 is the Event Kit, about 1,300 on TCGplayer against a 79.99 CAD ask"
+Face to Face Games,fleshandblood,,Crucible of War 1st Edition Booster Box,wrong mkm_id 605086,605085,"605086 is ""Crucible of War - Unlimited Booster Box"""
+Cardmarket,fleshandblood,656173,Crucible of War Unlimited Edition Case (4 Booster Boxes),duplicate product,678966 Crucible of War - Unlimited Case (4 Booster Boxes),same four-box case of the Unlimited run
+Cardmarket,onepiece,923830,Gift Collection - Heriones (GC-2026),name typo,Gift Collection - Heroines (GC-2026),
+Cardmarket,gundam,908752,Starter Deck: SEED Striker,name typo,Starter Deck: SEED Strike,
+Cardmarket,gundam,909523,Starter Deck Store Promotioal Pack,name typo,Starter Deck Store Promotional Pack,
+Cardmarket,gundam,909669,Assemble Starter Deck: SEED Striker,name typo,Assemble Starter Deck: SEED Strike,
+Cardmarket,gundam,909673,Starter Deck: SEED Striker Deck Pack,name typo,Starter Deck: SEED Strike Deck Pack,
+Bazaar of Magic,fleshandblood,9085885,Flesh and Blood: Blitz Deck Outsiders - Azaela,name typo,Flesh and Blood: Blitz Deck Outsiders - Azalea,

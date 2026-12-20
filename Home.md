@@ -140,6 +140,8 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Cardmarket One Piece: event promos and foreign promos (2026-12-06)|Cardmarket-OnePiece-Event-Promos]] (mtgban/go-mtgban#1674)
 
 ## 2026-12-19 sweep
+
+- **[[Sweep report, 2026-12-19|Sweep-2026-12-19]]** and its [[upstream CSV reports|Upstream-2026-12-19]], and the [[handoff to the next run|Handoff-2026-12-19]]
 - [[CardTrader singles: per-listing moves, 2026-12-19|Sweep-2026-12-19-cardtrader-singles]] (mtgban/go-mtgban#1833)
 - [[Sweep 2026-12-19: enndal singles per-listing moves|Sweep-2026-12-19-enndal-singles]] (mtgban/go-mtgban#1836)
 - [[Mana Pool sealed: rows with id 0 placed by set and name (PR #1845)|Sweep-2026-12-19-manapool-sealed-zero-id]] (mtgban/go-mtgban#1845)

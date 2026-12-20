@@ -1,0 +1,3 @@
+blueprint_id,blueprint_name,linked_tcgplayer_id,linked_product,problem,fix
+314269,Quarter Century Bonanza: Special 3-Pack Tuckbox,605130,the Tuck Box of 5 packs,the blueprint is the 3-pack tuckbox,clear the TCGplayer id: TCGplayer does not list the 3-pack box
+109203,Legendary Duelists: Season 1 Case | 12 Booster Boxes,,,"linked to Cardmarket 453243, ""8x Legendary Duelists: Season 1"", while the name says 12 boxes",correct the name or the Cardmarket link
