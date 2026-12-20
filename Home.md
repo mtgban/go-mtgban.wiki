@@ -141,3 +141,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-12-19 sweep
 - [[CardTrader singles: per-listing moves, 2026-12-19|Sweep-2026-12-19-cardtrader-singles]] (mtgban/go-mtgban#1833)
+- [[Sweep 2026-12-19: enndal singles per-listing moves|Sweep-2026-12-19-enndal-singles]] (mtgban/go-mtgban#1836)
