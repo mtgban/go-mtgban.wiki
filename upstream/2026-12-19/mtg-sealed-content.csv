@@ -1,0 +1,9 @@
+kind,store,id,store_name,product,evidence
+wrong id,CardTrader,164210,Mystery Booster: Convention Edition Booster Box,MB1 Mystery Booster Booster Box (Convention Edition - 2019),"links TCGplayer 217533 and Cardmarket 573877, both already on this product; now on the 2021 box"
+missing product,TCGplayer,592059,Secret Lair Drop: Marvel Superdrop: The Astonishing Foil Bundle,,priced by Mana Pool
+missing product,TCGplayer,592060,Secret Lair Drop: Marvel Superdrop: The Mighty Non-Foil Bundle,,priced by Mana Pool
+missing product,TCGplayer,643597,Secret Lair x Sonic the Hedgehog Superdrop: Super Sonic Bundle (Non-Foil),,priced by Mana Pool
+missing product,TCGplayer,643598,Secret Lair x Sonic the Hedgehog Superdrop: Super Sonic Bundle (Rainbow Foil),,priced by Mana Pool
+missing product,TCGplayer,643599,Secret Lair x Sonic the Hedgehog Superdrop: Sonic 100% Complete Bundle,,priced by Mana Pool
+missing contents,TCGplayer,716801,,MSH Marvel Super Heroes Collector Booster Pack Minimal Packaging,"sealedev logs ""no probabilities found"" 2026-12-19; same pack in minimal packaging so the sibling's collector booster contents apply"
+missing contents,TCGplayer,716800,,SOS Secrets of Strixhaven Collector Booster Pack Minimal Packaging,"sealedev logs ""no probabilities found"" 2026-12-19; same pack in minimal packaging so the sibling's collector booster contents apply"

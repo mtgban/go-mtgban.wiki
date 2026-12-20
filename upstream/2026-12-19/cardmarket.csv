@@ -1,0 +1,11 @@
+game,product_id,name,problem,should_be,evidence
+onepiece,900561,Koala (OP13-019),number in the name is another card,OP13-081,
+onepiece,902485,Monkey.D.Luffy (P-161),image and CardTrader say the OP-17 release event winner,P-110 (duplicate of 904170),
+onepiece,902483,Monkey.D.Luffy (P-161),CardTrader says the OP-17 release event card; image shows P-161,P-110 (duplicate of 904171) or delete,
+fleshandblood,790994,Heatbeat of Candlehold,misspelled name,Heartbeat of Candlehold,
+fleshandblood,656173,Crucible of War Unlimited Edition Case (4 Booster Boxes),duplicate product,678966 Crucible of War - Unlimited Case (4 Booster Boxes),same four-box case of the Unlimited run
+onepiece,923830,Gift Collection - Heriones (GC-2026),name typo,Gift Collection - Heroines (GC-2026),
+gundam,908752,Starter Deck: SEED Striker,name typo,Starter Deck: SEED Strike,
+gundam,909523,Starter Deck Store Promotioal Pack,name typo,Starter Deck Store Promotional Pack,
+gundam,909669,Assemble Starter Deck: SEED Striker,name typo,Assemble Starter Deck: SEED Strike,
+gundam,909673,Starter Deck: SEED Striker Deck Pack,name typo,Starter Deck: SEED Strike Deck Pack,

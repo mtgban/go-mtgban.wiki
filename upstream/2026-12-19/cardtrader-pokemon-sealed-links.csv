@@ -1,5 +1,0 @@
-source,blueprint_id,name,current_value,correct_value,evidence
-cardtrader,258587,Paradox Rift Build & Battle Stadium Box,tcg_player_id 501267 (Obsidian Flames Build & Battle Stadium),tcg_player_id 514070 (Paradox Rift Build & Battle Stadium),store name says Paradox Rift; TCGplayer 501267 is the Obsidian Flames stadium (CardTrader 248444)
-cardtrader,315093,Azure Legends: Kyogre ex Tin {EU Version},name says EU Version,TCGplayer names the product Azure Legends Tin [Kyogre ex] (International Version) id 633082,name only; the same wording on 315094 (Dialga) and 315095 (Xerneas) against TCGplayer 628094 and 633083
-cardtrader,275755,Leafeon VSTAR Special Collection,card_market_ids 604988 (EU Version),card_market_ids 897942 (US Version),its own tcg_player_id 256147 is the US product; Cardmarket names 604988 the EU Version
-cardtrader,275756,Glaceon VSTAR Special Collection,card_market_ids 604989 (EU Version),card_market_ids 897941 (US Version),its own tcg_player_id 256146 is the US product; Cardmarket names 604989 the EU Version

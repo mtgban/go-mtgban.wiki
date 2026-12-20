@@ -1,3 +1,0 @@
-storefront_id,product_id,name,current_tcgplayer_id,correct_tcgplayer_id,evidence
-NB16AWIwJC,342465,N's Reshiram - 116/159 116 - Prize Pack Series Cards Holofoil,648698,703846,"TCGplayer group 22880: 648698 is N's Reshiram - 116/159 with Normal skus only (8882800-04); 703846 is N's Reshiram - 116/159 (Cosmos Holo) with the Holofoil skus (9391389-93); both modified 2026-06-29. The Game Nerdz record still lists Holofoil skus 9122422-26 under 648698, so its id predates TCGplayer's split."
-nAZ3GZzuZx,,Hop's Snorlax 117 - Prize Pack Series Cards Holofoil,,703844,"Feed carries no TCGplayer id; 703844 is the (Cosmos Holo) Holofoil-only product in group 22880."

@@ -1,2 +1,0 @@
-set,number,name,current_mcmId,correct_mcmId,evidence
-PSTX,245s,Velomachus Lorehold,560927,560579,CardTrader links 560927 (V.2) to 245p and 560579 (V.1) to 245s; MTGJSON gives 560927 to both
