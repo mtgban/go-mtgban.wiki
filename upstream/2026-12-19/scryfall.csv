@@ -1,32 +1,51 @@
-name,set,cn,lang,scryfall_id,old_tcgplayer_id,new_tcgplayer_id,tcgplayer_product,note
-Demand Answers // Demand Answers,sld,2734,tlh,ec1503bc-b144-4a63-8144-afa3140685db,,730221,Demand Answers #2734 (Secret Lair Drop Series),
-Relentless Assault // Relentless Assault,sld,2735,tlh,37f88e40-2856-41ed-ad38-bef2ce8c46b5,,730222,Relentless Assault #2735 (Secret Lair Drop Series),
-Seething Song // Seething Song,sld,2736,tlh,d98867cd-da4c-423f-bfc5-5b2902b0aeaf,,730223,Seething Song #2736 (Secret Lair Drop Series),
-War's Toll // War's Toll,sld,2737,tlh,4e5db87d-b0bf-49cf-a30e-3375ea6d4cda,,730224,War's Toll #2737 (Secret Lair Drop Series),
-Warstorm Surge // Warstorm Surge,sld,2738,tlh,e547e0fe-b274-4609-a596-d64c9dc46c1c,,730225,Warstorm Surge #2738 (Secret Lair Drop Series),
-Invisible Woman,lmar,5,en,8d239a23-9575-4202-804a-cab7c08a546d,,725279,Invisible Woman (Borderless) #1 (Unique and Miscellaneous Promos),
-Archmage of Runes,pmei,2026-30,en,fb754457-7411-4e12-98a1-a3775a854bec,,736111,Archmage of Runes #2 (Media Promos),
-Highly Illogical,pw26,17,en,841d539f-4578-489f-b41a-55c884a7a9fe,,730407,Highly Illogical (Extended Art) #2 (Standard Showdown Promos),
-Munitions Enthusiast,pw26,18,en,1750e98f-344d-4fdd-bc9f-2ef239781a24,,730406,Munitions Enthusiast (Extended Art) #6 (Standard Showdown Promos),
-Solemn Simulacrum,pw26,19,en,dceabd88-d8e0-4e19-a625-e8c5b1a2a33a,,730410,Solemn Simulacrum (Extended Art) #7 (Standard Showdown Promos),
-Burst Lightning,pw26,20,en,4a2552ae-a1ef-4558-860f-7b1c0e749f9c,,730408,Burst Lightning (Extended Art) #4 (Standard Showdown Promos),
-Deep Space Scan,pw26,24,en,f4a5276a-cd4e-4e23-9490-5a3b7e086816,,730409,Deep Space Scan (Extended Art) #1 (Standard Showdown Promos),
-Fact or Fiction,pf26,12,en,3cd456d7-a4a1-46e4-bb3f-731debba260c,,735423,Fact or Fiction (Extended Art) #2 (MagicFest Cards),
-Explore,pf26,13,en,2f13f65f-7322-4716-8394-c2ab65713557,,735422,Explore (Extended Art) #8 (MagicFest Cards),
-"Enolc, Perfect Clone",unk,20230753,en,9b699da6-abcb-4658-88ed-1eb4304aeb16,,548352,"Enole, Perfect Clone # (Un-Known Event Playtest Cards)",
-New Magic Game Plus,unk,20250638,en,1739604c-9fa5-4fea-8add-1516630a46bb,,640239,New Magic Game Plan # (Un-Known Event Playtest Cards),
-Search Party Captain,plst,MID-32,en,f445ae68-5540-4c43-b4c4-271df1e84234,,735339,Search Party Captain #32 (The List Reprints),
-Grasping Scoundrel,plst,M19-312,en,27e2cc54-a570-44d1-8463-9af58cd14b15,,735783,Grasping Scoundrel (M19) #312 (The List Reprints),
-Savannah Lions,plst,DMR-24,en,b387ece0-8db7-482e-b41b-6c1af74aa136,,735784,Savannah Lions (DMR) #24 (The List Reprints),
-Swamp,plst,MKM-282,en,43c8e72a-3305-41ee-b2e3-8099d4e91edb,,738887,Swamp (0282) (MKM) #282 (The List Reprints),
-Swamp,plst,LCI-398,en,357bde61-3a24-486f-ab35-8fa4d04515e8,,738890,Swamp (0398) (LCI) #398 (The List Reprints),
-Island,plst,LCI-396,en,5679b9cc-5fee-49bb-8378-09e4943c42c0,,738891,Island (0396) (LCI) #396 (The List Reprints),
-Island,plst,WOE-269,en,21f655c7-d473-40a6-8d22-7c2c5fc9d85a,,738892,Island (0269) (WOE) #269 (The List Reprints),
-Plains,plst,MKM-278,en,4bbce1b2-19f3-43fd-aa08-6cce9c8878a5,,738893,Plains (0278) (MKM) #278 (The List Reprints),
-Plains,plst,LCI-394,en,2c88c670-db47-48de-a1f5-c1a06b1e6ce6,,738894,Plains (0394) (LCI) #394 (The List Reprints),
-Chandra's Magmutt,plst,M21-303,en,b167d4d1-e3ce-4bff-be4e-e184ffb99f7f,638134,735782,Chandra's Magmutt (Showcase) #303 (The List Reprints),
-Dawnhart Rejuvenator,plst,MID-301,en,110dd279-0aa1-43a7-a2de-42abde34220f,638135,731806,Dawnhart Rejuvenator (Showcase) #301 (The List Reprints),
-Kolaghan Warmonger,plst,MAT-67,en,91ae4a21-e22b-4c35-958a-722389e862d8,638176,731812,Kolaghan Warmonger (Showcase) #67 (The List Reprints),
-Quicksilver Fisher,plst,ONE-287,en,e126e30c-c770-4eea-a25d-758f120b6b1a,638178,732639,Quicksilver Fisher (Showcase) #287 (The List Reprints),
-Apprentice Wizard,plst,2XM-40,en,5e253dbc-10b3-4f0e-9bdf-9187b19a7132,726499,729983,Apprentice Wizard (2XM) #40 (The List Reprints),
-"Bruna, Light of Alabaster",phel,208,en,c1995b46-cd88-470d-89ec-37ffb6596348,77445,259704,"Bruna, Light of Alabaster (Open the Helvault) #208 (Oversize Cards)",
+name,set,cn,lang,scryfall_id,field,old,new,evidence
+Demand Answers // Demand Answers,sld,2734,tlh,ec1503bc-b144-4a63-8144-afa3140685db,tcgplayer_id,,730221,TCGplayer product: Demand Answers #2734 (Secret Lair Drop Series)
+Relentless Assault // Relentless Assault,sld,2735,tlh,37f88e40-2856-41ed-ad38-bef2ce8c46b5,tcgplayer_id,,730222,TCGplayer product: Relentless Assault #2735 (Secret Lair Drop Series)
+Seething Song // Seething Song,sld,2736,tlh,d98867cd-da4c-423f-bfc5-5b2902b0aeaf,tcgplayer_id,,730223,TCGplayer product: Seething Song #2736 (Secret Lair Drop Series)
+War's Toll // War's Toll,sld,2737,tlh,4e5db87d-b0bf-49cf-a30e-3375ea6d4cda,tcgplayer_id,,730224,TCGplayer product: War's Toll #2737 (Secret Lair Drop Series)
+Warstorm Surge // Warstorm Surge,sld,2738,tlh,e547e0fe-b274-4609-a596-d64c9dc46c1c,tcgplayer_id,,730225,TCGplayer product: Warstorm Surge #2738 (Secret Lair Drop Series)
+Invisible Woman,lmar,5,en,8d239a23-9575-4202-804a-cab7c08a546d,tcgplayer_id,,725279,TCGplayer product: Invisible Woman (Borderless) #1 (Unique and Miscellaneous Promos)
+Archmage of Runes,pmei,2026-30,en,fb754457-7411-4e12-98a1-a3775a854bec,tcgplayer_id,,736111,TCGplayer product: Archmage of Runes #2 (Media Promos)
+Highly Illogical,pw26,17,en,841d539f-4578-489f-b41a-55c884a7a9fe,tcgplayer_id,,730407,TCGplayer product: Highly Illogical (Extended Art) #2 (Standard Showdown Promos)
+Munitions Enthusiast,pw26,18,en,1750e98f-344d-4fdd-bc9f-2ef239781a24,tcgplayer_id,,730406,TCGplayer product: Munitions Enthusiast (Extended Art) #6 (Standard Showdown Promos)
+Solemn Simulacrum,pw26,19,en,dceabd88-d8e0-4e19-a625-e8c5b1a2a33a,tcgplayer_id,,730410,TCGplayer product: Solemn Simulacrum (Extended Art) #7 (Standard Showdown Promos)
+Burst Lightning,pw26,20,en,4a2552ae-a1ef-4558-860f-7b1c0e749f9c,tcgplayer_id,,730408,TCGplayer product: Burst Lightning (Extended Art) #4 (Standard Showdown Promos)
+Deep Space Scan,pw26,24,en,f4a5276a-cd4e-4e23-9490-5a3b7e086816,tcgplayer_id,,730409,TCGplayer product: Deep Space Scan (Extended Art) #1 (Standard Showdown Promos)
+Fact or Fiction,pf26,12,en,3cd456d7-a4a1-46e4-bb3f-731debba260c,tcgplayer_id,,735423,TCGplayer product: Fact or Fiction (Extended Art) #2 (MagicFest Cards)
+Explore,pf26,13,en,2f13f65f-7322-4716-8394-c2ab65713557,tcgplayer_id,,735422,TCGplayer product: Explore (Extended Art) #8 (MagicFest Cards)
+"Enolc, Perfect Clone",unk,20230753,en,9b699da6-abcb-4658-88ed-1eb4304aeb16,tcgplayer_id,,548352,"TCGplayer product: Enole, Perfect Clone # (Un-Known Event Playtest Cards)"
+New Magic Game Plus,unk,20250638,en,1739604c-9fa5-4fea-8add-1516630a46bb,tcgplayer_id,,640239,TCGplayer product: New Magic Game Plan # (Un-Known Event Playtest Cards)
+Search Party Captain,plst,MID-32,en,f445ae68-5540-4c43-b4c4-271df1e84234,tcgplayer_id,,735339,TCGplayer product: Search Party Captain #32 (The List Reprints)
+Grasping Scoundrel,plst,M19-312,en,27e2cc54-a570-44d1-8463-9af58cd14b15,tcgplayer_id,,735783,TCGplayer product: Grasping Scoundrel (M19) #312 (The List Reprints)
+Savannah Lions,plst,DMR-24,en,b387ece0-8db7-482e-b41b-6c1af74aa136,tcgplayer_id,,735784,TCGplayer product: Savannah Lions (DMR) #24 (The List Reprints)
+Swamp,plst,MKM-282,en,43c8e72a-3305-41ee-b2e3-8099d4e91edb,tcgplayer_id,,738887,TCGplayer product: Swamp (0282) (MKM) #282 (The List Reprints)
+Swamp,plst,LCI-398,en,357bde61-3a24-486f-ab35-8fa4d04515e8,tcgplayer_id,,738890,TCGplayer product: Swamp (0398) (LCI) #398 (The List Reprints)
+Island,plst,LCI-396,en,5679b9cc-5fee-49bb-8378-09e4943c42c0,tcgplayer_id,,738891,TCGplayer product: Island (0396) (LCI) #396 (The List Reprints)
+Island,plst,WOE-269,en,21f655c7-d473-40a6-8d22-7c2c5fc9d85a,tcgplayer_id,,738892,TCGplayer product: Island (0269) (WOE) #269 (The List Reprints)
+Plains,plst,MKM-278,en,4bbce1b2-19f3-43fd-aa08-6cce9c8878a5,tcgplayer_id,,738893,TCGplayer product: Plains (0278) (MKM) #278 (The List Reprints)
+Plains,plst,LCI-394,en,2c88c670-db47-48de-a1f5-c1a06b1e6ce6,tcgplayer_id,,738894,TCGplayer product: Plains (0394) (LCI) #394 (The List Reprints)
+Chandra's Magmutt,plst,M21-303,en,b167d4d1-e3ce-4bff-be4e-e184ffb99f7f,tcgplayer_id,638134,735782,TCGplayer product: Chandra's Magmutt (Showcase) #303 (The List Reprints)
+Dawnhart Rejuvenator,plst,MID-301,en,110dd279-0aa1-43a7-a2de-42abde34220f,tcgplayer_id,638135,731806,TCGplayer product: Dawnhart Rejuvenator (Showcase) #301 (The List Reprints)
+Kolaghan Warmonger,plst,MAT-67,en,91ae4a21-e22b-4c35-958a-722389e862d8,tcgplayer_id,638176,731812,TCGplayer product: Kolaghan Warmonger (Showcase) #67 (The List Reprints)
+Quicksilver Fisher,plst,ONE-287,en,e126e30c-c770-4eea-a25d-758f120b6b1a,tcgplayer_id,638178,732639,TCGplayer product: Quicksilver Fisher (Showcase) #287 (The List Reprints)
+Apprentice Wizard,plst,2XM-40,en,5e253dbc-10b3-4f0e-9bdf-9187b19a7132,tcgplayer_id,726499,729983,TCGplayer product: Apprentice Wizard (2XM) #40 (The List Reprints)
+"Bruna, Light of Alabaster",phel,208,en,c1995b46-cd88-470d-89ec-37ffb6596348,tcgplayer_id,77445,259704,"TCGplayer product: Bruna, Light of Alabaster (Open the Helvault) #208 (Oversize Cards)"
+Dragonscale General,pfrf,11,en,6daabdc2-e8a8-41a6-a9f0-1973d9c31d39,cardmarket_id,272058,272208,"Cardmarket 272208 is ""Dragonscale General (V.2)""; the V.2 products are the intro pack copies, one unbroken run of ids per set; the V.2 picture prints ""Intro Pack"""
+Dragonscale General,pfrf,11s,en,dc2d84b1-c6db-43af-ba8f-b9b90ceee1a3,cardmarket_id,272208,272058,"Cardmarket 272058 is ""Dragonscale General (V.1)""; the V.2 products are the intro pack copies, one unbroken run of ids per set; the V.2 picture prints ""Intro Pack"""
+Sage-Eye Avengers,pfrf,50,en,6720bc67-1aa5-4b80-b497-a8cea0d0e268,cardmarket_id,272067,272210,"Cardmarket 272210 is ""Sage-Eye Avengers (V.2)""; the V.2 products are the intro pack copies, one unbroken run of ids per set"
+Sage-Eye Avengers,pfrf,50s,en,7229fb35-b3b6-4d26-987e-c4c915d53e30,cardmarket_id,272210,272067,"Cardmarket 272067 is ""Sage-Eye Avengers (V.1)""; the V.2 products are the intro pack copies, one unbroken run of ids per set"
+Archfiend of Depravity,pfrf,62,en,b2597820-cbc5-4d68-9219-8cdd15d8e51e,cardmarket_id,272055,272207,"Cardmarket 272207 is ""Archfiend of Depravity (V.2)""; the V.2 products are the intro pack copies, one unbroken run of ids per set"
+Archfiend of Depravity,pfrf,62s,en,1cc7e0cc-e687-4f21-9963-47243c7792b1,cardmarket_id,272207,272055,"Cardmarket 272055 is ""Archfiend of Depravity (V.1)""; the V.2 products are the intro pack copies, one unbroken run of ids per set"
+Flamerush Rider,pfrf,99,en,dedcf285-67a4-48f6-8cb6-8ab8bf12f665,cardmarket_id,272060,272209,"Cardmarket 272209 is ""Flamerush Rider (V.2)""; the V.2 products are the intro pack copies, one unbroken run of ids per set; the V.2 picture prints ""Intro Pack"""
+Flamerush Rider,pfrf,99s,en,23ad58c0-2c0c-4c3f-9346-3f577714039b,cardmarket_id,272209,272060,"Cardmarket 272060 is ""Flamerush Rider (V.1)""; the V.2 products are the intro pack copies, one unbroken run of ids per set; the V.2 picture prints ""Intro Pack"""
+Ankle Shanker,pktk,164,en,4705beb8-2c8b-4a15-aff1-580af3698fcf,cardmarket_id,269697,269591,"Cardmarket 269591 is ""Ankle Shanker (V.2)""; the V.2 products are the intro pack copies, one unbroken run of ids per set; the V.2 picture prints ""Intro Pack"""
+Ankle Shanker,pktk,164s,en,410e4550-edc1-418f-9b4a-95f6c71028f2,cardmarket_id,269591,269697,"Cardmarket 269697 is ""Ankle Shanker (V.1)""; the V.2 products are the intro pack copies, one unbroken run of ids per set; the V.2 picture prints ""Intro Pack"""
+Avalanche Tusker,pktk,166,en,bd8d74ee-a0e6-4111-bb74-9059fbc4b354,cardmarket_id,269705,269590,"Cardmarket 269590 is ""Avalanche Tusker (V.2)""; the V.2 products are the intro pack copies, one unbroken run of ids per set"
+Avalanche Tusker,pktk,166s,en,1a386d18-69f6-4c78-87b1-b9805b73b140,cardmarket_id,269590,269705,"Cardmarket 269705 is ""Avalanche Tusker (V.1)""; the V.2 products are the intro pack copies, one unbroken run of ids per set"
+Ivorytusk Fortress,pktk,179,en,61bf8fd7-a0bd-43f2-85c0-9b4ea06edcfc,cardmarket_id,269670,269589,"Cardmarket 269589 is ""Ivorytusk Fortress (V.2)""; the V.2 products are the intro pack copies, one unbroken run of ids per set"
+Ivorytusk Fortress,pktk,179s,en,c7e9d681-dfc5-4213-b384-79932eeabcc4,cardmarket_id,269589,269670,"Cardmarket 269670 is ""Ivorytusk Fortress (V.1)""; the V.2 products are the intro pack copies, one unbroken run of ids per set"
+Rakshasa Vizier,pktk,193,en,d219feb0-81d2-496a-8c70-0edbf75cbf27,cardmarket_id,269687,269588,"Cardmarket 269588 is ""Rakshasa Vizier (V.2)""; the V.2 products are the intro pack copies, one unbroken run of ids per set; the V.2 picture prints ""Intro Pack"""
+Rakshasa Vizier,pktk,193s,en,6ebba7a8-de3e-42ce-b8be-96281c2c175d,cardmarket_id,269588,269687,"Cardmarket 269687 is ""Rakshasa Vizier (V.1)""; the V.2 products are the intro pack copies, one unbroken run of ids per set; the V.2 picture prints ""Intro Pack"""
+Sage of the Inward Eye,pktk,195,en,fb14f0bb-3ee7-4ff0-b9dc-1c2ab22283e0,cardmarket_id,269679,269587,"Cardmarket 269587 is ""Sage of the Inward Eye (V.2)""; the V.2 products are the intro pack copies, one unbroken run of ids per set; the V.2 picture prints ""Intro Pack"""
+Sage of the Inward Eye,pktk,195s,en,fca25454-6b18-4d37-a069-7d53f5ebdb14,cardmarket_id,269587,269679,"Cardmarket 269679 is ""Sage of the Inward Eye (V.1)""; the V.2 products are the intro pack copies, one unbroken run of ids per set; the V.2 picture prints ""Intro Pack"""
+Velomachus Lorehold,pstx,245s,en,b1c8b04d-00d9-4d01-ae0c-e794d07aa28e,cardmarket_id,560927,560579,Scryfall gives 560927 to both 245s and 245p; CardTrader links 560927 (V.2) to 245p and 560579 (V.1) to 245s
