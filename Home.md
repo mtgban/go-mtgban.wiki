@@ -176,3 +176,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Magic Stronghold names, 2026-12-23|Sweep-2026-12-23-MagicStronghold-Names]] (mtgban/go-mtgban#1928)
 - [[Sweep 2026-12-23 TrollTrader Meld Fronts|Sweep-2026-12-23-TrollTrader-Meld-Fronts]] (mtgban/go-mtgban#1929)
 - [[Ideal808 Limited and Unlimited, 2026-12-23|Sweep-2026-12-23-Ideal808-Limited-Unlimited]] (mtgban/go-mtgban#1930)
+- [[Sweep 2026-12-23: Crystal Commerce stores, gained and moved listings|Sweep-2026-12-23-CrystalCommerce-Shelves]] (mtgban/go-mtgban#1931)
