@@ -148,3 +148,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 
 ## 2026-12-23 sweep
 - [[CardTrader Magic blueprint ids, 2026-12-23|CardTrader-Magic-Blueprint-Ids-2026-12-23]] (mtgban/go-mtgban#1905)
+- [[Manaleak Magic: listings whose printing or finish moves|Sweep-2026-12-23-Manaleak-Magic]] (mtgban/go-mtgban#1906)
