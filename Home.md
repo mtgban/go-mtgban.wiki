@@ -150,3 +150,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[CardTrader Magic blueprint ids, 2026-12-23|CardTrader-Magic-Blueprint-Ids-2026-12-23]] (mtgban/go-mtgban#1905)
 - [[Manaleak Magic: listings whose printing or finish moves|Sweep-2026-12-23-Manaleak-Magic]] (mtgban/go-mtgban#1906)
 - [[Sweep 2026-12-23: TokyoMTG Magic, gained and moved listings|Sweep-2026-12-23-TokyoMTG-Magic]] (mtgban/go-mtgban#1907)
+- [[Sweep 2026-12-23: CardTrader non-Magic, gained and moved listings|Sweep-2026-12-23-CardTrader-Other-Games]] (mtgban/go-mtgban#1908)
