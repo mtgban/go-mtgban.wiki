@@ -159,3 +159,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Sweep 2026-12-23: One Piece PRB01 regular reprints|Sweep-2026-12-23-OnePiece-PRB01-Reprints]] (mtgban/datastore-gen#263)
 - [[Sweep 2026-12-23 Hareruya Magic|Sweep-2026-12-23-Hareruya-Magic]] (mtgban/go-mtgban#1914)
 - [[Sweep 2026-12-23: Bazaar of Magic, Magic|Sweep-2026-12-23-BazaarOfMagic-Magic]] (mtgban/go-mtgban#1915)
+- [[Sweep 2026-12-23: Strike Zone Secret Lair treatments|Sweep-2026-12-23-StrikeZone-Secret-Lair]] (mtgban/go-mtgban#1916)
