@@ -167,3 +167,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Game Nerdz labels, 2026-12-23|Sweep-2026-12-23-GameNerdz-Labels]] (mtgban/go-mtgban#1922)
 - [[Yu-Gi-Oh! sealed store ids settled, 2026-12-23|Sweep-2026-12-23-Sealed-Ids-YuGiOh]] (mtgban/non-mtg-sealed#30)
 - [[Pokemon sealed store ids settled, 2026-12-23|Sweep-2026-12-23-Sealed-Ids-Pokemon]] (mtgban/non-mtg-sealed#31)
+- [[Sealed store ids in four small games, 2026-12-23|Sweep-2026-12-23-Sealed-Ids-Small-Games]] (mtgban/non-mtg-sealed#32)
