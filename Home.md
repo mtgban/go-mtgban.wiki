@@ -161,3 +161,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Sweep 2026-12-23: Bazaar of Magic, Magic|Sweep-2026-12-23-BazaarOfMagic-Magic]] (mtgban/go-mtgban#1915)
 - [[Sweep 2026-12-23: Strike Zone Secret Lair treatments|Sweep-2026-12-23-StrikeZone-Secret-Lair]] (mtgban/go-mtgban#1916)
 - [[Sweep 2026-12-23: Enndal booster foils|Sweep-2026-12-23-Enndal-Booster-Foils]] (mtgban/go-mtgban#1917)
+- [[Sweep 2026-12-23: Cardmarket sealed, products skipped without a line|Sweep-2026-12-23-Cardmarket-Sealed-Skips]] (mtgban/go-mtgban#1919)
