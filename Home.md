@@ -152,3 +152,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Sweep 2026-12-23: TokyoMTG Magic, gained and moved listings|Sweep-2026-12-23-TokyoMTG-Magic]] (mtgban/go-mtgban#1907)
 - [[Sweep 2026-12-23: CardTrader non-Magic, gained and moved listings|Sweep-2026-12-23-CardTrader-Other-Games]] (mtgban/go-mtgban#1908)
 - [[Sweep 2026-12-23: Cardmarket non-Magic, gained and moved products|Sweep-2026-12-23-Cardmarket-Other-Games]] (mtgban/go-mtgban#1909)
+- [[Sweep 2026-12-23: Cardmarket Pokemon and Yu-Gi-Oh|Sweep-2026-12-23-Cardmarket-Pokemon-YuGiOh]] (mtgban/go-mtgban#1910)
