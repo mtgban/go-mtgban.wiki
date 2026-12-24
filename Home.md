@@ -169,3 +169,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Pokemon sealed store ids settled, 2026-12-23|Sweep-2026-12-23-Sealed-Ids-Pokemon]] (mtgban/non-mtg-sealed#31)
 - [[Sealed store ids in four small games, 2026-12-23|Sweep-2026-12-23-Sealed-Ids-Small-Games]] (mtgban/non-mtg-sealed#32)
 - [[Magic sealed store ids settled, 2026-12-23|Sweep-2026-12-23-Sealed-Ids-Magic]] (mtgban/non-mtg-sealed#33)
+- [[One Piece sealed store ids settled, 2026-12-23|Sweep-2026-12-23-Sealed-Ids-OnePiece]] (mtgban/non-mtg-sealed#34)
