@@ -154,3 +154,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Sweep 2026-12-23: Cardmarket non-Magic, gained and moved products|Sweep-2026-12-23-Cardmarket-Other-Games]] (mtgban/go-mtgban#1909)
 - [[Sweep 2026-12-23: Cardmarket Pokemon and Yu-Gi-Oh|Sweep-2026-12-23-Cardmarket-Pokemon-YuGiOh]] (mtgban/go-mtgban#1910)
 - [[Sweep 2026-12-23: Face to Face Games, gained and moved listings|Sweep-2026-12-23-FaceToFaceGames]] (mtgban/go-mtgban#1911)
+- [[Sweep 2026-12-23: Magic language code, TCGplayer ids and neon inks, gained and moved listings|Sweep-2026-12-23-Matcher-Codes-And-Ids]] (mtgban/go-mtgban#1912)
