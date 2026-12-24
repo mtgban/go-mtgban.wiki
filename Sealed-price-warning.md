@@ -19,4 +19,4 @@ The warning is about the product's simulated contents. It is not a claim that th
 
 ## Where it does not
 
-**TCG Median Sales**, the section of Arbitrage that compares a store with what a product recently sold for on TCGplayer, never carries it. The price there is the median of real sales, so how evenly a product's contents simulate has no bearing on it. Any other sealed section for the same product still carries the warning.
+**Median Sales**, the section of Arbitrage that compares a store with what a product recently sold for, never carries it. The price there is the median of real sales, so how evenly a product's contents simulate has no bearing on it. Any other sealed section for the same product still carries the warning.
