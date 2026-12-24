@@ -1,0 +1,19 @@
+store,game,product,title,problem,tcgplayer_id_sent,correct_id_or_datastore_id,evidence
+401games,onepiece,15445489352891,O-Robi - EB05-033 - Rare,wrong TCGplayer id,725858,736391,store picture
+401games,pokemon,7801739706555,Energy Search (Latias) - 09/10 - Common,wrong TCGplayer id,85240,85239,store picture
+401games,pokemon,15593047818427,Eevee - 118/128 - Common - Reverse Holo,wrong TCGplayer id,696833,729819,store picture
+401games,pokemon,15593049817275,Eevee - 117/128 - Common - Reverse Holo,wrong TCGplayer id,696832,729916,store picture
+401games,pokemon,15593062465723,Ultra Ball - 128/128 - Common - Reverse Holo,wrong TCGplayer id,716517,729917,store picture
+401games,pokemon,6202422067387,Charizard - 11/108 - Pre-Release Promo,wrong TCGplayer id,126023,126022,store picture
+401games,magic,6234930610363,Sakura-Tribe Elder - Junior Super Series Promo (Foil) (PSUS),wrong TCGplayer id,38221,662553,store picture
+401games,riftbound,15584780484795,Teemo - Scout (GG EZ) - 197b/298 - Promo SP,no TCGplayer id tagged,,662898,store picture
+401games,pokemon,8234967728315,Miraidon - SVP148 - Promo,tagged another printing; TCGplayer lists no product for this one,593282,svp-148,store picture
+401games,pokemon,7733113913531,Loudred - 35/106 - Promo (Regional Championships),"not a store error: TCGplayer lists no product, datastore id given",,35-106_mkm449698,store picture
+401games,pokemon,7146496196795,Magikarp - 22/83 - Promo (20th Anniversary Stamp),"not a store error: TCGplayer lists no product, datastore id given",,22-83_mkm722694_holofoil,store picture
+401games,pokemon,7146553704635,Tangela - 8/83 - Promo (20th Anniversary Stamp),"not a store error: TCGplayer lists no product, datastore id given",,8-83_mkm722692_holofoil,store picture
+401games,pokemon,7736190402747,Pikachu - 78/123 -  Promo (Pokemon Day 2010),"not a store error: TCGplayer lists no product, datastore id given",,78-123_mkm573477,store picture
+401games,pokemon,6821301584059,Beginning Door - DP54 - Holo Promo (French Only),"not a store error: TCGplayer lists no product, datastore id given",,dpp-dp54_holofoil,store picture
+401games,pokemon,6821305123003,Ultimate Zone - DP55 - Promo (French Only),"not a store error: TCGplayer lists no product, datastore id given",,dpp-dp55_holofoil,store picture
+401games,yugioh,7625385640123,Time Wizard - DL1-E001 - Super Rare,"not a store error: TCGplayer lists no product, datastore id given",,dl1-e001_limited,store picture
+401games,yugioh,7625394225339,Barrel Dragon - DL1-E002 - Super Rare,"not a store error: TCGplayer lists no product, datastore id given",,dl1-e002_limited,store picture
+401games,yugioh,15487251611835,Mechanicalchaser - Tournament Pack: 1st Season (European English) - Ultra Rare - PLD,tagged another printing; TCGplayer lists no product for this one,22960,tp1-e001_unlimited,store picture

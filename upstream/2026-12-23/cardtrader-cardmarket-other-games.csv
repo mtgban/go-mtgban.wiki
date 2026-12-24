@@ -1,0 +1,22 @@
+game,blueprint_id,name,version,collector_number,field,current,proposed,note
+gundam,423041,Mutual Attraction,Store Tournament | Participation,GD05-106,tcg_player_id,0,735348,The picture is TCGplayer's (3 on 3 Battle Event). Cardmarket 922940
+gundam,423040,Mutual Attraction,Winner Pack 06,GD05-106,tcg_player_id,0,735349,The picture is TCGplayer's (R+) (3 on 3 Battle Event). Cardmarket 922941
+onepiece,305578,Charlotte Brulee,,ST20-003,card_market_ids,794679;802142;852614,794679;802142,852614 is The Best Vol.2's reprint
+onepiece,351519,Charlotte Brulee,Non-Foil | Reprint,ST20-003,card_market_ids,818074;839627,852614;839627,818074 is Charlotte Brulee ST07-007
+onepiece,266511,Usopp,Non-Foil | Revision Pack,OP01-004,tcg_player_id,602792,0,602792 is the Demo Deck card
+onepiece,414162,Nola,,OP05-113,tcg_player_id,716739,0,716739 is Yama OP05-113
+fleshandblood,214045,Aether Ashwing // Ash,,UPR042 / UPR043,card_market_ids,662246;663168,662246,"663168 is the Cold Foil, TCGplayer 275748"
+fleshandblood,217064,Aether Ashwing // Ash,Marvel,UPR042m / UPR043m,tcg_player_id,275747,275749,275747 is not in the TCGplayer catalog; 275749 is the Marvel
+onepiece,290978,Monkey.D.Luffy,Regional 2024,P-001,card_market_ids,,766636,Regional prize; Cardmarket picture matches TCGplayer by its ONLINE/OFFLINE stamp
+onepiece,290980,Monkey.D.Luffy,Regional 2024 | Winner,P-001w,card_market_ids,,766638,Regional prize; Cardmarket picture matches TCGplayer by its ONLINE/OFFLINE stamp
+onepiece,290975,Trafalgar Law,Online Regional 2024,ST03-008,card_market_ids,,766652,Regional prize; Cardmarket picture matches TCGplayer by its ONLINE/OFFLINE stamp
+onepiece,290977,Trafalgar Law,Online Regional 2024 | Winner,ST03-008w,card_market_ids,,766654,Regional prize; Cardmarket picture matches TCGplayer by its ONLINE/OFFLINE stamp
+onepiece,280954,Spandam,Offline Regional 2023 | Participant,OP03-086p,card_market_ids,,729839,Regional prize; Cardmarket picture matches TCGplayer by its ONLINE/OFFLINE stamp
+onepiece,280955,Spandam,Offline Regional 2023 | Finalist,OP03-086f,card_market_ids,,729840,Regional prize; Cardmarket picture matches TCGplayer by its ONLINE/OFFLINE stamp
+onepiece,280956,Spandam,Offline Regional 2023 | Winner,OP03-086w,card_market_ids,,729841,Regional prize; Cardmarket picture matches TCGplayer by its ONLINE/OFFLINE stamp
+onepiece,337314,Trafalgar Law,Offline Regionals 25-26 | Participant,OP07-047,card_market_ids,,840707,Regional prize; Cardmarket picture matches TCGplayer by its ONLINE/OFFLINE stamp
+onepiece,337325,Trafalgar Law,Offline Regional 25-26 | Finalist,OP07-047P2,card_market_ids,,840709,Regional prize; Cardmarket picture matches TCGplayer by its ONLINE/OFFLINE stamp
+onepiece,337325,Trafalgar Law,Offline Regional 25-26 | Finalist,OP07-047P2,tcg_player_id,0,646726,Offline Regional Finalist Card Set 2025 Vol. 2
+onepiece,273097,Otama,Offline Regional 2023 | Finalist,OP01-006P5,card_market_ids,,729828,Otama: 729828 pictures the Offline stamp but is linked to the Online blueprint 273093; not verified beyond pictures
+onepiece,273096,Otama,Offline Regional 2023 | Participant,OP01-006P4,card_market_ids,,729827,Otama: 729827 pictures the Offline stamp but is linked to the Online blueprint 273094; not verified beyond pictures
+onepiece,273098,Otama,Offline Regional 2023 | Winner,OP01-006P6,card_market_ids,,729829,Otama: 729829 pictures the Offline stamp but is linked to the Online blueprint 273095; not verified beyond pictures

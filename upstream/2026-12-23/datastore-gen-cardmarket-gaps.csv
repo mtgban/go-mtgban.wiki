@@ -1,0 +1,29 @@
+game,number,name,set,finish,variant,cardmarket_id,cardtrader_blueprint,evidence
+onepiece,OP01-004,Usopp,OP-RP,Normal,,743063,266511,No Normal row; Cardmarket picture has a Non Foil badge; sibling of the OP01-005 hand-carried row
+onepiece,OP11-012,Franky,LT01,Normal,Luffy Deck,852813,354026,CardTrader picture has a deck stamp; TCGplayer lists no such product
+onepiece,OP01-077 Perona 805330 339261,,OP-PR,Foil,Championship 2024 Winner,,,No TCGplayer product
+onepiece,OP05-102 Gedatsu 805334 339259,,OP-PR,Foil,Championship 2024 Winner,,,No TCGplayer product
+onepiece,OP06-025 Camie 805338 339217,,OP-PR,Foil,Championship 2024 Winner,,,No TCGplayer product
+onepiece,OP06-092 Brook 805342 339258,,OP-PR,Foil,Championship 2024 Winner,,,No TCGplayer product
+onepiece,OP07-064 Sanji 805346 339242,,OP-PR,Foil,Championship 2024 Winner,,,No TCGplayer product
+onepiece,OP08-020 DrumKingdom 805350 339254,,OP-PR,Foil,Championship 2024 Winner,,,No TCGplayer product
+onepiece,OP01-077 Perona 805331 339260,,OP-PR,Foil,Championship 2024 Winner Pack Dec-Jan,,,No TCGplayer product
+onepiece,OP05-102 Gedatsu 805335 339189,,OP-PR,Foil,Championship 2024 Winner Pack Dec-Jan,,,No TCGplayer product
+onepiece,OP06-025 Camie 805339 339225,,OP-PR,Foil,Championship 2024 Winner Pack Dec-Jan,,,No TCGplayer product
+onepiece,OP06-092 Brook 805343 339179,,OP-PR,Foil,Championship 2024 Winner Pack Dec-Jan,,,No TCGplayer product
+onepiece,OP07-064 Sanji 805347 339249,,OP-PR,Foil,Championship 2024 Winner Pack Dec-Jan,,,No TCGplayer product
+onepiece,OP08-020 DrumKingdom 805351 339257,,OP-PR,Foil,Championship 2024 Winner Pack Dec-Jan,,,No TCGplayer product
+onepiece,EB01-006,Tony Tony.Chopper,OP-PR,Foil,Treasure Cup 2024 Silver,818269,326660,No TCGplayer product; silver frame
+onepiece,OP02-002,Monkey.D.Garp,OP-PR,Foil,Alternate Art Pre-Errata,867238,,Cardmarket picture shows pre-errata text
+riftbound,,Ekko,OPP,Nonfoil,metal prizewall (Radiance),922469,,Cardmarket Plated Legends V.1; no TCGplayer or CardTrader product yet
+riftbound,,Ziggs,OPP,Nonfoil,metal prizewall (Radiance),922477,,Cardmarket Plated Legends V.1; no TCGplayer or CardTrader product yet
+riftbound,,Mordekaiser,OPP,Nonfoil,metal prizewall (Radiance),922473,,Cardmarket Plated Legends V.1; no TCGplayer or CardTrader product yet
+riftbound,,Orianna,OPP,Nonfoil,metal prizewall (Radiance),922474,,Cardmarket Plated Legends V.1; no TCGplayer or CardTrader product yet
+riftbound,,KSante,OPP,Nonfoil,metal prizewall (Radiance),922472,,Cardmarket Plated Legends V.1; no TCGplayer or CardTrader product yet
+riftbound,,Riven,OPP,Nonfoil,metal prizewall (Radiance),922475,,Cardmarket Plated Legends V.1; no TCGplayer or CardTrader product yet
+riftbound,,Seraphine,OPP,Nonfoil,metal prizewall (Radiance),922476,,Cardmarket Plated Legends V.1; no TCGplayer or CardTrader product yet
+riftbound,,Evelynn,OPP,Nonfoil,metal prizewall (Radiance),922470,,Cardmarket Plated Legends V.1; no TCGplayer or CardTrader product yet
+riftbound,,JarvanIV,OPP,Nonfoil,metal prizewall (Radiance),922471,,Cardmarket Plated Legends V.1; no TCGplayer or CardTrader product yet
+onepiece,OP01-002,Trafalgar Law,,,Alpha Pre-Errata,768136,277476,"Publish the Cardmarket id on the hand-carried Alpha entry: the picture shows the Alpha wording, so handCarried need not leave it off"
+onepiece,OP01-049,Bepo,,,Alpha Pre-Errata,768161,277562,"Publish the Cardmarket id on the hand-carried Alpha entry: the picture shows the Alpha wording, so handCarried need not leave it off"
+onepiece,OP01-087,Officer Agents,,,Alpha Pre-Errata,768180,277564,"Publish the Cardmarket id on the hand-carried Alpha entry: the picture shows the Alpha wording, so handCarried need not leave it off"

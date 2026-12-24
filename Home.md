@@ -147,6 +147,8 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Mana Pool sealed: rows with id 0 placed by set and name (PR #1845)|Sweep-2026-12-19-manapool-sealed-zero-id]] (mtgban/go-mtgban#1845)
 
 ## 2026-12-23 sweep
+
+- **[[Sweep report, 2026-12-23|Sweep-2026-12-23]]** and its [[upstream CSV reports|Upstream-2026-12-23]], and the [[handoff to the next run|Handoff-2026-12-23]]
 - [[CardTrader Magic blueprint ids, 2026-12-23|CardTrader-Magic-Blueprint-Ids-2026-12-23]] (mtgban/go-mtgban#1905)
 - [[Manaleak Magic: listings whose printing or finish moves|Sweep-2026-12-23-Manaleak-Magic]] (mtgban/go-mtgban#1906)
 - [[Sweep 2026-12-23: TokyoMTG Magic, gained and moved listings|Sweep-2026-12-23-TokyoMTG-Magic]] (mtgban/go-mtgban#1907)
@@ -178,3 +180,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Ideal808 Limited and Unlimited, 2026-12-23|Sweep-2026-12-23-Ideal808-Limited-Unlimited]] (mtgban/go-mtgban#1930)
 - [[Sweep 2026-12-23: Crystal Commerce stores, gained and moved listings|Sweep-2026-12-23-CrystalCommerce-Shelves]] (mtgban/go-mtgban#1931)
 - [[Sweep 2026-12-23: Card Rush Magic, gained and moved listings|Sweep-2026-12-23-CardRush-Notes]] (mtgban/go-mtgban#1932)
+- [[Sweep 2026-12-23: Card Game Corner SKUs|Sweep-2026-12-23-CardGameCorner-Skus]] (mtgban/go-mtgban#1935)

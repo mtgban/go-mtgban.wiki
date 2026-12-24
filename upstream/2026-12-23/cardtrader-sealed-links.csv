@@ -1,0 +1,6 @@
+game,blueprint_id,blueprint,field,linked_now,right,why
+onepiece,385290,Winner Pack 2026 Vol. 2,tcg_player_id,684300,684301,"684300 is not in our datastore; the product of this name is 684301"
+onepiece,376527,Mini-tin Pack Set Vol.2 (TS-02),card_market_ids,821601,,"821601 is a Vol.1 tin"
+onepiece,376528,Mini-tin Pack Set Vol.2 (TS-02),card_market_ids,821596,,"821596 is a Vol.1 tin"
+onepiece,376529,Mini-tin Pack Set Vol.2 (TS-02),card_market_ids,821599,,"821599 is a Vol.1 tin"
+fleshandblood,329501,Armory Deck: Prism,tcg_player_id and card_market_ids,841951 and 648124,648124 and 841951,"the two ids are swapped"
