@@ -172,3 +172,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[One Piece sealed store ids settled, 2026-12-23|Sweep-2026-12-23-Sealed-Ids-OnePiece]] (mtgban/non-mtg-sealed#34)
 - [[Sweep 2026-12-23: Magic art words|Sweep-2026-12-23-Magic-Art-Words]] (mtgban/go-mtgban#1925)
 - [[Sweep 2026-12-23: Shopify stores, pictures and Magic wording, gained and moved listings|Sweep-2026-12-23-Shopify-Pictures-And-Magic]] (mtgban/go-mtgban#1926)
+- [[Sweep 2026-12-23: Shopify stores, the other games, gained and moved listings|Sweep-2026-12-23-Shopify-Other-Games]] (mtgban/go-mtgban#1927)
