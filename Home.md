@@ -174,3 +174,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Sweep 2026-12-23: Shopify stores, pictures and Magic wording, gained and moved listings|Sweep-2026-12-23-Shopify-Pictures-And-Magic]] (mtgban/go-mtgban#1926)
 - [[Sweep 2026-12-23: Shopify stores, the other games, gained and moved listings|Sweep-2026-12-23-Shopify-Other-Games]] (mtgban/go-mtgban#1927)
 - [[Magic Stronghold names, 2026-12-23|Sweep-2026-12-23-MagicStronghold-Names]] (mtgban/go-mtgban#1928)
+- [[Sweep 2026-12-23 TrollTrader Meld Fronts|Sweep-2026-12-23-TrollTrader-Meld-Fronts]] (mtgban/go-mtgban#1929)
