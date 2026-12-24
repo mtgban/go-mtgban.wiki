@@ -164,3 +164,4 @@ Measurement evidence from scraper sweeps, kept here rather than in the repositor
 - [[Sweep 2026-12-23: Cardmarket sealed, products skipped without a line|Sweep-2026-12-23-Cardmarket-Sealed-Skips]] (mtgban/go-mtgban#1919)
 - [[Sweep 2026-12-23: CardTrader sealed, categories skipped whole|Sweep-2026-12-23-CardTrader-Sealed-Skips]] (mtgban/go-mtgban#1920)
 - [[Sweep 2026-12-23: Yu-Gi-Oh sealed print runs, moved listings and products|Sweep-2026-12-23-Sealed-Print-Runs]] (mtgban/go-mtgban#1921)
+- [[Game Nerdz labels, 2026-12-23|Sweep-2026-12-23-GameNerdz-Labels]] (mtgban/go-mtgban#1922)
