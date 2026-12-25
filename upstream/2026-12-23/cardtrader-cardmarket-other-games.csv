@@ -4,7 +4,10 @@ gundam,423040,Mutual Attraction,Winner Pack 06,GD05-106,tcg_player_id,0,735349,T
 onepiece,305578,Charlotte Brulee,,ST20-003,card_market_ids,794679;802142;852614,794679;802142,852614 is The Best Vol.2's reprint
 onepiece,351519,Charlotte Brulee,Non-Foil | Reprint,ST20-003,card_market_ids,818074;839627,852614;839627,818074 is Charlotte Brulee ST07-007
 onepiece,266511,Usopp,Non-Foil | Revision Pack,OP01-004,tcg_player_id,602792,0,602792 is the Demo Deck card
-onepiece,414162,Nola,,OP05-113,tcg_player_id,716739,0,716739 is Yama OP05-113
+onepiece,414162,Nola,SD-01 | Luffy Deck Stamp,OP05-113,collector_number,OP05-113,OP05-108,The TCGplayer id 716739 is right: Nola OP05-108
+onepiece,414162,Nola,SD-01 | Luffy Deck Stamp,OP05-113,card_market_ids,910074,,910074 is Yama OP05-113; Cardmarket lists no Nola in this set
+onepiece,414163,Yama,SD-01 | Luffy Deck Stamp,OP05-116,collector_number,OP05-116,OP05-113,The TCGplayer id 716653 is right: Yama OP05-113
+onepiece,414163,Yama,SD-01 | Luffy Deck Stamp,OP05-116,card_market_ids,910077,910074,910077 is Hino Bird Zap OP05-116
 fleshandblood,214045,Aether Ashwing // Ash,,UPR042 / UPR043,card_market_ids,662246;663168,662246,"663168 is the Cold Foil, TCGplayer 275748"
 fleshandblood,217064,Aether Ashwing // Ash,Marvel,UPR042m / UPR043m,tcg_player_id,275747,275749,275747 is not in the TCGplayer catalog; 275749 is the Marvel
 onepiece,290978,Monkey.D.Luffy,Regional 2024,P-001,card_market_ids,,766636,Regional prize; Cardmarket picture matches TCGplayer by its ONLINE/OFFLINE stamp
